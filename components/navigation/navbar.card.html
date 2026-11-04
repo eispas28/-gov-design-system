@@ -1,0 +1,47 @@
+<!-- @dsCard group="Components" viewport="700x300" name="Navbar & notifications" subtitle="App top navbar and notification rows" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../../styles.css?v=rem1" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+<style>
+  body { margin: 0; padding: 0; background: var(--ax-surface-page); }
+  .wrap { padding: 0; }
+  .panel { margin: 1.375rem var(--ax-space-6); max-width: 26.25rem; background: var(--ax-surface-card); border: 1px solid var(--ax-border-subtle); border-radius: var(--ax-radius-xl); overflow: hidden; box-shadow: var(--ax-shadow-sm); }
+  .panel-head { padding: var(--ax-space-3) var(--ax-space-4); border-bottom: 1px solid var(--ax-border-subtle); font: 600 0.875rem/1 var(--ax-font-base); color: var(--ax-text-primary); }
+  .divide > * + * { border-top: 1px solid var(--ax-border-subtle); }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js?v=rem1"></script>
+<script type="text/babel">
+  const { Navbar, NotificationItem, Button, Avatar, IconButton } = window.ApostilleXpressDesignSystem_141fbe;
+  const I = (n) => <i className={"bi bi-"+n} />;
+  function Demo() {
+    return (
+      <div className="wrap">
+        <Navbar
+          brand={<img src="../../assets/logos/ax-wordmark-color.svg" style={{height:24}} alt="ApostilleXpress" />}
+          links={[{label:"Dashboard",active:true},{label:"Orders"},{label:"Documents"},{label:"Support"}]}
+          actions={<><IconButton icon={I("bell")} label="Notifications" variant="tertiary" /><Avatar name="Emily Rodriguez" size="sm" /></>}
+        />
+        <div className="panel">
+          <div className="panel-head">Notifications</div>
+          <div className="divide">
+            <NotificationItem type="order" title="Order #307-600 was submitted" body="Maria Rodriguez · Marriage Certificate" time="2 min ago" unread />
+            <NotificationItem type="success" title="e-Apostille issued for #307-595" time="1 hr ago" unread />
+            <NotificationItem avatar={<Avatar name="James Smith" size="md" />} title="James Smith added a recipient" time="Yesterday" />
+          </div>
+        </div>
+      </div>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById("root")).render(<Demo />);
+</script>
+</body>
+</html>
