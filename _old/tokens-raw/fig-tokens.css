@@ -1,0 +1,2181 @@
+/* Generated from Figma Variables. First mode = :root default.
+   FLOAT tokens are unitless — multiply by 0.0625rem in calc() where a length is needed. */
+
+:root {
+  --accent-colors-freedom-blue: rgb(0,116,194); /* @kind color */
+  --accent-colors-patriot-red: rgb(243,111,111); /* @kind color */
+  --alpha-alpha-black-100: rgb(0,0,0); /* @kind color */
+  --alpha-alpha-black-5: rgba(0,0,0,0.05); /* @kind color */
+  --alpha-alpha-white-100: rgb(255,255,255); /* @kind color */
+  --alpha-alpha-white-10: rgba(255,255,255,0.1); /* @kind color */
+  --background-dark-base-main-2: var(--gray-950); /* @kind color */
+  --background-dark-base-main: var(--gray-950); /* @kind color */
+  --background-dark-base-second-2: var(--gray-900); /* @kind color */
+  --background-dark-base-second-3: var(--gray-900); /* @kind color */
+  --background-dark-base-second: var(--gray-900); /* @kind color */
+  --background-dark-base-third-2: var(--gray-800); /* @kind color */
+  --background-dark-base-third-3: var(--gray-800); /* @kind color */
+  --background-dark-base-third-4: var(--gray-800); /* @kind color */
+  --background-dark-base-third: var(--gray-800); /* @kind color */
+  --background-dark-danger-main-2: var(--danger-600); /* @kind color */
+  --background-dark-danger-main: var(--danger-600); /* @kind color */
+  --background-dark-danger-second-2: var(--gray-900); /* @kind color */
+  --background-dark-danger-second: var(--gray-900); /* @kind color */
+  --background-dark-disabled: var(--gray-800); /* @kind color */
+  --background-dark-primary-main-2: var(--primary-600); /* @kind color */
+  --background-dark-primary-main: var(--primary-600); /* @kind color */
+  --background-dark-primary-second-2: var(--gray-900); /* @kind color */
+  --background-dark-primary-second: var(--gray-900); /* @kind color */
+  --background-dark-purple-main-2: var(--purple-600); /* @kind color */
+  --background-dark-purple-main: var(--purple-600); /* @kind color */
+  --background-dark-purple-second-2: var(--gray-900); /* @kind color */
+  --background-dark-purple-second: var(--gray-900); /* @kind color */
+  --background-dark-success-main-2: var(--success-500); /* @kind color */
+  --background-dark-success-main: var(--success-500); /* @kind color */
+  --background-dark-success-second-2: var(--gray-900); /* @kind color */
+  --background-dark-success-second: var(--gray-900); /* @kind color */
+  --background-dark-warning-main-2: var(--warning-500); /* @kind color */
+  --background-dark-warning-main: var(--warning-500); /* @kind color */
+  --background-dark-warning-second-2: var(--gray-900); /* @kind color */
+  --background-dark-warning-second: var(--gray-900); /* @kind color */
+  --background-light-base-main-2: var(--base-white); /* @kind color */
+  --background-light-base-main-3: var(--base-white); /* @kind color */
+  --background-light-base-main: var(--base-white); /* @kind color */
+  --background-light-base-second-2: var(--neutral-50); /* @kind color */
+  --background-light-base-second-3: var(--neutral-50); /* @kind color */
+  --background-light-base-second: var(--neutral-50); /* @kind color */
+  --background-light-base-third-2: var(--neutral-300); /* @kind color */
+  --background-light-base-third: var(--neutral-300); /* @kind color */
+  --background-light-danger-main-2: var(--danger-600); /* @kind color */
+  --background-light-danger-main: var(--danger-600); /* @kind color */
+  --background-light-danger-second-2: var(--danger-50); /* @kind color */
+  --background-light-danger-second: var(--danger-50); /* @kind color */
+  --background-light-dangerous: rgb(255,239,238); /* @kind color */
+  --background-light-disabled-2: var(--neutral-300); /* @kind color */
+  --background-light-disabled: var(--neutral-300); /* @kind color */
+  --background-light-green: rgb(233,248,241); /* @kind color */
+  --background-light-primary-main-2: var(--primary-600); /* @kind color */
+  --background-light-primary-main: var(--primary-600); /* @kind color */
+  --background-light-primary-second-2: var(--primary-25); /* @kind color */
+  --background-light-primary-second: var(--primary-25); /* @kind color */
+  --background-light-purple-second-2: var(--purple-50); /* @kind color */
+  --background-light-purple-second: var(--purple-50); /* @kind color */
+  --background-light-success-second-2: var(--success-25); /* @kind color */
+  --background-light-success-second: var(--success-25); /* @kind color */
+  --background-light-warning-second-2: var(--warning-25); /* @kind color */
+  --background-light-warning-second: var(--warning-25); /* @kind color */
+  --background-off-white: rgb(250,251,252); /* @kind color */
+  --background-pale-greyish-blue: rgb(244,246,249); /* @kind color */
+  --background-white-light-grey: rgb(248,248,248); /* @kind color */
+  --base-black-2: rgb(0,0,0); /* @kind color */
+  --base-black: rgb(0,0,0); /* @kind color */
+  --base-midnight-blue: rgb(9,16,29); /* @kind color */
+  --base-pure-white: rgb(255,255,255); /* @kind color */
+  --base-white-2: rgb(255,255,255); /* @kind color */
+  --base-white-3: rgb(255,255,255); /* @kind color */
+  --base-white-4: rgb(255,255,255); /* @kind color */
+  --base-white: rgb(255,255,255); /* @kind color */
+  --bg-active: var(--colors-l-gray-50); /* @kind color */
+  --bg-brand-primary-color-hover: var(--colors-brand-700-2); /* @kind color */
+  --bg-brand-primary-color: var(--colors-brand-600-2); /* @kind color */
+  --bg-brand-primary: var(--colors-brand-25); /* @kind color */
+  --bg-brand-secondary-color: var(--colors-brand-800-2); /* @kind color */
+  --bg-disabled-subtle: var(--colors-l-gray-50); /* @kind color */
+  --bg-feedback-error-primary: var(--colors-error-50-2); /* @kind color */
+  --bg-feedback-success-primary: var(--colors-success-50-2); /* @kind color */
+  --bg-feedback-success-secondary: var(--colors-success-100-2); /* @kind color */
+  --bg-feedback-warning-primary: var(--colors-warning-50-2); /* @kind color */
+  --bg-primary: var(--colors-base-white-3); /* @kind color */
+  --bg-quaternary: var(--colors-l-gray-200); /* @kind color */
+  --bg-secondary: var(--colors-l-gray-50); /* @kind color */
+  --bg-tertiary-2: var(--colors-l-gray-100); /* @kind color */
+  --bg-tertiary: var(--colors-l-gray-100); /* @kind color */
+  --bg-transparent: var(--alpha-alpha-black-5); /* @kind color */
+  --blue-100-2: rgb(231,241,255); /* @kind color */
+  --blue-100: rgb(231,241,255); /* @kind color */
+  --blue-200-2: rgb(158,197,254); /* @kind color */
+  --blue-200: rgb(158,197,254); /* @kind color */
+  --blue-300-2: rgb(110,168,254); /* @kind color */
+  --blue-300: rgb(110,168,254); /* @kind color */
+  --blue-400-2: rgb(61,139,253); /* @kind color */
+  --blue-400: rgb(61,139,253); /* @kind color */
+  --blue-500-2: rgb(13,110,253); /* @kind color */
+  --blue-500: rgb(13,110,253); /* @kind color */
+  --blue-600-2: rgb(10,88,202); /* @kind color */
+  --blue-600: rgb(10,88,202); /* @kind color */
+  --blue-700-2: rgb(8,66,152); /* @kind color */
+  --blue-700: rgb(8,66,152); /* @kind color */
+  --blue-800-2: rgb(5,44,101); /* @kind color */
+  --blue-800: rgb(5,44,101); /* @kind color */
+  --blue-900-2: rgb(3,22,51); /* @kind color */
+  --blue-900: rgb(3,22,51); /* @kind color */
+  --blue-shades-chilled-cerulean: rgb(12,134,195); /* @kind color */
+  --blue-shades-intergrity-blue: rgb(0,134,196); /* @kind color */
+  --bodytext-bodycolor: rgb(33,37,41); /* @kind color */
+  --border-brand-brand-primary: var(--colors-brand-500-2); /* @kind color */
+  --border-brand-brand-subtle: var(--colors-brand-200-2); /* @kind color */
+  --border-disabled-subtle: var(--colors-l-gray-200); /* @kind color */
+  --border-disabled: var(--colors-l-gray-300); /* @kind color */
+  --border-feedback-error-focused: var(--colors-error-500-2); /* @kind color */
+  --border-feedback-error-light: var(--colors-error-200-2); /* @kind color */
+  --border-feedback-error-subtle: var(--colors-error-300-2); /* @kind color */
+  --border-feedback-success: var(--colors-success-200-2); /* @kind color */
+  --border-feedback-warning: var(--colors-warning-200-2); /* @kind color */
+  --border-primary: var(--colors-l-gray-200); /* @kind color */
+  --border-secondary: var(--colors-l-gray-300); /* @kind color */
+  --border-width-md: 2;
+  --border-width-sm: 1;
+  --breakpoints-widths-breakpoint-lg: 992;
+  --breakpoints-widths-breakpoint-md: 768;
+  --breakpoints-widths-breakpoint-sm: 576;
+  --breakpoints-widths-breakpoint-xl: 1200;
+  --breakpoints-widths-breakpoint-xs: 393;
+  --breakpoints-widths-breakpoint-xxl: 1400;
+  --color-neutral-200: rgb(229,229,229); /* @kind color */
+  --colors-background-bg-active-2: var(--colors-gray-light-mode-50); /* @kind color */
+  --colors-background-bg-active: var(--colors-gray-light-mode-50); /* @kind color */
+  --colors-background-bg-brand-primary-2: var(--colors-brand-50); /* @kind color */
+  --colors-background-bg-brand-primary-alt-2: var(--colors-brand-50); /* @kind color */
+  --colors-background-bg-brand-primary-alt: var(--colors-brand-50); /* @kind color */
+  --colors-background-bg-brand-primary: var(--colors-brand-50); /* @kind color */
+  --colors-background-bg-brand-secondary: var(--colors-brand-100); /* @kind color */
+  --colors-background-bg-brand-solid-2: var(--colors-brand-600); /* @kind color */
+  --colors-background-bg-brand-solid-hover-2: var(--colors-brand-700); /* @kind color */
+  --colors-background-bg-brand-solid-hover: var(--colors-brand-700); /* @kind color */
+  --colors-background-bg-brand-solid: var(--colors-brand-600); /* @kind color */
+  --colors-background-bg-disabled-2: var(--colors-gray-light-mode-100); /* @kind color */
+  --colors-background-bg-disabled-subtle-2: var(--colors-gray-light-mode-50); /* @kind color */
+  --colors-background-bg-disabled-subtle: var(--colors-gray-light-mode-50); /* @kind color */
+  --colors-background-bg-disabled: var(--colors-gray-light-mode-100); /* @kind color */
+  --colors-background-bg-error-primary-2: var(--colors-error-50); /* @kind color */
+  --colors-background-bg-error-primary: var(--colors-error-50); /* @kind color */
+  --colors-background-bg-error-secondary: var(--colors-error-100); /* @kind color */
+  --colors-background-bg-error-solid-2: var(--colors-error-600); /* @kind color */
+  --colors-background-bg-error-solid: var(--colors-error-600); /* @kind color */
+  --colors-background-bg-overlay-2: var(--colors-gray-light-mode-950); /* @kind color */
+  --colors-background-bg-overlay: var(--colors-gray-light-mode-950); /* @kind color */
+  --colors-background-bg-primary-2: var(--colors-base-white); /* @kind color */
+  --colors-background-bg-primary-3: var(--colors-base-white); /* @kind color */
+  --colors-background-bg-primary-alt-2: var(--colors-base-white); /* @kind color */
+  --colors-background-bg-primary-alt: var(--colors-base-white); /* @kind color */
+  --colors-background-bg-primary-hover-2: var(--colors-gray-light-mode-50); /* @kind color */
+  --colors-background-bg-primary-hover: var(--colors-gray-light-mode-50); /* @kind color */
+  --colors-background-bg-primary-solid-2: var(--colors-gray-light-mode-950); /* @kind color */
+  --colors-background-bg-primary-solid: var(--colors-gray-light-mode-950); /* @kind color */
+  --colors-background-bg-primary: var(--colors-base-white); /* @kind color */
+  --colors-background-bg-quaternary-2: var(--colors-gray-light-mode-200); /* @kind color */
+  --colors-background-bg-quaternary: var(--colors-gray-light-mode-200); /* @kind color */
+  --colors-background-bg-secondary-alt-2: var(--colors-gray-light-mode-50); /* @kind color */
+  --colors-background-bg-secondary-alt: var(--colors-gray-light-mode-50); /* @kind color */
+  --colors-background-bg-secondary-hover: var(--colors-gray-light-mode-100); /* @kind color */
+  --colors-background-bg-secondary-solid-2: var(--colors-gray-light-mode-600); /* @kind color */
+  --colors-background-bg-secondary-solid: var(--colors-gray-light-mode-600); /* @kind color */
+  --colors-background-bg-secondary-subtle-2: var(--colors-gray-light-mode-25); /* @kind color */
+  --colors-background-bg-secondary-subtle: var(--colors-gray-light-mode-25); /* @kind color */
+  --colors-background-bg-secondary: var(--colors-gray-light-mode-50); /* @kind color */
+  --colors-background-bg-success-secondary-2: var(--colors-success-100); /* @kind color */
+  --colors-background-bg-success-secondary: var(--colors-success-100); /* @kind color */
+  --colors-background-bg-success-solid-2: var(--colors-success-600); /* @kind color */
+  --colors-background-bg-success-solid: var(--colors-success-600); /* @kind color */
+  --colors-background-bg-tertiary-2: var(--colors-gray-light-mode-100); /* @kind color */
+  --colors-background-bg-tertiary: var(--colors-gray-light-mode-100); /* @kind color */
+  --colors-background-bg-warning-secondary: var(--colors-warning-100); /* @kind color */
+  --colors-background-bg-warning-solid: var(--colors-warning-600); /* @kind color */
+  --colors-base-black-2: rgb(0,0,0); /* @kind color */
+  --colors-base-black-3: rgb(0,0,0); /* @kind color */
+  --colors-base-black-4: rgb(0,0,0); /* @kind color */
+  --colors-base-black: rgb(0,0,0); /* @kind color */
+  --colors-base-transparent-2: rgba(255,255,255,0); /* @kind color */
+  --colors-base-transparent: rgba(255,255,255,0); /* @kind color */
+  --colors-base-white-2: rgb(255,255,255); /* @kind color */
+  --colors-base-white-3: rgb(255,255,255); /* @kind color */
+  --colors-base-white-4: rgb(255,255,255); /* @kind color */
+  --colors-base-white: rgb(255,255,255); /* @kind color */
+  --colors-blue-100: rgb(209,233,255); /* @kind color */
+  --colors-blue-200: rgb(178,221,255); /* @kind color */
+  --colors-blue-300: rgb(132,202,255); /* @kind color */
+  --colors-blue-400: rgb(83,177,253); /* @kind color */
+  --colors-blue-500: rgb(46,144,250); /* @kind color */
+  --colors-blue-50: rgb(239,248,255); /* @kind color */
+  --colors-blue-600: rgb(21,112,239); /* @kind color */
+  --colors-blue-700: rgb(23,92,211); /* @kind color */
+  --colors-blue-800: rgb(24,73,169); /* @kind color */
+  --colors-blue-900: rgb(25,65,133); /* @kind color */
+  --colors-blue-950: rgb(16,42,86); /* @kind color */
+  --colors-blue-dark-400: rgb(82,139,255); /* @kind color */
+  --colors-blue-dark-600-2: rgb(21,94,239); /* @kind color */
+  --colors-blue-dark-600: rgb(21,94,239); /* @kind color */
+  --colors-blue-light-100: rgb(224,242,254); /* @kind color */
+  --colors-blue-light-200: rgb(185,230,254); /* @kind color */
+  --colors-blue-light-300: rgb(124,212,253); /* @kind color */
+  --colors-blue-light-400: rgb(54,191,250); /* @kind color */
+  --colors-blue-light-500: rgb(11,165,236); /* @kind color */
+  --colors-blue-light-50: rgb(240,249,255); /* @kind color */
+  --colors-blue-light-600: rgb(0,134,201); /* @kind color */
+  --colors-blue-light-700: rgb(2,106,162); /* @kind color */
+  --colors-blue-light-800: rgb(6,89,134); /* @kind color */
+  --colors-blue-light-900: rgb(11,74,111); /* @kind color */
+  --colors-blue-light-950: rgb(6,44,65); /* @kind color */
+  --colors-border-border-brand-2: var(--colors-brand-500); /* @kind color */
+  --colors-border-border-brand: var(--colors-brand-500); /* @kind color */
+  --colors-border-border-disabled-2: var(--colors-gray-light-mode-300); /* @kind color */
+  --colors-border-border-disabled-subtle-2: var(--colors-gray-light-mode-200); /* @kind color */
+  --colors-border-border-disabled-subtle: var(--colors-gray-light-mode-200); /* @kind color */
+  --colors-border-border-disabled: var(--colors-gray-light-mode-300); /* @kind color */
+  --colors-border-border-error-2: var(--colors-error-500); /* @kind color */
+  --colors-border-border-error-subtle-2: var(--colors-error-300); /* @kind color */
+  --colors-border-border-error-subtle: var(--colors-error-300); /* @kind color */
+  --colors-border-border-error: var(--colors-error-500); /* @kind color */
+  --colors-border-border-primary-2: var(--colors-gray-light-mode-300); /* @kind color */
+  --colors-border-border-primary: var(--colors-gray-light-mode-300); /* @kind color */
+  --colors-border-border-secondary-2: var(--colors-gray-light-mode-200); /* @kind color */
+  --colors-border-border-secondary-alt-2: rgba(0,0,0,0.08); /* @kind color */
+  --colors-border-border-secondary-alt: rgba(0,0,0,0.08); /* @kind color */
+  --colors-border-border-secondary: var(--colors-gray-light-mode-200); /* @kind color */
+  --colors-brand-100-2: rgb(224,242,254); /* @kind color */
+  --colors-brand-100: rgb(244,235,255); /* @kind color */
+  --colors-brand-200-2: rgb(200,233,254); /* @kind color */
+  --colors-brand-200: rgb(233,215,254); /* @kind color */
+  --colors-brand-25: rgb(245,251,255); /* @kind color */
+  --colors-brand-300-2: rgb(180,225,254); /* @kind color */
+  --colors-brand-300: rgb(214,187,251); /* @kind color */
+  --colors-brand-400-2: rgb(129,205,253); /* @kind color */
+  --colors-brand-400: rgb(182,146,246); /* @kind color */
+  --colors-brand-500-2: rgb(56,136,197); /* @kind color */
+  --colors-brand-500: rgb(158,119,237); /* @kind color */
+  --colors-brand-50: rgb(249,245,255); /* @kind color */
+  --colors-brand-600-2: rgb(11,108,183); /* @kind color */
+  --colors-brand-600-3: rgb(127,86,217); /* @kind color */
+  --colors-brand-600: rgb(127,86,217); /* @kind color */
+  --colors-brand-700-2: rgb(9,98,164); /* @kind color */
+  --colors-brand-700: rgb(105,65,198); /* @kind color */
+  --colors-brand-800-2: rgb(8,81,131); /* @kind color */
+  --colors-brand-800: rgb(83,56,158); /* @kind color */
+  --colors-brand-900-2: rgb(6,63,107); /* @kind color */
+  --colors-brand-900: rgb(66,48,125); /* @kind color */
+  --colors-brand-950: rgb(44,28,95); /* @kind color */
+  --colors-d-gray-200: rgb(236,236,237); /* @kind color */
+  --colors-d-gray-300: rgb(206,207,210); /* @kind color */
+  --colors-d-gray-400: rgb(148,151,156); /* @kind color */
+  --colors-d-gray-500: rgb(133,136,142); /* @kind color */
+  --colors-d-gray-50: rgb(247,247,247); /* @kind color */
+  --colors-d-gray-600: rgb(97,101,108); /* @kind color */
+  --colors-d-gray-700: rgb(55,58,65); /* @kind color */
+  --colors-d-gray-800: rgb(34,38,47); /* @kind color */
+  --colors-d-gray-900: rgb(19,22,27); /* @kind color */
+  --colors-d-gray-950: rgb(12,14,18); /* @kind color */
+  --colors-effects-focus-rings-focus-ring-2: var(--colors-brand-500); /* @kind color */
+  --colors-effects-focus-rings-focus-ring-error-2: var(--colors-error-500); /* @kind color */
+  --colors-effects-focus-rings-focus-ring-error: var(--colors-error-500); /* @kind color */
+  --colors-effects-focus-rings-focus-ring: var(--colors-brand-500); /* @kind color */
+  --colors-effects-shadows-shadow-2xl-01: rgba(10,13,18,0.18); /* @kind color */
+  --colors-effects-shadows-shadow-2xl-02: rgba(10,13,18,0.04); /* @kind color */
+  --colors-effects-shadows-shadow-lg-01-2: rgba(10,13,18,0.08); /* @kind color */
+  --colors-effects-shadows-shadow-lg-01: rgba(10,13,18,0.08); /* @kind color */
+  --colors-effects-shadows-shadow-lg-02-2: rgba(10,13,18,0.03); /* @kind color */
+  --colors-effects-shadows-shadow-lg-02: rgba(10,13,18,0.03); /* @kind color */
+  --colors-effects-shadows-shadow-lg-03-2: rgba(10,13,18,0.04); /* @kind color */
+  --colors-effects-shadows-shadow-lg-03: rgba(10,13,18,0.04); /* @kind color */
+  --colors-effects-shadows-shadow-skeumorphic-inner-2: rgba(10,13,18,0.05); /* @kind color */
+  --colors-effects-shadows-shadow-skeumorphic-inner-border-2: rgba(10,13,18,0.18); /* @kind color */
+  --colors-effects-shadows-shadow-skeumorphic-inner-border: rgba(10,13,18,0.18); /* @kind color */
+  --colors-effects-shadows-shadow-skeumorphic-inner: rgba(10,13,18,0.05); /* @kind color */
+  --colors-effects-shadows-shadow-sm-01-2: rgba(10,13,18,0.1); /* @kind color */
+  --colors-effects-shadows-shadow-sm-01: rgba(10,13,18,0.1); /* @kind color */
+  --colors-effects-shadows-shadow-sm-02-2: rgba(10,13,18,0.1); /* @kind color */
+  --colors-effects-shadows-shadow-sm-02: rgba(10,13,18,0.1); /* @kind color */
+  --colors-effects-shadows-shadow-xl-01: rgba(10,13,18,0.08); /* @kind color */
+  --colors-effects-shadows-shadow-xl-02: rgba(10,13,18,0.03); /* @kind color */
+  --colors-effects-shadows-shadow-xl-03: rgba(10,13,18,0.04); /* @kind color */
+  --colors-effects-shadows-shadow-xs-2: rgba(10,13,18,0.05); /* @kind color */
+  --colors-effects-shadows-shadow-xs: rgba(10,13,18,0.05); /* @kind color */
+  --colors-error-100-2: rgb(254,228,226); /* @kind color */
+  --colors-error-100: rgb(254,228,226); /* @kind color */
+  --colors-error-200-2: rgb(254,205,202); /* @kind color */
+  --colors-error-200: rgb(254,205,202); /* @kind color */
+  --colors-error-300-2: rgb(253,162,155); /* @kind color */
+  --colors-error-300: rgb(253,162,155); /* @kind color */
+  --colors-error-400-2: rgb(249,112,102); /* @kind color */
+  --colors-error-400: rgb(249,112,102); /* @kind color */
+  --colors-error-50-2: rgb(254,243,242); /* @kind color */
+  --colors-error-500-2: rgb(240,68,56); /* @kind color */
+  --colors-error-500: rgb(240,68,56); /* @kind color */
+  --colors-error-50: rgb(254,243,242); /* @kind color */
+  --colors-error-600-2: rgb(217,45,32); /* @kind color */
+  --colors-error-600-3: rgb(217,45,32); /* @kind color */
+  --colors-error-600: rgb(217,45,32); /* @kind color */
+  --colors-error-700-2: rgb(180,35,24); /* @kind color */
+  --colors-error-700: rgb(180,35,24); /* @kind color */
+  --colors-error-800: rgb(145,32,24); /* @kind color */
+  --colors-error-900-2: rgb(122,39,26); /* @kind color */
+  --colors-error-900: rgb(122,39,26); /* @kind color */
+  --colors-error-950-2: rgb(85,22,12); /* @kind color */
+  --colors-error-950: rgb(85,22,12); /* @kind color */
+  --colors-extra-blues-blue-100: rgb(209,233,255); /* @kind color */
+  --colors-extra-blues-blue-200: rgb(178,221,255); /* @kind color */
+  --colors-extra-blues-blue-300: rgb(132,202,255); /* @kind color */
+  --colors-extra-blues-blue-400: rgb(83,177,253); /* @kind color */
+  --colors-extra-blues-blue-500: rgb(46,144,250); /* @kind color */
+  --colors-extra-blues-blue-50: rgb(239,248,255); /* @kind color */
+  --colors-extra-blues-blue-600: rgb(21,112,239); /* @kind color */
+  --colors-extra-blues-blue-700: rgb(23,92,211); /* @kind color */
+  --colors-extra-blues-blue-800: rgb(24,73,169); /* @kind color */
+  --colors-extra-blues-blue-900: rgb(25,65,133); /* @kind color */
+  --colors-extra-blues-blue-950: rgb(16,42,86); /* @kind color */
+  --colors-extra-blues-blue-light-100: rgb(224,242,254); /* @kind color */
+  --colors-extra-blues-blue-light-200: rgb(185,230,254); /* @kind color */
+  --colors-extra-blues-blue-light-300: rgb(124,212,253); /* @kind color */
+  --colors-extra-blues-blue-light-400: rgb(54,191,250); /* @kind color */
+  --colors-extra-blues-blue-light-500: rgb(11,165,236); /* @kind color */
+  --colors-extra-blues-blue-light-50: rgb(240,249,255); /* @kind color */
+  --colors-extra-blues-blue-light-600: rgb(0,134,201); /* @kind color */
+  --colors-extra-blues-blue-light-700: rgb(2,106,162); /* @kind color */
+  --colors-extra-blues-blue-light-800: rgb(6,89,134); /* @kind color */
+  --colors-extra-blues-blue-light-900: rgb(11,74,111); /* @kind color */
+  --colors-extra-blues-blue-light-950: rgb(6,44,65); /* @kind color */
+  --colors-extra-blues-indigo-100: rgb(224,234,255); /* @kind color */
+  --colors-extra-blues-indigo-200: rgb(199,215,254); /* @kind color */
+  --colors-extra-blues-indigo-300: rgb(164,188,253); /* @kind color */
+  --colors-extra-blues-indigo-400: rgb(128,152,249); /* @kind color */
+  --colors-extra-blues-indigo-500: rgb(97,114,243); /* @kind color */
+  --colors-extra-blues-indigo-50: rgb(238,244,255); /* @kind color */
+  --colors-extra-blues-indigo-600: rgb(68,76,231); /* @kind color */
+  --colors-extra-blues-indigo-700: rgb(53,56,205); /* @kind color */
+  --colors-extra-blues-indigo-800: rgb(45,49,166); /* @kind color */
+  --colors-extra-blues-indigo-900: rgb(45,50,130); /* @kind color */
+  --colors-extra-blues-indigo-950: rgb(31,35,91); /* @kind color */
+  --colors-extra-grays-gray-blue-100: rgb(234,236,245); /* @kind color */
+  --colors-extra-grays-gray-blue-200: rgb(213,217,235); /* @kind color */
+  --colors-extra-grays-gray-blue-300: rgb(179,184,219); /* @kind color */
+  --colors-extra-grays-gray-blue-400: rgb(113,123,188); /* @kind color */
+  --colors-extra-grays-gray-blue-500: rgb(78,91,166); /* @kind color */
+  --colors-extra-grays-gray-blue-50: rgb(248,249,252); /* @kind color */
+  --colors-extra-grays-gray-blue-600: rgb(62,71,132); /* @kind color */
+  --colors-extra-grays-gray-blue-700: rgb(54,63,114); /* @kind color */
+  --colors-extra-grays-gray-blue-800: rgb(41,48,86); /* @kind color */
+  --colors-extra-grays-gray-blue-900: rgb(16,19,35); /* @kind color */
+  --colors-extra-grays-gray-blue-950: rgb(13,15,28); /* @kind color */
+  --colors-extra-orange-yellow-orange-100: rgb(253,234,215); /* @kind color */
+  --colors-extra-orange-yellow-orange-200: rgb(249,219,175); /* @kind color */
+  --colors-extra-orange-yellow-orange-300: rgb(247,178,122); /* @kind color */
+  --colors-extra-orange-yellow-orange-400: rgb(243,135,68); /* @kind color */
+  --colors-extra-orange-yellow-orange-500: rgb(239,104,32); /* @kind color */
+  --colors-extra-orange-yellow-orange-50: rgb(254,246,238); /* @kind color */
+  --colors-extra-orange-yellow-orange-600: rgb(224,79,22); /* @kind color */
+  --colors-extra-orange-yellow-orange-700: rgb(185,56,21); /* @kind color */
+  --colors-extra-orange-yellow-orange-800: rgb(147,47,25); /* @kind color */
+  --colors-extra-orange-yellow-orange-900: rgb(119,41,23); /* @kind color */
+  --colors-extra-orange-yellow-orange-950: rgb(81,28,16); /* @kind color */
+  --colors-extra-purples-pinks-pink-100: rgb(252,231,246); /* @kind color */
+  --colors-extra-purples-pinks-pink-200: rgb(252,206,238); /* @kind color */
+  --colors-extra-purples-pinks-pink-300: rgb(250,167,224); /* @kind color */
+  --colors-extra-purples-pinks-pink-400: rgb(246,112,199); /* @kind color */
+  --colors-extra-purples-pinks-pink-500: rgb(238,70,188); /* @kind color */
+  --colors-extra-purples-pinks-pink-50: rgb(253,242,250); /* @kind color */
+  --colors-extra-purples-pinks-pink-600: rgb(221,37,144); /* @kind color */
+  --colors-extra-purples-pinks-pink-700: rgb(193,21,116); /* @kind color */
+  --colors-extra-purples-pinks-pink-800: rgb(158,22,95); /* @kind color */
+  --colors-extra-purples-pinks-pink-900: rgb(133,22,81); /* @kind color */
+  --colors-extra-purples-pinks-pink-950: rgb(78,13,48); /* @kind color */
+  --colors-extra-purples-pinks-purple-100: rgb(235,233,254); /* @kind color */
+  --colors-extra-purples-pinks-purple-200: rgb(217,214,254); /* @kind color */
+  --colors-extra-purples-pinks-purple-300: rgb(189,180,254); /* @kind color */
+  --colors-extra-purples-pinks-purple-400: rgb(155,138,251); /* @kind color */
+  --colors-extra-purples-pinks-purple-500: rgb(122,90,248); /* @kind color */
+  --colors-extra-purples-pinks-purple-50: rgb(244,243,255); /* @kind color */
+  --colors-extra-purples-pinks-purple-600: rgb(105,56,239); /* @kind color */
+  --colors-extra-purples-pinks-purple-700: rgb(89,37,220); /* @kind color */
+  --colors-extra-purples-pinks-purple-800: rgb(74,31,184); /* @kind color */
+  --colors-extra-purples-pinks-purple-900: rgb(62,28,150); /* @kind color */
+  --colors-extra-purples-pinks-purple-950: rgb(39,17,95); /* @kind color */
+  --colors-foreground-fg-brand-primary-600-2: var(--colors-brand-600); /* @kind color */
+  --colors-foreground-fg-brand-primary-600: var(--colors-brand-600); /* @kind color */
+  --colors-foreground-fg-brand-primary-alt-2: var(--colors-foreground-fg-brand-primary-600); /* @kind color */
+  --colors-foreground-fg-brand-primary-alt: var(--colors-foreground-fg-brand-primary-600); /* @kind color */
+  --colors-foreground-fg-brand-secondary-500: var(--colors-brand-500); /* @kind color */
+  --colors-foreground-fg-brand-secondary-alt-2: var(--colors-foreground-fg-brand-secondary-500); /* @kind color */
+  --colors-foreground-fg-brand-secondary-alt: var(--colors-foreground-fg-brand-secondary-500); /* @kind color */
+  --colors-foreground-fg-brand-secondary-hover-2: var(--colors-brand-600); /* @kind color */
+  --colors-foreground-fg-brand-secondary-hover: var(--colors-brand-600); /* @kind color */
+  --colors-foreground-fg-disabled-2: var(--colors-gray-light-mode-400); /* @kind color */
+  --colors-foreground-fg-disabled-subtle-2: var(--colors-gray-light-mode-300); /* @kind color */
+  --colors-foreground-fg-disabled-subtle: var(--colors-gray-light-mode-300); /* @kind color */
+  --colors-foreground-fg-disabled: var(--colors-gray-light-mode-400); /* @kind color */
+  --colors-foreground-fg-error-primary-2: var(--colors-error-600); /* @kind color */
+  --colors-foreground-fg-error-primary: var(--colors-error-600); /* @kind color */
+  --colors-foreground-fg-error-secondary: var(--colors-error-500); /* @kind color */
+  --colors-foreground-fg-primary-900-2: var(--colors-gray-light-mode-900); /* @kind color */
+  --colors-foreground-fg-primary-900: var(--colors-gray-light-mode-900); /* @kind color */
+  --colors-foreground-fg-quaternary-400-2: var(--colors-gray-light-mode-400); /* @kind color */
+  --colors-foreground-fg-quaternary-400: var(--colors-gray-light-mode-400); /* @kind color */
+  --colors-foreground-fg-quaternary-hover-2: var(--colors-gray-light-mode-500); /* @kind color */
+  --colors-foreground-fg-quaternary-hover: var(--colors-gray-light-mode-500); /* @kind color */
+  --colors-foreground-fg-secondary-700-2: var(--colors-gray-light-mode-700); /* @kind color */
+  --colors-foreground-fg-secondary-700: var(--colors-gray-light-mode-700); /* @kind color */
+  --colors-foreground-fg-success-primary-2: var(--colors-success-600); /* @kind color */
+  --colors-foreground-fg-success-primary: var(--colors-success-600); /* @kind color */
+  --colors-foreground-fg-success-secondary-2: var(--colors-success-500); /* @kind color */
+  --colors-foreground-fg-success-secondary: var(--colors-success-500); /* @kind color */
+  --colors-foreground-fg-tertiary-600-2: var(--colors-gray-light-mode-600); /* @kind color */
+  --colors-foreground-fg-tertiary-600: var(--colors-gray-light-mode-600); /* @kind color */
+  --colors-foreground-fg-warning-primary-2: var(--colors-warning-600); /* @kind color */
+  --colors-foreground-fg-warning-primary: var(--colors-warning-600); /* @kind color */
+  --colors-foreground-fg-white-2: var(--colors-base-white); /* @kind color */
+  --colors-foreground-fg-white: var(--colors-base-white); /* @kind color */
+  --colors-fuchsia-600-2: rgb(186,36,213); /* @kind color */
+  --colors-fuchsia-600: rgb(186,36,213); /* @kind color */
+  --colors-gray-blue-100: rgb(234,236,245); /* @kind color */
+  --colors-gray-blue-200: rgb(213,217,235); /* @kind color */
+  --colors-gray-blue-300: rgb(179,184,219); /* @kind color */
+  --colors-gray-blue-400: rgb(113,123,188); /* @kind color */
+  --colors-gray-blue-500: rgb(78,91,166); /* @kind color */
+  --colors-gray-blue-50: rgb(248,249,252); /* @kind color */
+  --colors-gray-blue-600: rgb(62,71,132); /* @kind color */
+  --colors-gray-blue-700: rgb(54,63,114); /* @kind color */
+  --colors-gray-blue-800: rgb(41,48,86); /* @kind color */
+  --colors-gray-blue-900: rgb(16,19,35); /* @kind color */
+  --colors-gray-blue-950: rgb(13,15,28); /* @kind color */
+  --colors-gray-dark-mode-200: rgb(236,236,237); /* @kind color */
+  --colors-gray-dark-mode-300: rgb(206,207,210); /* @kind color */
+  --colors-gray-dark-mode-400: rgb(148,151,156); /* @kind color */
+  --colors-gray-dark-mode-500: rgb(133,136,142); /* @kind color */
+  --colors-gray-dark-mode-50: rgb(247,247,247); /* @kind color */
+  --colors-gray-dark-mode-600: rgb(97,101,108); /* @kind color */
+  --colors-gray-dark-mode-700: rgb(55,58,65); /* @kind color */
+  --colors-gray-dark-mode-800: rgb(34,38,47); /* @kind color */
+  --colors-gray-dark-mode-900: rgb(19,22,27); /* @kind color */
+  --colors-gray-dark-mode-950: rgb(12,14,18); /* @kind color */
+  --colors-gray-light-mode-100: rgb(245,245,245); /* @kind color */
+  --colors-gray-light-mode-200: rgb(233,234,235); /* @kind color */
+  --colors-gray-light-mode-25: rgb(253,253,253); /* @kind color */
+  --colors-gray-light-mode-300: rgb(213,215,218); /* @kind color */
+  --colors-gray-light-mode-400: rgb(164,167,174); /* @kind color */
+  --colors-gray-light-mode-500: rgb(113,118,128); /* @kind color */
+  --colors-gray-light-mode-50: rgb(250,250,250); /* @kind color */
+  --colors-gray-light-mode-600-2: rgb(83,88,98); /* @kind color */
+  --colors-gray-light-mode-600: rgb(83,88,98); /* @kind color */
+  --colors-gray-light-mode-700-2: rgb(65,70,81); /* @kind color */
+  --colors-gray-light-mode-700: rgb(65,70,81); /* @kind color */
+  --colors-gray-light-mode-800: rgb(37,43,55); /* @kind color */
+  --colors-gray-light-mode-900-2: rgb(24,29,39); /* @kind color */
+  --colors-gray-light-mode-900: rgb(24,29,39); /* @kind color */
+  --colors-gray-light-mode-950: rgb(10,13,18); /* @kind color */
+  --colors-indigo-100: rgb(224,234,255); /* @kind color */
+  --colors-indigo-200: rgb(199,215,254); /* @kind color */
+  --colors-indigo-300: rgb(164,188,253); /* @kind color */
+  --colors-indigo-400: rgb(128,152,249); /* @kind color */
+  --colors-indigo-500: rgb(97,114,243); /* @kind color */
+  --colors-indigo-50: rgb(238,244,255); /* @kind color */
+  --colors-indigo-600-2: rgb(68,76,231); /* @kind color */
+  --colors-indigo-600: rgb(68,76,231); /* @kind color */
+  --colors-indigo-700: rgb(53,56,205); /* @kind color */
+  --colors-indigo-800: rgb(45,49,166); /* @kind color */
+  --colors-indigo-900: rgb(45,50,130); /* @kind color */
+  --colors-indigo-950: rgb(31,35,91); /* @kind color */
+  --colors-l-gray-100: rgb(245,245,245); /* @kind color */
+  --colors-l-gray-200: rgb(233,234,235); /* @kind color */
+  --colors-l-gray-300: rgb(213,215,218); /* @kind color */
+  --colors-l-gray-400: rgb(164,167,174); /* @kind color */
+  --colors-l-gray-500: rgb(113,118,128); /* @kind color */
+  --colors-l-gray-50: rgb(250,250,250); /* @kind color */
+  --colors-l-gray-600: rgb(83,88,98); /* @kind color */
+  --colors-l-gray-700: rgb(65,70,81); /* @kind color */
+  --colors-l-gray-800: rgb(37,43,55); /* @kind color */
+  --colors-l-gray-900: rgb(24,29,39); /* @kind color */
+  --colors-orange-100: rgb(253,234,215); /* @kind color */
+  --colors-orange-200: rgb(249,219,175); /* @kind color */
+  --colors-orange-300: rgb(247,178,122); /* @kind color */
+  --colors-orange-400: rgb(243,135,68); /* @kind color */
+  --colors-orange-500: rgb(239,104,32); /* @kind color */
+  --colors-orange-50: rgb(254,246,238); /* @kind color */
+  --colors-orange-600-2: rgb(224,79,22); /* @kind color */
+  --colors-orange-600-3: rgb(224,79,22); /* @kind color */
+  --colors-orange-600: rgb(224,79,22); /* @kind color */
+  --colors-orange-700: rgb(185,56,21); /* @kind color */
+  --colors-orange-800: rgb(147,47,25); /* @kind color */
+  --colors-orange-900: rgb(119,41,23); /* @kind color */
+  --colors-orange-950: rgb(81,28,16); /* @kind color */
+  --colors-orange-dark-600-2: rgb(230,46,5); /* @kind color */
+  --colors-orange-dark-600: rgb(230,46,5); /* @kind color */
+  --colors-pink-100: rgb(252,231,246); /* @kind color */
+  --colors-pink-200: rgb(252,206,238); /* @kind color */
+  --colors-pink-300: rgb(250,167,224); /* @kind color */
+  --colors-pink-400: rgb(246,112,199); /* @kind color */
+  --colors-pink-500: rgb(238,70,188); /* @kind color */
+  --colors-pink-50: rgb(253,242,250); /* @kind color */
+  --colors-pink-600-2: rgb(221,37,144); /* @kind color */
+  --colors-pink-600: rgb(221,37,144); /* @kind color */
+  --colors-pink-700: rgb(193,21,116); /* @kind color */
+  --colors-pink-800: rgb(158,22,95); /* @kind color */
+  --colors-pink-900: rgb(133,22,81); /* @kind color */
+  --colors-pink-950: rgb(78,13,48); /* @kind color */
+  --colors-purple-100: rgb(235,233,254); /* @kind color */
+  --colors-purple-200: rgb(217,214,254); /* @kind color */
+  --colors-purple-300: rgb(189,180,254); /* @kind color */
+  --colors-purple-400: rgb(155,138,251); /* @kind color */
+  --colors-purple-500: rgb(122,90,248); /* @kind color */
+  --colors-purple-50: rgb(244,243,255); /* @kind color */
+  --colors-purple-600-2: rgb(105,56,239); /* @kind color */
+  --colors-purple-600: rgb(105,56,239); /* @kind color */
+  --colors-purple-700: rgb(89,37,220); /* @kind color */
+  --colors-purple-800: rgb(74,31,184); /* @kind color */
+  --colors-purple-900: rgb(62,28,150); /* @kind color */
+  --colors-purple-950: rgb(39,17,95); /* @kind color */
+  --colors-success-100-2: rgb(220,250,230); /* @kind color */
+  --colors-success-100: rgb(220,250,230); /* @kind color */
+  --colors-success-200-2: rgb(171,239,198); /* @kind color */
+  --colors-success-200: rgb(171,239,198); /* @kind color */
+  --colors-success-300: rgb(117,224,167); /* @kind color */
+  --colors-success-400-2: rgb(71,205,137); /* @kind color */
+  --colors-success-400: rgb(71,205,137); /* @kind color */
+  --colors-success-50-2: rgb(236,253,243); /* @kind color */
+  --colors-success-500-2: rgb(23,178,106); /* @kind color */
+  --colors-success-500: rgb(23,178,106); /* @kind color */
+  --colors-success-50: rgb(236,253,243); /* @kind color */
+  --colors-success-600-2: rgb(7,148,85); /* @kind color */
+  --colors-success-600-3: rgb(7,148,85); /* @kind color */
+  --colors-success-600: rgb(7,148,85); /* @kind color */
+  --colors-success-700-2: rgb(6,118,71); /* @kind color */
+  --colors-success-700: rgb(6,118,71); /* @kind color */
+  --colors-success-800: rgb(8,93,58); /* @kind color */
+  --colors-success-900-2: rgb(7,77,49); /* @kind color */
+  --colors-success-900: rgb(7,77,49); /* @kind color */
+  --colors-success-950-2: rgb(5,51,33); /* @kind color */
+  --colors-success-950: rgb(5,51,33); /* @kind color */
+  --colors-text-text-brand-secondary-700-2: var(--colors-brand-700); /* @kind color */
+  --colors-text-text-brand-secondary-700: var(--colors-brand-700); /* @kind color */
+  --colors-text-text-brand-secondary-hover-2: var(--colors-brand-800); /* @kind color */
+  --colors-text-text-brand-secondary-hover: var(--colors-brand-800); /* @kind color */
+  --colors-text-text-brand-tertiary-600-2: var(--colors-brand-600); /* @kind color */
+  --colors-text-text-brand-tertiary-600: var(--colors-brand-600); /* @kind color */
+  --colors-text-text-brand-tertiary-alt: var(--colors-brand-600); /* @kind color */
+  --colors-text-text-disabled-2: var(--colors-gray-light-mode-500); /* @kind color */
+  --colors-text-text-disabled: var(--colors-gray-light-mode-500); /* @kind color */
+  --colors-text-text-error-primary-600-2: var(--colors-error-600); /* @kind color */
+  --colors-text-text-error-primary-600: var(--colors-error-600); /* @kind color */
+  --colors-text-text-error-primary-hover-2: var(--colors-error-700); /* @kind color */
+  --colors-text-text-error-primary-hover: var(--colors-error-700); /* @kind color */
+  --colors-text-text-placeholder-2: var(--colors-gray-light-mode-500); /* @kind color */
+  --colors-text-text-placeholder-subtle: var(--colors-gray-light-mode-300); /* @kind color */
+  --colors-text-text-placeholder: var(--colors-gray-light-mode-500); /* @kind color */
+  --colors-text-text-primary-900-2: var(--colors-gray-light-mode-900); /* @kind color */
+  --colors-text-text-primary-900: var(--colors-gray-light-mode-900); /* @kind color */
+  --colors-text-text-quaternary-500-2: var(--colors-gray-light-mode-500); /* @kind color */
+  --colors-text-text-quaternary-500: var(--colors-gray-light-mode-500); /* @kind color */
+  --colors-text-text-secondary-700-2: var(--colors-gray-light-mode-700); /* @kind color */
+  --colors-text-text-secondary-700: var(--colors-gray-light-mode-700); /* @kind color */
+  --colors-text-text-secondary-hover-2: var(--colors-gray-light-mode-800); /* @kind color */
+  --colors-text-text-secondary-hover: var(--colors-gray-light-mode-800); /* @kind color */
+  --colors-text-text-success-primary-600: var(--colors-success-600); /* @kind color */
+  --colors-text-text-tertiary-600-2: var(--colors-gray-light-mode-600); /* @kind color */
+  --colors-text-text-tertiary-600: var(--colors-gray-light-mode-600); /* @kind color */
+  --colors-text-text-tertiary-hover-2: var(--colors-gray-light-mode-700); /* @kind color */
+  --colors-text-text-tertiary-hover: var(--colors-gray-light-mode-700); /* @kind color */
+  --colors-text-text-white-2: var(--colors-base-white); /* @kind color */
+  --colors-text-text-white: var(--colors-base-white); /* @kind color */
+  --colors-warning-100-2: rgb(254,240,199); /* @kind color */
+  --colors-warning-100: rgb(254,240,199); /* @kind color */
+  --colors-warning-200-2: rgb(254,223,137); /* @kind color */
+  --colors-warning-200: rgb(254,223,137); /* @kind color */
+  --colors-warning-300: rgb(254,200,75); /* @kind color */
+  --colors-warning-400-2: rgb(253,176,34); /* @kind color */
+  --colors-warning-400-3: rgb(253,176,34); /* @kind color */
+  --colors-warning-400: rgb(253,176,34); /* @kind color */
+  --colors-warning-50-2: rgb(255,250,235); /* @kind color */
+  --colors-warning-500-2: rgb(247,144,9); /* @kind color */
+  --colors-warning-500: rgb(247,144,9); /* @kind color */
+  --colors-warning-50: rgb(255,250,235); /* @kind color */
+  --colors-warning-600-2: rgb(220,104,3); /* @kind color */
+  --colors-warning-600: rgb(220,104,3); /* @kind color */
+  --colors-warning-700-2: rgb(181,71,8); /* @kind color */
+  --colors-warning-700: rgb(181,71,8); /* @kind color */
+  --colors-warning-800: rgb(147,55,13); /* @kind color */
+  --colors-warning-900-2: rgb(122,46,14); /* @kind color */
+  --colors-warning-900: rgb(122,46,14); /* @kind color */
+  --colors-warning-950-2: rgb(78,29,9); /* @kind color */
+  --colors-warning-950: rgb(78,29,9); /* @kind color */
+  --column-counts-column-default: 12;
+  --column-counts-column-tablet: 6;
+  --column-counts-column-xs: 4;
+  --component-colors-alpha-alpha-black-100-2: rgb(0,0,0); /* @kind color */
+  --component-colors-alpha-alpha-black-100: rgb(0,0,0); /* @kind color */
+  --component-colors-alpha-alpha-black-20: rgba(0,0,0,0.2); /* @kind color */
+  --component-colors-alpha-alpha-white-100-2: rgb(255,255,255); /* @kind color */
+  --component-colors-alpha-alpha-white-100: rgb(255,255,255); /* @kind color */
+  --component-colors-alpha-alpha-white-10: rgba(255,255,255,0.1); /* @kind color */
+  --component-colors-alpha-alpha-white-20: rgba(255,255,255,0.2); /* @kind color */
+  --component-colors-alpha-alpha-white-30: rgba(255,255,255,0.3); /* @kind color */
+  --component-colors-alpha-alpha-white-40: rgba(255,255,255,0.4); /* @kind color */
+  --component-colors-components-app-store-badges-app-store-badge-border: rgb(166,166,166); /* @kind color */
+  --component-colors-components-buttons-button-destructive-primary-icon-hover: var(--colors-error-200); /* @kind color */
+  --component-colors-components-buttons-button-destructive-primary-icon: var(--colors-error-300); /* @kind color */
+  --component-colors-components-buttons-button-primary-icon-2: var(--colors-brand-300); /* @kind color */
+  --component-colors-components-buttons-button-primary-icon-hover-2: var(--colors-brand-200); /* @kind color */
+  --component-colors-components-buttons-button-primary-icon-hover: var(--colors-brand-200); /* @kind color */
+  --component-colors-components-buttons-button-primary-icon: var(--colors-brand-300); /* @kind color */
+  --component-colors-components-icons-featured-icons-featured-icon-light-fg-brand-2: var(--colors-brand-600); /* @kind color */
+  --component-colors-components-icons-featured-icons-featured-icon-light-fg-brand: var(--colors-brand-600); /* @kind color */
+  --component-colors-components-icons-featured-icons-featured-icon-light-fg-error: var(--colors-error-600); /* @kind color */
+  --component-colors-components-icons-featured-icons-featured-icon-light-fg-gray-2: var(--colors-gray-light-mode-500); /* @kind color */
+  --component-colors-components-icons-featured-icons-featured-icon-light-fg-gray: var(--colors-gray-light-mode-500); /* @kind color */
+  --component-colors-components-icons-featured-icons-featured-icon-light-fg-success-2: var(--colors-success-600); /* @kind color */
+  --component-colors-components-icons-featured-icons-featured-icon-light-fg-success: var(--colors-success-600); /* @kind color */
+  --component-colors-components-icons-featured-icons-featured-icon-light-fg-warning: var(--colors-warning-600); /* @kind color */
+  --component-colors-components-toggles-toggle-border-2: var(--colors-gray-light-mode-300); /* @kind color */
+  --component-colors-components-toggles-toggle-border: var(--colors-gray-light-mode-300); /* @kind color */
+  --component-colors-components-toggles-toggle-button-fg-disabled-2: var(--colors-gray-light-mode-50); /* @kind color */
+  --component-colors-components-toggles-toggle-button-fg-disabled: var(--colors-gray-light-mode-50); /* @kind color */
+  --component-colors-components-toggles-toggle-slim-border-pressed-2: var(--colors-background-bg-brand-solid); /* @kind color */
+  --component-colors-components-toggles-toggle-slim-border-pressed-hover-2: var(--colors-background-bg-brand-solid-hover); /* @kind color */
+  --component-colors-components-toggles-toggle-slim-border-pressed-hover: var(--colors-background-bg-brand-solid-hover); /* @kind color */
+  --component-colors-components-toggles-toggle-slim-border-pressed: var(--colors-background-bg-brand-solid); /* @kind color */
+  --component-colors-components-tooltips-tooltip-supporting-text-2: var(--colors-gray-light-mode-300); /* @kind color */
+  --component-colors-components-tooltips-tooltip-supporting-text: var(--colors-gray-light-mode-300); /* @kind color */
+  --component-colors-utility-blue-dark-utility-blue-dark-600-2: var(--colors-blue-dark-600); /* @kind color */
+  --component-colors-utility-blue-dark-utility-blue-dark-600: var(--colors-blue-dark-600); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-100-2: var(--colors-blue-light-100); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-100-3: var(--colors-extra-blues-blue-light-100); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-100: var(--colors-blue-light-100); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-200-2: var(--colors-blue-light-200); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-200-3: var(--colors-extra-blues-blue-light-200); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-200: var(--colors-blue-light-200); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-400-2: var(--colors-blue-light-400); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-400-3: var(--colors-extra-blues-blue-light-400); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-400: var(--colors-blue-light-400); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-50-2: var(--colors-blue-light-50); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-50-3: var(--colors-extra-blues-blue-light-50); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-500-2: var(--colors-blue-light-500); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-500-3: var(--colors-extra-blues-blue-light-500); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-500: var(--colors-blue-light-500); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-50: var(--colors-blue-light-50); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-700-2: var(--colors-blue-light-700); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-700-3: var(--colors-extra-blues-blue-light-700); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-700: var(--colors-blue-light-700); /* @kind color */
+  --component-colors-utility-blue-utility-blue-100-2: var(--colors-blue-100); /* @kind color */
+  --component-colors-utility-blue-utility-blue-100-3: var(--colors-extra-blues-blue-100); /* @kind color */
+  --component-colors-utility-blue-utility-blue-100: var(--colors-blue-100); /* @kind color */
+  --component-colors-utility-blue-utility-blue-200-2: var(--colors-blue-200); /* @kind color */
+  --component-colors-utility-blue-utility-blue-200-3: var(--colors-extra-blues-blue-200); /* @kind color */
+  --component-colors-utility-blue-utility-blue-200: var(--colors-blue-200); /* @kind color */
+  --component-colors-utility-blue-utility-blue-400-2: var(--colors-blue-400); /* @kind color */
+  --component-colors-utility-blue-utility-blue-400-3: var(--colors-extra-blues-blue-400); /* @kind color */
+  --component-colors-utility-blue-utility-blue-400: var(--colors-blue-400); /* @kind color */
+  --component-colors-utility-blue-utility-blue-50-2: var(--colors-blue-50); /* @kind color */
+  --component-colors-utility-blue-utility-blue-50-3: var(--colors-extra-blues-blue-50); /* @kind color */
+  --component-colors-utility-blue-utility-blue-500-2: var(--colors-blue-500); /* @kind color */
+  --component-colors-utility-blue-utility-blue-500-3: var(--colors-extra-blues-blue-500); /* @kind color */
+  --component-colors-utility-blue-utility-blue-500: var(--colors-blue-500); /* @kind color */
+  --component-colors-utility-blue-utility-blue-50: var(--colors-blue-50); /* @kind color */
+  --component-colors-utility-blue-utility-blue-700-2: var(--colors-blue-700); /* @kind color */
+  --component-colors-utility-blue-utility-blue-700-3: var(--colors-extra-blues-blue-700); /* @kind color */
+  --component-colors-utility-blue-utility-blue-700: var(--colors-blue-700); /* @kind color */
+  --component-colors-utility-brand-utility-brand-100-2: var(--colors-brand-100); /* @kind color */
+  --component-colors-utility-brand-utility-brand-100-3: var(--colors-brand-100-2); /* @kind color */
+  --component-colors-utility-brand-utility-brand-100: var(--colors-brand-100); /* @kind color */
+  --component-colors-utility-brand-utility-brand-200-2: var(--colors-brand-200); /* @kind color */
+  --component-colors-utility-brand-utility-brand-200: var(--colors-brand-200); /* @kind color */
+  --component-colors-utility-brand-utility-brand-400-2: var(--colors-brand-400); /* @kind color */
+  --component-colors-utility-brand-utility-brand-400-3: var(--colors-brand-400-2); /* @kind color */
+  --component-colors-utility-brand-utility-brand-400: var(--colors-brand-400); /* @kind color */
+  --component-colors-utility-brand-utility-brand-50-2: var(--colors-brand-50); /* @kind color */
+  --component-colors-utility-brand-utility-brand-500-2: var(--colors-brand-500); /* @kind color */
+  --component-colors-utility-brand-utility-brand-500-3: var(--colors-brand-500-2); /* @kind color */
+  --component-colors-utility-brand-utility-brand-500: var(--colors-brand-500); /* @kind color */
+  --component-colors-utility-brand-utility-brand-50: var(--colors-brand-50); /* @kind color */
+  --component-colors-utility-brand-utility-brand-600-2: var(--colors-brand-600); /* @kind color */
+  --component-colors-utility-brand-utility-brand-600-3: var(--colors-brand-600-2); /* @kind color */
+  --component-colors-utility-brand-utility-brand-600: var(--colors-brand-600); /* @kind color */
+  --component-colors-utility-brand-utility-brand-700-2: var(--colors-brand-700); /* @kind color */
+  --component-colors-utility-brand-utility-brand-700: var(--colors-brand-700); /* @kind color */
+  --component-colors-utility-error-utility-error-100-2: var(--colors-error-100); /* @kind color */
+  --component-colors-utility-error-utility-error-100-3: var(--colors-error-100-2); /* @kind color */
+  --component-colors-utility-error-utility-error-100: var(--colors-error-100); /* @kind color */
+  --component-colors-utility-error-utility-error-200-2: var(--colors-error-200); /* @kind color */
+  --component-colors-utility-error-utility-error-200: var(--colors-error-200); /* @kind color */
+  --component-colors-utility-error-utility-error-400-2: var(--colors-error-400); /* @kind color */
+  --component-colors-utility-error-utility-error-400-3: var(--colors-error-400-2); /* @kind color */
+  --component-colors-utility-error-utility-error-400: var(--colors-error-400); /* @kind color */
+  --component-colors-utility-error-utility-error-50-2: var(--colors-error-50); /* @kind color */
+  --component-colors-utility-error-utility-error-500-2: var(--colors-error-500); /* @kind color */
+  --component-colors-utility-error-utility-error-500-3: var(--colors-error-500-2); /* @kind color */
+  --component-colors-utility-error-utility-error-500: var(--colors-error-500); /* @kind color */
+  --component-colors-utility-error-utility-error-50: var(--colors-error-50); /* @kind color */
+  --component-colors-utility-error-utility-error-600-2: var(--colors-error-600); /* @kind color */
+  --component-colors-utility-error-utility-error-600-3: var(--colors-error-600-3); /* @kind color */
+  --component-colors-utility-error-utility-error-600: var(--colors-error-600); /* @kind color */
+  --component-colors-utility-error-utility-error-700-2: var(--colors-error-700); /* @kind color */
+  --component-colors-utility-error-utility-error-700: var(--colors-error-700); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-100-2: var(--colors-gray-blue-100); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-100-3: var(--colors-extra-grays-gray-blue-100); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-100: var(--colors-gray-blue-100); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-200-2: var(--colors-gray-blue-200); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-200-3: var(--colors-extra-grays-gray-blue-200); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-200: var(--colors-gray-blue-200); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-400-2: var(--colors-gray-blue-400); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-400-3: var(--colors-extra-grays-gray-blue-400); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-400: var(--colors-gray-blue-400); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-50-2: var(--colors-gray-blue-50); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-50-3: var(--colors-extra-grays-gray-blue-50); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-500-2: var(--colors-gray-blue-500); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-500-3: var(--colors-extra-grays-gray-blue-500); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-500: var(--colors-gray-blue-500); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-50: var(--colors-gray-blue-50); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-600-2: var(--colors-gray-blue-600); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-600-3: var(--colors-extra-grays-gray-blue-600); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-600: var(--colors-gray-blue-600); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-700-2: var(--colors-gray-blue-700); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-700-3: var(--colors-extra-grays-gray-blue-700); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-700: var(--colors-gray-blue-700); /* @kind color */
+  --component-colors-utility-gray-utility-gray-100-2: var(--colors-gray-light-mode-100); /* @kind color */
+  --component-colors-utility-gray-utility-gray-100-3: var(--colors-l-gray-100); /* @kind color */
+  --component-colors-utility-gray-utility-gray-100: var(--colors-gray-light-mode-100); /* @kind color */
+  --component-colors-utility-gray-utility-gray-200-2: var(--colors-gray-light-mode-200); /* @kind color */
+  --component-colors-utility-gray-utility-gray-200: var(--colors-gray-light-mode-200); /* @kind color */
+  --component-colors-utility-gray-utility-gray-300: var(--colors-gray-light-mode-300); /* @kind color */
+  --component-colors-utility-gray-utility-gray-400-2: var(--colors-gray-light-mode-400); /* @kind color */
+  --component-colors-utility-gray-utility-gray-400-3: var(--colors-l-gray-400); /* @kind color */
+  --component-colors-utility-gray-utility-gray-400: var(--colors-gray-light-mode-400); /* @kind color */
+  --component-colors-utility-gray-utility-gray-50-2: var(--colors-gray-light-mode-50); /* @kind color */
+  --component-colors-utility-gray-utility-gray-500-2: var(--colors-gray-light-mode-500); /* @kind color */
+  --component-colors-utility-gray-utility-gray-500-3: var(--colors-l-gray-500); /* @kind color */
+  --component-colors-utility-gray-utility-gray-500: var(--colors-gray-light-mode-500); /* @kind color */
+  --component-colors-utility-gray-utility-gray-50: var(--colors-gray-light-mode-50); /* @kind color */
+  --component-colors-utility-gray-utility-gray-700-2: var(--colors-gray-light-mode-700); /* @kind color */
+  --component-colors-utility-gray-utility-gray-700: var(--colors-gray-light-mode-700); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-100-2: var(--colors-indigo-100); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-100-3: var(--colors-extra-blues-indigo-100); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-100: var(--colors-indigo-100); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-200-2: var(--colors-indigo-200); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-200-3: var(--colors-extra-blues-indigo-200); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-200: var(--colors-indigo-200); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-400-2: var(--colors-indigo-400); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-400-3: var(--colors-extra-blues-indigo-400); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-400: var(--colors-indigo-400); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-50-2: var(--colors-indigo-50); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-50-3: var(--colors-extra-blues-indigo-50); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-500-2: var(--colors-indigo-500); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-500-3: var(--colors-extra-blues-indigo-500); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-500: var(--colors-indigo-500); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-50: var(--colors-indigo-50); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-600-2: var(--colors-indigo-600); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-600: var(--colors-indigo-600); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-700-2: var(--colors-indigo-700); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-700-3: var(--colors-extra-blues-indigo-700); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-700: var(--colors-indigo-700); /* @kind color */
+  --component-colors-utility-orange-utility-orange-100-2: var(--colors-orange-100); /* @kind color */
+  --component-colors-utility-orange-utility-orange-100-3: var(--colors-extra-orange-yellow-orange-100); /* @kind color */
+  --component-colors-utility-orange-utility-orange-100: var(--colors-orange-100); /* @kind color */
+  --component-colors-utility-orange-utility-orange-200-2: var(--colors-orange-200); /* @kind color */
+  --component-colors-utility-orange-utility-orange-200-3: var(--colors-extra-orange-yellow-orange-200); /* @kind color */
+  --component-colors-utility-orange-utility-orange-200: var(--colors-orange-200); /* @kind color */
+  --component-colors-utility-orange-utility-orange-400-2: var(--colors-orange-400); /* @kind color */
+  --component-colors-utility-orange-utility-orange-400-3: var(--colors-extra-orange-yellow-orange-400); /* @kind color */
+  --component-colors-utility-orange-utility-orange-400: var(--colors-orange-400); /* @kind color */
+  --component-colors-utility-orange-utility-orange-50-2: var(--colors-orange-50); /* @kind color */
+  --component-colors-utility-orange-utility-orange-50-3: var(--colors-extra-orange-yellow-orange-50); /* @kind color */
+  --component-colors-utility-orange-utility-orange-500-2: var(--colors-orange-500); /* @kind color */
+  --component-colors-utility-orange-utility-orange-500-3: var(--colors-extra-orange-yellow-orange-500); /* @kind color */
+  --component-colors-utility-orange-utility-orange-500: var(--colors-orange-500); /* @kind color */
+  --component-colors-utility-orange-utility-orange-50: var(--colors-orange-50); /* @kind color */
+  --component-colors-utility-orange-utility-orange-700-2: var(--colors-orange-700); /* @kind color */
+  --component-colors-utility-orange-utility-orange-700-3: var(--colors-extra-orange-yellow-orange-700); /* @kind color */
+  --component-colors-utility-orange-utility-orange-700: var(--colors-orange-700); /* @kind color */
+  --component-colors-utility-pink-utility-pink-100-2: var(--colors-pink-100); /* @kind color */
+  --component-colors-utility-pink-utility-pink-100-3: var(--colors-extra-purples-pinks-pink-100); /* @kind color */
+  --component-colors-utility-pink-utility-pink-100: var(--colors-pink-100); /* @kind color */
+  --component-colors-utility-pink-utility-pink-200-2: var(--colors-pink-200); /* @kind color */
+  --component-colors-utility-pink-utility-pink-200-3: var(--colors-extra-purples-pinks-pink-200); /* @kind color */
+  --component-colors-utility-pink-utility-pink-200: var(--colors-pink-200); /* @kind color */
+  --component-colors-utility-pink-utility-pink-400-2: var(--colors-pink-400); /* @kind color */
+  --component-colors-utility-pink-utility-pink-400-3: var(--colors-extra-purples-pinks-pink-400); /* @kind color */
+  --component-colors-utility-pink-utility-pink-400: var(--colors-pink-400); /* @kind color */
+  --component-colors-utility-pink-utility-pink-50-2: var(--colors-pink-50); /* @kind color */
+  --component-colors-utility-pink-utility-pink-50-3: var(--colors-extra-purples-pinks-pink-50); /* @kind color */
+  --component-colors-utility-pink-utility-pink-500-2: var(--colors-pink-500); /* @kind color */
+  --component-colors-utility-pink-utility-pink-500-3: var(--colors-extra-purples-pinks-pink-500); /* @kind color */
+  --component-colors-utility-pink-utility-pink-500: var(--colors-pink-500); /* @kind color */
+  --component-colors-utility-pink-utility-pink-50: var(--colors-pink-50); /* @kind color */
+  --component-colors-utility-pink-utility-pink-600-2: var(--colors-pink-600); /* @kind color */
+  --component-colors-utility-pink-utility-pink-600: var(--colors-pink-600); /* @kind color */
+  --component-colors-utility-pink-utility-pink-700-2: var(--colors-pink-700); /* @kind color */
+  --component-colors-utility-pink-utility-pink-700-3: var(--colors-extra-purples-pinks-pink-700); /* @kind color */
+  --component-colors-utility-pink-utility-pink-700: var(--colors-pink-700); /* @kind color */
+  --component-colors-utility-purple-utility-purple-100-2: var(--colors-purple-100); /* @kind color */
+  --component-colors-utility-purple-utility-purple-100-3: var(--colors-extra-purples-pinks-purple-100); /* @kind color */
+  --component-colors-utility-purple-utility-purple-100: var(--colors-purple-100); /* @kind color */
+  --component-colors-utility-purple-utility-purple-200-2: var(--colors-purple-200); /* @kind color */
+  --component-colors-utility-purple-utility-purple-200-3: var(--colors-extra-purples-pinks-purple-200); /* @kind color */
+  --component-colors-utility-purple-utility-purple-200: var(--colors-purple-200); /* @kind color */
+  --component-colors-utility-purple-utility-purple-400-2: var(--colors-purple-400); /* @kind color */
+  --component-colors-utility-purple-utility-purple-400-3: var(--colors-extra-purples-pinks-purple-400); /* @kind color */
+  --component-colors-utility-purple-utility-purple-400: var(--colors-purple-400); /* @kind color */
+  --component-colors-utility-purple-utility-purple-50-2: var(--colors-purple-50); /* @kind color */
+  --component-colors-utility-purple-utility-purple-50-3: var(--colors-extra-purples-pinks-purple-50); /* @kind color */
+  --component-colors-utility-purple-utility-purple-500-2: var(--colors-purple-500); /* @kind color */
+  --component-colors-utility-purple-utility-purple-500-3: var(--colors-extra-purples-pinks-purple-500); /* @kind color */
+  --component-colors-utility-purple-utility-purple-500: var(--colors-purple-500); /* @kind color */
+  --component-colors-utility-purple-utility-purple-50: var(--colors-purple-50); /* @kind color */
+  --component-colors-utility-purple-utility-purple-700-2: var(--colors-purple-700); /* @kind color */
+  --component-colors-utility-purple-utility-purple-700-3: var(--colors-extra-purples-pinks-purple-700); /* @kind color */
+  --component-colors-utility-purple-utility-purple-700: var(--colors-purple-700); /* @kind color */
+  --component-colors-utility-success-utility-success-100-2: var(--colors-success-100); /* @kind color */
+  --component-colors-utility-success-utility-success-100-3: var(--colors-success-100-2); /* @kind color */
+  --component-colors-utility-success-utility-success-100: var(--colors-success-100); /* @kind color */
+  --component-colors-utility-success-utility-success-200-2: var(--colors-success-200); /* @kind color */
+  --component-colors-utility-success-utility-success-200: var(--colors-success-200); /* @kind color */
+  --component-colors-utility-success-utility-success-400-2: var(--colors-success-400); /* @kind color */
+  --component-colors-utility-success-utility-success-400-3: var(--colors-success-400-2); /* @kind color */
+  --component-colors-utility-success-utility-success-400: var(--colors-success-400); /* @kind color */
+  --component-colors-utility-success-utility-success-50-2: var(--colors-success-50); /* @kind color */
+  --component-colors-utility-success-utility-success-500-2: var(--colors-success-500); /* @kind color */
+  --component-colors-utility-success-utility-success-500-3: var(--colors-success-500-2); /* @kind color */
+  --component-colors-utility-success-utility-success-500: var(--colors-success-500); /* @kind color */
+  --component-colors-utility-success-utility-success-50: var(--colors-success-50); /* @kind color */
+  --component-colors-utility-success-utility-success-600-2: var(--colors-success-600); /* @kind color */
+  --component-colors-utility-success-utility-success-600: var(--colors-success-600); /* @kind color */
+  --component-colors-utility-success-utility-success-700-2: var(--colors-success-700); /* @kind color */
+  --component-colors-utility-success-utility-success-700: var(--colors-success-700); /* @kind color */
+  --component-colors-utility-warning-utility-warning-100-2: var(--colors-warning-100); /* @kind color */
+  --component-colors-utility-warning-utility-warning-100-3: var(--colors-warning-100-2); /* @kind color */
+  --component-colors-utility-warning-utility-warning-100: var(--colors-warning-100); /* @kind color */
+  --component-colors-utility-warning-utility-warning-200-2: var(--colors-warning-200); /* @kind color */
+  --component-colors-utility-warning-utility-warning-200: var(--colors-warning-200); /* @kind color */
+  --component-colors-utility-warning-utility-warning-400-2: var(--colors-warning-400); /* @kind color */
+  --component-colors-utility-warning-utility-warning-400-3: var(--colors-warning-400-3); /* @kind color */
+  --component-colors-utility-warning-utility-warning-400: var(--colors-warning-400); /* @kind color */
+  --component-colors-utility-warning-utility-warning-50-2: var(--colors-warning-50); /* @kind color */
+  --component-colors-utility-warning-utility-warning-500-2: var(--colors-warning-500); /* @kind color */
+  --component-colors-utility-warning-utility-warning-500-3: var(--colors-warning-500-2); /* @kind color */
+  --component-colors-utility-warning-utility-warning-500: var(--colors-warning-500); /* @kind color */
+  --component-colors-utility-warning-utility-warning-50: var(--colors-warning-50); /* @kind color */
+  --component-colors-utility-warning-utility-warning-600-2: var(--colors-warning-600); /* @kind color */
+  --component-colors-utility-warning-utility-warning-600: var(--colors-warning-600); /* @kind color */
+  --component-colors-utility-warning-utility-warning-700-2: var(--colors-warning-700); /* @kind color */
+  --component-colors-utility-warning-utility-warning-700: var(--colors-warning-700); /* @kind color */
+  --container-lg: 960;
+  --container-max-width-desktop: var(--spacing-320-1-280px);
+  --container-md-2: 720;
+  --container-md: 720;
+  --container-padding-desktop: var(--spacing-8-32px);
+  --container-padding-mobile: var(--spacing-4-16px);
+  --container-sm: 540;
+  --container-widths-breakpoint-lg: 960;
+  --container-widths-breakpoint-md: 720;
+  --container-widths-breakpoint-sm: 540;
+  --container-widths-breakpoint-xl: 1140;
+  --container-widths-breakpoint-xs: 393;
+  --container-widths-breakpoint-xxl: 1320;
+  --container-xl: 1440;
+  --container-xxl: 1320;
+  --container: 393;
+  --corner-radius-medium: 8;
+  --corner-radius-small: 4;
+  --count: 1;
+  --cyan-100-2: rgb(207,244,252); /* @kind color */
+  --cyan-100: rgb(207,244,252); /* @kind color */
+  --cyan-200-2: rgb(158,234,249); /* @kind color */
+  --cyan-200: rgb(158,234,249); /* @kind color */
+  --cyan-300-2: rgb(110,223,246); /* @kind color */
+  --cyan-300: rgb(110,223,246); /* @kind color */
+  --cyan-400-2: rgb(61,213,243); /* @kind color */
+  --cyan-400: rgb(61,213,243); /* @kind color */
+  --cyan-500-2: rgb(13,202,240); /* @kind color */
+  --cyan-500: rgb(13,202,240); /* @kind color */
+  --cyan-600-2: rgb(10,162,192); /* @kind color */
+  --cyan-600: rgb(10,162,192); /* @kind color */
+  --cyan-700-2: rgb(8,121,144); /* @kind color */
+  --cyan-700: rgb(8,121,144); /* @kind color */
+  --cyan-800-2: rgb(6,75,80); /* @kind color */
+  --cyan-800: rgb(13,82,87); /* @kind color */
+  --cyan-900-2: rgb(8,61,65); /* @kind color */
+  --cyan-900: rgb(3,40,48); /* @kind color */
+  --danger-200-2: rgb(254,161,155); /* @kind color */
+  --danger-200: rgb(254,161,155); /* @kind color */
+  --danger-50: rgb(255,239,238); /* @kind color */
+  --danger-600: rgb(227,59,50); /* @kind color */
+  --danger-700: rgb(219,58,51); /* @kind color */
+  --danger-crimson-warning: rgb(144,31,27); /* @kind color */
+  --danger-red-alert: rgb(218,20,20); /* @kind color */
+  --dark-blue-shades-dark-cyan: rgb(42,112,118); /* @kind color */
+  --dark-blue-shades-pale-cyan: rgb(235,251,252); /* @kind color */
+  --dark-blue-shades-teal: rgb(70,143,148); /* @kind color */
+  --dark-blue-shades-turquoise-blue: rgb(99,173,179); /* @kind color */
+  --dark-grey: rgb(85,85,85); /* @kind color */
+  --display-display-1: 80;
+  --display-display-2: 72;
+  --display-display-3: 64;
+  --display-display-4: 56;
+  --display-display-5: 48;
+  --display-display-6: 40;
+  --effects-focus-rings-focus-ring: var(--colors-brand-500-2); /* @kind color */
+  --effects-shadows-shadow-lg-01: rgba(10,13,18,0.08); /* @kind color */
+  --effects-shadows-shadow-lg-02: rgba(10,13,18,0.03); /* @kind color */
+  --effects-shadows-shadow-lg-03: rgba(10,13,18,0.04); /* @kind color */
+  --effects-shadows-shadow-skeumorphic-inner-border: rgba(10,13,18,0.18); /* @kind color */
+  --effects-shadows-shadow-skeumorphic-inner: rgba(10,13,18,0.05); /* @kind color */
+  --effects-shadows-shadow-xs: rgba(10,13,18,0.05); /* @kind color */
+  --fg-disabled-subtle: var(--colors-l-gray-300); /* @kind color */
+  --fg-quaternary-400: var(--colors-l-gray-400); /* @kind color */
+  --fg-quaternary-hover: var(--colors-l-gray-500); /* @kind color */
+  --fg-white: var(--colors-base-white-3); /* @kind color */
+  --font-family-font-base: "Roboto";
+  --font-family-font-family-body-2: "Inter";
+  --font-family-font-family-body-3: "Inter";
+  --font-family-font-family-body-4: "Inter";
+  --font-family-font-family-body: "Inter";
+  --font-family-font-family-display-2: "Inter";
+  --font-family-font-family-display: "Inter";
+  --font-family-font-heading: "Roboto";
+  --font-size-display-lg: 48;
+  --font-size-display-md: 36;
+  --font-size-display-sm: 30;
+  --font-size-display-xl: 60;
+  --font-size-display-xs-2: 24;
+  --font-size-display-xs: 24;
+  --font-size-text-lg-2: 18;
+  --font-size-text-lg: 18;
+  --font-size-text-md-2: 16;
+  --font-size-text-md-3: 16;
+  --font-size-text-md-4: 16;
+  --font-size-text-md: 16;
+  --font-size-text-sm-2: 14;
+  --font-size-text-sm-3: 14;
+  --font-size-text-sm-4: 14;
+  --font-size-text-sm: 14;
+  --font-size-text-xl-2: 20;
+  --font-size-text-xl: 20;
+  --font-size-text-xs-2: 12;
+  --font-size-text-xs-3: 12;
+  --font-size-text-xs: 12;
+  --font-weight-fw-bold-700: "Bold";
+  --font-weight-fw-light-300: "Light";
+  --font-weight-fw-normal-400: "Regular";
+  --font-weight-fw-semibold-600: "Semibold";
+  --font-weight-medium-2: "Medium";
+  --font-weight-medium: "Medium";
+  --font-weight-regular-2: "Regular";
+  --font-weight-regular-3: "Regular";
+  --font-weight-regular-4: "Regular";
+  --font-weight-regular: "Regular";
+  --font-weight-semibold-2: "Semibold";
+  --font-weight-semibold-3: "Semibold";
+  --font-weight-semibold: "Semibold";
+  --frame-widths-frame-lg: 1280;
+  --frame-widths-frame-md: 768;
+  --frame-widths-frame-sm: 600;
+  --frame-widths-frame-xl: 1440;
+  --frame-widths-frame-xs: 393;
+  --frame-widths-frame-xxl: 1650;
+  --gap-0: 0;
+  --gap-1: 4;
+  --gap-2: 8;
+  --gap-3: 16;
+  --gap-4: 24;
+  --gap-5: 48;
+  --gradient-overlay-selected-gray-2: rgba(116,122,139,0.15); /* @kind color */
+  --gradient-overlay-selected-gray-3: rgba(116,122,139,0.15); /* @kind color */
+  --gradient-overlay-selected-gray: rgba(116,122,139,0.15); /* @kind color */
+  --gray-100-2: rgb(248,249,250); /* @kind color */
+  --gray-100: rgb(104,114,125); /* @kind color */
+  --gray-150: rgb(243,243,243); /* @kind color */
+  --gray-200: rgb(233,236,239); /* @kind color */
+  --gray-25-2: rgb(151,154,160); /* @kind color */
+  --gray-25: rgb(151,154,160); /* @kind color */
+  --gray-300: rgb(222,226,230); /* @kind color */
+  --gray-400: rgb(206,212,218); /* @kind color */
+  --gray-50-2: rgb(254,254,254); /* @kind color */
+  --gray-50-3: rgb(133,140,149); /* @kind color */
+  --gray-50-4: rgb(133,140,149); /* @kind color */
+  --gray-500: rgb(173,181,189); /* @kind color */
+  --gray-50: rgb(133,140,149); /* @kind color */
+  --gray-600-2: rgb(56,61,67); /* @kind color */
+  --gray-600: rgb(108,117,125); /* @kind color */
+  --gray-700-2: rgb(73,80,87); /* @kind color */
+  --gray-700-3: rgb(50,53,57); /* @kind color */
+  --gray-700: rgb(50,53,57); /* @kind color */
+  --gray-800-2: rgb(52,58,64); /* @kind color */
+  --gray-800: rgb(43,45,47); /* @kind color */
+  --gray-900-2: rgb(33,37,41); /* @kind color */
+  --gray-900-3: rgb(30,30,30); /* @kind color */
+  --gray-900: rgb(37,37,37); /* @kind color */
+  --gray-950: rgb(24,24,24); /* @kind color */
+  --gray-black: rgb(0,0,0); /* @kind color */
+  --gray-white: rgb(255,255,255); /* @kind color */
+  --grayish-black-2: rgb(68,68,68); /* @kind color */
+  --grayish-black: rgb(68,68,68); /* @kind color */
+  --green-100-2: rgb(209,231,221); /* @kind color */
+  --green-100: rgb(209,231,221); /* @kind color */
+  --green-200-2: rgb(163,207,187); /* @kind color */
+  --green-200: rgb(163,207,187); /* @kind color */
+  --green-300-2: rgb(117,183,152); /* @kind color */
+  --green-300: rgb(117,183,152); /* @kind color */
+  --green-400-2: rgb(71,159,118); /* @kind color */
+  --green-400: rgb(71,159,118); /* @kind color */
+  --green-500-2: rgb(25,135,84); /* @kind color */
+  --green-500: rgb(25,135,84); /* @kind color */
+  --green-50: rgb(240,253,250); /* @kind color */
+  --green-600-2: rgb(20,108,67); /* @kind color */
+  --green-600: rgb(20,108,67); /* @kind color */
+  --green-700-2: rgb(15,81,50); /* @kind color */
+  --green-700: rgb(15,81,50); /* @kind color */
+  --green-800-2: rgb(10,54,34); /* @kind color */
+  --green-800: rgb(10,54,34); /* @kind color */
+  --green-900-2: rgb(5,27,17); /* @kind color */
+  --green-900: rgb(5,27,17); /* @kind color */
+  --grey-100: var(--gray-100-2); /* @kind color */
+  --grey-200: var(--gray-200); /* @kind color */
+  --grey-300: rgb(222,226,230); /* @kind color */
+  --grey-400: rgb(206,212,218); /* @kind color */
+  --grey-500: rgb(173,181,189); /* @kind color */
+  --grey-50: var(--gray-50-2); /* @kind color */
+  --grey-550: rgb(164,167,174); /* @kind color */
+  --grey-600: rgb(108,117,125); /* @kind color */
+  --grey-700: rgb(73,80,87); /* @kind color */
+  --grey-800: rgb(52,58,64); /* @kind color */
+  --grey-900: rgb(33,37,41); /* @kind color */
+  --grey-black: rgb(0,0,0); /* @kind color */
+  --greys-ash-grey: rgb(174,174,174); /* @kind color */
+  --greys-charcoa-grey: rgb(144,144,144); /* @kind color */
+  --greys-dark-grey: rgb(85,85,85); /* @kind color */
+  --greys-deepgray: rgb(84,88,96); /* @kind color */
+  --greys-grayish-black: rgb(68,68,68); /* @kind color */
+  --greys-jet-black: rgb(51,51,51); /* @kind color */
+  --greys-light-greyish-blue: rgb(235,238,242); /* @kind color */
+  --greys-silver-grey: rgb(203,203,203); /* @kind color */
+  --greys-slate-grey: rgb(115,115,115); /* @kind color */
+  --grid-layout-breakpoint: var(--frame-widths-frame-xl);
+  --grid-layout-columns: var(--column-counts-column-default);
+  --grid-layout-gutter: var(--gutters-gutter-default);
+  --grid-layout-margin: var(--margins-margin-xl);
+  --gutters-gutter-default: 30;
+  --gutters-gutter-mobile: 16;
+  --headings-h1: 40;
+  --headings-h2: 32;
+  --headings-h3: 28;
+  --headings-h4: 24;
+  --headings-h5: 20;
+  --headings-h6: 16;
+  --hitbox: rgba(255,255,255,0); /* @kind color */
+  --icon-default-default: var(--gray-900-3); /* @kind color */
+  --indigo-100-2: rgb(224,207,252); /* @kind color */
+  --indigo-100: rgb(224,207,252); /* @kind color */
+  --indigo-200-2: rgb(194,159,250); /* @kind color */
+  --indigo-200: rgb(194,159,250); /* @kind color */
+  --indigo-300-2: rgb(163,112,247); /* @kind color */
+  --indigo-300: rgb(163,112,247); /* @kind color */
+  --indigo-400-2: rgb(133,64,245); /* @kind color */
+  --indigo-400: rgb(133,64,245); /* @kind color */
+  --indigo-500-2: rgb(102,16,242); /* @kind color */
+  --indigo-500: rgb(102,16,242); /* @kind color */
+  --indigo-600-2: rgb(82,13,194); /* @kind color */
+  --indigo-600: rgb(82,13,194); /* @kind color */
+  --indigo-700-2: rgb(61,10,145); /* @kind color */
+  --indigo-700: rgb(61,10,145); /* @kind color */
+  --indigo-800-2: rgb(41,6,97); /* @kind color */
+  --indigo-800: rgb(41,6,97); /* @kind color */
+  --indigo-900-2: rgb(20,3,48); /* @kind color */
+  --indigo-900: rgb(20,3,48); /* @kind color */
+  --jet-black: rgb(51,51,51); /* @kind color */
+  --lh-1: 120;
+  --lh-base: 150;
+  --lh-lg: 200;
+  --lh-sm: 125;
+  --line-height-display-lg: 60;
+  --line-height-display-md: 44;
+  --line-height-display-sm: 38;
+  --line-height-display-xl: 72;
+  --line-height-display-xs-2: 32;
+  --line-height-display-xs: 32;
+  --line-height-text-lg-2: 28;
+  --line-height-text-lg: 28;
+  --line-height-text-md-2: 24;
+  --line-height-text-md-3: 24;
+  --line-height-text-md: 24;
+  --line-height-text-sm-2: 20;
+  --line-height-text-sm-3: 20;
+  --line-height-text-sm: 20;
+  --line-height-text-xl-2: 30;
+  --line-height-text-xl: 30;
+  --line-height-text-xs-2: 18;
+  --line-height-text-xs-3: 18;
+  --line-height-text-xs: 18;
+  --line-heights-lh-base: 1.5;
+  --line-heights-ln-lg: 2;
+  --line-heights-ln-sm: 1.25;
+  --m-0: 0;
+  --m-1: 4;
+  --m-2: 8;
+  --m-3: 16;
+  --m-4: 24;
+  --m-5: 48;
+  --main-system-10px-2: 10;
+  --main-system-10px-3: 10;
+  --main-system-10px: 10;
+  --main-system-128px: 128;
+  --main-system-12px-2: 12;
+  --main-system-12px-3: 12;
+  --main-system-12px-4: 12;
+  --main-system-12px: 12;
+  --main-system-14px-2: 14;
+  --main-system-14px: 14;
+  --main-system-16px-2: 16;
+  --main-system-16px-3: 16;
+  --main-system-16px: 16;
+  --main-system-1px: 1;
+  --main-system-20px-2: 20;
+  --main-system-20px: 20;
+  --main-system-24px-2: 24;
+  --main-system-24px: 24;
+  --main-system-2px-2: 2;
+  --main-system-2px: 2;
+  --main-system-4px-2: 4;
+  --main-system-4px-3: 4;
+  --main-system-4px-4: 4;
+  --main-system-4px: 4;
+  --main-system-6px-2: 6;
+  --main-system-6px-3: 6;
+  --main-system-6px-4: 6;
+  --main-system-6px: 6;
+  --main-system-8px-2: 8;
+  --main-system-8px-3: 8;
+  --main-system-8px-4: 8;
+  --main-system-8px: 8;
+  --margins-margin-lg: 47;
+  --margins-margin-md: 39;
+  --margins-margin-sm: 45;
+  --margins-margin-xl: 165;
+  --margins-margin-xs: 16;
+  --margins-margin-xxl: 165;
+  --medium: 8;
+  --neutral-200-2: rgb(249,249,249); /* @kind color */
+  --neutral-200: rgb(249,249,249); /* @kind color */
+  --neutral-300: rgb(247,247,248); /* @kind color */
+  --neutral-500-2: rgb(239,239,241); /* @kind color */
+  --neutral-500: rgb(239,239,241); /* @kind color */
+  --neutral-50: rgb(250,251,252); /* @kind color */
+  --neutral-600-2: rgb(234,235,240); /* @kind color */
+  --neutral-600: rgb(234,235,240); /* @kind color */
+  --neutral-700-2: rgb(229,229,231); /* @kind color */
+  --neutral-700-3: rgb(229,229,231); /* @kind color */
+  --neutral-700: rgb(229,229,231); /* @kind color */
+  --neutral-800-2: rgb(193,195,199); /* @kind color */
+  --neutral-800: rgb(193,195,199); /* @kind color */
+  --neutral-950: rgb(149,153,161); /* @kind color */
+  --off-white: rgb(250,251,252); /* @kind color */
+  --orange-100-2: rgb(255,229,208); /* @kind color */
+  --orange-100: rgb(255,229,208); /* @kind color */
+  --orange-200-2: rgb(254,203,161); /* @kind color */
+  --orange-200: rgb(254,203,161); /* @kind color */
+  --orange-300-2: rgb(254,178,114); /* @kind color */
+  --orange-300: rgb(254,178,114); /* @kind color */
+  --orange-400-2: rgb(253,152,67); /* @kind color */
+  --orange-400: rgb(253,152,67); /* @kind color */
+  --orange-500-2: rgb(253,126,20); /* @kind color */
+  --orange-500: rgb(253,126,20); /* @kind color */
+  --orange-600-2: rgb(202,101,16); /* @kind color */
+  --orange-600: rgb(202,101,16); /* @kind color */
+  --orange-700-2: rgb(152,76,12); /* @kind color */
+  --orange-700: rgb(152,76,12); /* @kind color */
+  --orange-800-2: rgb(101,50,8); /* @kind color */
+  --orange-800: rgb(101,50,8); /* @kind color */
+  --orange-900-2: rgb(51,25,4); /* @kind color */
+  --orange-900: rgb(51,25,4); /* @kind color */
+  --orange-shades-deep-matcha: rgb(166,99,0); /* @kind color */
+  --p-0: 0;
+  --p-1: 4;
+  --p-2: 8;
+  --p-3: 16;
+  --p-4: 24;
+  --p-5: 48;
+  --pale-greyish-blue: rgb(244,246,249); /* @kind color */
+  --paragraph-max-width: var(--spacing-180-720px);
+  --paragraphs-body-lead: 20;
+  --paragraphs-body-p: 16;
+  --paragraphs-body-small: 14;
+  --pink-100-2: rgb(247,214,230); /* @kind color */
+  --pink-100: rgb(247,214,230); /* @kind color */
+  --pink-200-2: rgb(239,173,206); /* @kind color */
+  --pink-200: rgb(239,173,206); /* @kind color */
+  --pink-300-2: rgb(230,133,181); /* @kind color */
+  --pink-300: rgb(230,133,181); /* @kind color */
+  --pink-400-2: rgb(222,92,157); /* @kind color */
+  --pink-400: rgb(222,92,157); /* @kind color */
+  --pink-500-2: rgb(214,51,132); /* @kind color */
+  --pink-500: rgb(214,51,132); /* @kind color */
+  --pink-600-2: rgb(171,41,106); /* @kind color */
+  --pink-600: rgb(171,41,106); /* @kind color */
+  --pink-700-2: rgb(128,31,79); /* @kind color */
+  --pink-700: rgb(128,31,79); /* @kind color */
+  --pink-800-2: rgb(86,20,53); /* @kind color */
+  --pink-800: rgb(86,20,53); /* @kind color */
+  --pink-900-2: rgb(43,10,26); /* @kind color */
+  --pink-900: rgb(43,10,26); /* @kind color */
+  --primary-200-2: rgb(144,194,255); /* @kind color */
+  --primary-200: rgb(144,194,255); /* @kind color */
+  --primary-25: rgb(236,244,252); /* @kind color */
+  --primary-400-2: rgb(77,156,255); /* @kind color */
+  --primary-400: rgb(77,156,255); /* @kind color */
+  --primary-500: rgb(44,138,255); /* @kind color */
+  --primary-600: rgb(10,119,255); /* @kind color */
+  --primary-700: rgb(14,105,226); /* @kind color */
+  --primary-aqua: rgb(0,182,189); /* @kind color */
+  --primary-color: rgb(13,82,87); /* @kind color */
+  --primary-colorlight: rgb(0,182,189); /* @kind color */
+  --primary-sea-depths: rgb(13,82,87); /* @kind color */
+  --pure-white: rgb(255,255,255); /* @kind color */
+  --purple-100-2: rgb(226,217,243); /* @kind color */
+  --purple-100: rgb(226,217,243); /* @kind color */
+  --purple-200-2: rgb(197,179,230); /* @kind color */
+  --purple-200-3: rgb(197,179,230); /* @kind color */
+  --purple-200-4: rgb(171,167,253); /* @kind color */
+  --purple-200: rgb(171,167,253); /* @kind color */
+  --purple-300-2: rgb(169,142,218); /* @kind color */
+  --purple-300: rgb(169,142,218); /* @kind color */
+  --purple-400-2: rgb(140,104,205); /* @kind color */
+  --purple-400: rgb(140,104,205); /* @kind color */
+  --purple-500-2: rgb(111,66,193); /* @kind color */
+  --purple-500: rgb(111,66,193); /* @kind color */
+  --purple-50: rgb(236,235,255); /* @kind color */
+  --purple-600-2: rgb(89,53,154); /* @kind color */
+  --purple-600-3: rgb(89,53,154); /* @kind color */
+  --purple-600: rgb(87,78,250); /* @kind color */
+  --purple-700-2: rgb(67,40,116); /* @kind color */
+  --purple-700-3: rgb(67,40,116); /* @kind color */
+  --purple-700: rgb(70,62,227); /* @kind color */
+  --purple-800-2: rgb(44,26,77); /* @kind color */
+  --purple-800: rgb(44,26,77); /* @kind color */
+  --purple-900-2: rgb(22,13,39); /* @kind color */
+  --purple-900: rgb(22,13,39); /* @kind color */
+  --purple-deep-blueberry-night: rgb(70,62,227); /* @kind color */
+  --purple-deep-royal-plum: rgb(140,107,159); /* @kind color */
+  --radius-0: 0;
+  --radius-1: 3.2;
+  --radius-2: 4;
+  --radius-2xl: 16;
+  --radius-3: 4.8;
+  --radius-3xl: 20;
+  --radius-4: 6;
+  --radius-5: 8;
+  --radius-full-2: 9999;
+  --radius-full-3: 9999;
+  --radius-full: 9999;
+  --radius-lg-2: 10;
+  --radius-lg: 10;
+  --radius-md-2: 8;
+  --radius-md-3: 8;
+  --radius-md-4: 8;
+  --radius-md: 8;
+  --radius-none-2: 0;
+  --radius-none: 0;
+  --radius-sm-2: 6;
+  --radius-sm-3: 6;
+  --radius-sm: 6;
+  --radius-xl-2: 12;
+  --radius-xl-3: 12;
+  --radius-xl: 12;
+  --radius-xs-2: 4;
+  --radius-xs-3: 4;
+  --radius-xs: 4;
+  --radius-xxs: 2;
+  --red-100-2: rgb(248,215,218); /* @kind color */
+  --red-100-5: rgb(210,244,234); /* @kind color */
+  --red-100: rgb(248,215,218); /* @kind color */
+  --red-200-2: rgb(241,174,181); /* @kind color */
+  --red-200: rgb(241,174,181); /* @kind color */
+  --red-300-2: rgb(234,134,143); /* @kind color */
+  --red-300: rgb(234,134,143); /* @kind color */
+  --red-400-2: rgb(227,93,106); /* @kind color */
+  --red-400: rgb(227,93,106); /* @kind color */
+  --red-500-2: rgb(217,45,32); /* @kind color */
+  --red-500-5: rgb(32,201,151); /* @kind color */
+  --red-500: var(--red-500-2); /* @kind color */
+  --red-50: rgb(254,243,242); /* @kind color */
+  --red-600-2: rgb(180,35,24); /* @kind color */
+  --red-600: var(--red-600-2); /* @kind color */
+  --red-700-2: rgb(153,10,0); /* @kind color */
+  --red-700-6: rgb(8,121,144); /* @kind color */
+  --red-700: var(--red-700-2); /* @kind color */
+  --red-800-2: rgb(88,21,28); /* @kind color */
+  --red-800-4: rgb(10,54,34); /* @kind color */
+  --red-800-6: rgb(13,82,87); /* @kind color */
+  --red-800: rgb(88,21,28); /* @kind color */
+  --red-900-2: rgb(44,11,14); /* @kind color */
+  --red-900: rgb(44,11,14); /* @kind color */
+  --rounded-circle: 9999;
+  --rounded-pill: 4999.5;
+  --roundness-full-inside-2: var(--main-system-128px);
+  --roundness-full-inside-3: var(--main-system-128px);
+  --roundness-full-inside: var(--main-system-128px);
+  --roundness-round-inside-2: var(--main-system-6px);
+  --roundness-round-inside-3: var(--main-system-6px);
+  --roundness-round-inside-4: var(--main-system-6px);
+  --roundness-round-inside: var(--main-system-6px);
+  --roundness-round-outside-2: var(--main-system-12px);
+  --roundness-round-outside: var(--main-system-12px);
+  --roundness-square-inside-2: var(--main-system-1px);
+  --roundness-square-inside: var(--main-system-1px);
+  --spacing-0-0px: 0;
+  --spacing-0-5-2px: 2;
+  --spacing-1-4px: 4;
+  --spacing-1-5-6px: 6;
+  --spacing-10-40px: 40;
+  --spacing-10xl: var(--spacing-32-128px);
+  --spacing-12-48px: 48;
+  --spacing-16-64px: 64;
+  --spacing-180-720px: 720;
+  --spacing-192-768px: 768;
+  --spacing-2-8px: 8;
+  --spacing-20-80px: 80;
+  --spacing-24-96px: 96;
+  --spacing-256-1-024px: 1024;
+  --spacing-2xl-2: var(--spacing-values-5-20px);
+  --spacing-2xl-3: var(--spacing-5-20px);
+  --spacing-2xl: var(--spacing-5-20px);
+  --spacing-3-12px: 12;
+  --spacing-32-128px: 128;
+  --spacing-320-1-280px: 1280;
+  --spacing-3xl-2: var(--spacing-6-24px);
+  --spacing-3xl-3: var(--spacing-values-6-24px);
+  --spacing-3xl: var(--spacing-6-24px);
+  --spacing-4-16px: 16;
+  --spacing-4xl-2: var(--spacing-8-32px);
+  --spacing-4xl-3: var(--spacing-values-8-32px);
+  --spacing-4xl: var(--spacing-8-32px);
+  --spacing-5-20px: 20;
+  --spacing-5xl-2: var(--spacing-10-40px);
+  --spacing-5xl: var(--spacing-10-40px);
+  --spacing-6-24px: 24;
+  --spacing-6xl: var(--spacing-12-48px);
+  --spacing-7xl: var(--spacing-16-64px);
+  --spacing-8-32px: 32;
+  --spacing-80-320px: 320;
+  --spacing-8xl: var(--spacing-20-80px);
+  --spacing-9xl: var(--spacing-24-96px);
+  --spacing-lg-2: var(--spacing-3-12px);
+  --spacing-lg-3: var(--spacing-values-3-12px);
+  --spacing-lg: var(--spacing-3-12px);
+  --spacing-md-2: var(--spacing-2-8px);
+  --spacing-md-3: var(--spacing-values-2-8px);
+  --spacing-md: var(--spacing-2-8px);
+  --spacing-none-2: var(--spacing-values-0-0px);
+  --spacing-none-3: var(--spacing-0-0px);
+  --spacing-none: var(--spacing-0-0px);
+  --spacing-sm-2: var(--spacing-1-5-6px);
+  --spacing-sm-3: var(--spacing-values-1-5-6px);
+  --spacing-sm: var(--spacing-1-5-6px);
+  --spacing-values-0-0px: 0;
+  --spacing-values-0-5-2px: 2;
+  --spacing-values-1-4px: 4;
+  --spacing-values-1-5-6px: 6;
+  --spacing-values-2-8px: 8;
+  --spacing-values-3-12px: 12;
+  --spacing-values-4-16px: 16;
+  --spacing-values-5-20px: 20;
+  --spacing-values-6-24px: 24;
+  --spacing-values-8-32px: 32;
+  --spacing-xl-2: var(--spacing-4-16px);
+  --spacing-xl-3: var(--spacing-values-4-16px);
+  --spacing-xl: var(--spacing-4-16px);
+  --spacing-xs-2: var(--spacing-1-4px);
+  --spacing-xs-3: var(--spacing-1-4px);
+  --spacing-xs-4: var(--spacing-values-1-4px);
+  --spacing-xs-5: var(--spacing-1-4px);
+  --spacing-xs: var(--spacing-1-4px);
+  --spacing-xxs-2: var(--spacing-0-5-2px);
+  --spacing-xxs-3: var(--spacing-values-0-5-2px);
+  --spacing-xxs: var(--spacing-0-5-2px);
+  --states-info: rgb(46,90,172); /* @kind color */
+  --stroke-dark-base-2: var(--gray-700); /* @kind color */
+  --stroke-dark-base-3: var(--gray-700); /* @kind color */
+  --stroke-dark-base: var(--gray-700); /* @kind color */
+  --stroke-dark-danger-2: var(--danger-600); /* @kind color */
+  --stroke-dark-danger: var(--danger-600); /* @kind color */
+  --stroke-dark-primary-2: var(--primary-600); /* @kind color */
+  --stroke-dark-primary-3: var(--primary-600); /* @kind color */
+  --stroke-dark-primary: var(--primary-600); /* @kind color */
+  --stroke-dark-purple-2: var(--purple-600); /* @kind color */
+  --stroke-dark-purple: var(--purple-600); /* @kind color */
+  --stroke-dark-success-2: var(--success-600); /* @kind color */
+  --stroke-dark-success: var(--success-600); /* @kind color */
+  --stroke-dark-warning-2: var(--warning-600); /* @kind color */
+  --stroke-dark-warning: var(--warning-600); /* @kind color */
+  --stroke-light-base-2: var(--neutral-600); /* @kind color */
+  --stroke-light-base-3: var(--neutral-600); /* @kind color */
+  --stroke-light-base: var(--neutral-600); /* @kind color */
+  --stroke-light-danger-2: var(--danger-700); /* @kind color */
+  --stroke-light-danger: var(--danger-700); /* @kind color */
+  --stroke-light-grey: rgb(218,218,218); /* @kind color */
+  --stroke-light-primary-2: var(--primary-700); /* @kind color */
+  --stroke-light-primary: var(--primary-700); /* @kind color */
+  --stroke-light-purple-2: var(--purple-700); /* @kind color */
+  --stroke-light-purple: var(--purple-700); /* @kind color */
+  --stroke-light-success-2: var(--success-600); /* @kind color */
+  --stroke-light-success: var(--success-600); /* @kind color */
+  --stroke-light-warning-2: var(--warning-600); /* @kind color */
+  --stroke-light-warning: var(--warning-600); /* @kind color */
+  --stroke-soft-silver: rgb(236,236,236); /* @kind color */
+  --success-200-2: rgb(169,227,199); /* @kind color */
+  --success-200: rgb(169,227,199); /* @kind color */
+  --success-25: rgb(233,248,241); /* @kind color */
+  --success-500: rgb(39,185,115); /* @kind color */
+  --success-600: rgb(31,148,92); /* @kind color */
+  --success-emerald-triumph: rgb(82,199,143); /* @kind color */
+  --success-jungle-green: rgb(40,125,60); /* @kind color */
+  --teal-100-2: rgb(210,244,234); /* @kind color */
+  --teal-100: rgb(210,244,234); /* @kind color */
+  --teal-200-2: rgb(166,233,213); /* @kind color */
+  --teal-200: rgb(166,233,213); /* @kind color */
+  --teal-300-2: rgb(121,223,193); /* @kind color */
+  --teal-300: rgb(121,223,193); /* @kind color */
+  --teal-400-2: rgb(77,212,172); /* @kind color */
+  --teal-400: rgb(77,212,172); /* @kind color */
+  --teal-500-2: rgb(32,201,151); /* @kind color */
+  --teal-500: rgb(32,201,151); /* @kind color */
+  --teal-600-2: rgb(26,161,121); /* @kind color */
+  --teal-600: rgb(26,161,121); /* @kind color */
+  --teal-700-2: rgb(19,121,91); /* @kind color */
+  --teal-700: rgb(19,121,91); /* @kind color */
+  --teal-800-2: rgb(13,80,60); /* @kind color */
+  --teal-800: rgb(13,80,60); /* @kind color */
+  --teal-900-2: rgb(6,40,30); /* @kind color */
+  --teal-900: rgb(6,40,30); /* @kind color */
+  --text-icons-base-second: var(--greys-grayish-black); /* @kind color */
+  --text-icons-brand-hover: var(--colors-brand-900-2); /* @kind color */
+  --text-icons-brand-primary: var(--colors-brand-800-2); /* @kind color */
+  --text-icons-brand-quarterinary: var(--colors-brand-500-2); /* @kind color */
+  --text-icons-brand-secondary-on-brand-hover: var(--colors-brand-200-2); /* @kind color */
+  --text-icons-brand-secondary-on-brand: var(--colors-brand-300-2); /* @kind color */
+  --text-icons-brand-secondary: var(--colors-brand-700-2); /* @kind color */
+  --text-icons-brand-tertiary: var(--colors-brand-600-2); /* @kind color */
+  --text-icons-dark-base-main-2: var(--neutral-200); /* @kind color */
+  --text-icons-dark-base-main-3: var(--neutral-200); /* @kind color */
+  --text-icons-dark-base-main: var(--neutral-200); /* @kind color */
+  --text-icons-dark-base-second-2: var(--gray-25); /* @kind color */
+  --text-icons-dark-base-second-3: var(--gray-25); /* @kind color */
+  --text-icons-dark-base-second: var(--gray-25); /* @kind color */
+  --text-icons-dark-danger-2: var(--danger-600); /* @kind color */
+  --text-icons-dark-danger: var(--danger-600); /* @kind color */
+  --text-icons-dark-disabled-2: var(--gray-100); /* @kind color */
+  --text-icons-dark-disabled: var(--gray-100); /* @kind color */
+  --text-icons-dark-on-color-2: var(--base-white); /* @kind color */
+  --text-icons-dark-on-color-3: var(--base-white); /* @kind color */
+  --text-icons-dark-on-color: var(--base-white); /* @kind color */
+  --text-icons-dark-primary-2: var(--primary-600); /* @kind color */
+  --text-icons-dark-primary-3: var(--primary-600); /* @kind color */
+  --text-icons-dark-primary: var(--primary-600); /* @kind color */
+  --text-icons-dark-purple-2: var(--purple-600); /* @kind color */
+  --text-icons-dark-purple: var(--purple-600); /* @kind color */
+  --text-icons-dark-success-2: var(--success-500); /* @kind color */
+  --text-icons-dark-success: var(--success-500); /* @kind color */
+  --text-icons-dark-warning-2: var(--warning-500); /* @kind color */
+  --text-icons-dark-warning: var(--warning-500); /* @kind color */
+  --text-icons-feedback-error-primary-hover: var(--colors-error-700-2); /* @kind color */
+  --text-icons-feedback-error-primary: var(--colors-error-600-3); /* @kind color */
+  --text-icons-feedback-error-secondary: var(--colors-error-500-2); /* @kind color */
+  --text-icons-feedback-success-primary-on-color: var(--colors-success-700-2); /* @kind color */
+  --text-icons-feedback-success-secondary: var(--colors-success-500-2); /* @kind color */
+  --text-icons-feedback-warning-primary: var(--colors-warning-700-2); /* @kind color */
+  --text-icons-feedback-warning-secondary: var(--colors-warning-600-2); /* @kind color */
+  --text-icons-feedback-warning-tertiary: var(--colors-warning-500-2); /* @kind color */
+  --text-icons-light-base-main-2: var(--gray-900); /* @kind color */
+  --text-icons-light-base-main-3: var(--gray-900); /* @kind color */
+  --text-icons-light-base-main: var(--gray-900); /* @kind color */
+  --text-icons-light-base-second-2: var(--gray-100); /* @kind color */
+  --text-icons-light-base-second-3: var(--gray-100); /* @kind color */
+  --text-icons-light-base-second: var(--gray-100); /* @kind color */
+  --text-icons-light-danger-2: var(--danger-600); /* @kind color */
+  --text-icons-light-danger: var(--danger-600); /* @kind color */
+  --text-icons-light-disabled-2: var(--neutral-800); /* @kind color */
+  --text-icons-light-disabled-3: var(--neutral-800); /* @kind color */
+  --text-icons-light-disabled-4: var(--neutral-800); /* @kind color */
+  --text-icons-light-disabled: var(--neutral-800); /* @kind color */
+  --text-icons-light-on-color-2: var(--base-white); /* @kind color */
+  --text-icons-light-on-color-3: var(--base-white); /* @kind color */
+  --text-icons-light-on-color: var(--base-white); /* @kind color */
+  --text-icons-light-primary-2: var(--primary-600); /* @kind color */
+  --text-icons-light-primary-3: var(--primary-600); /* @kind color */
+  --text-icons-light-primary: var(--primary-600); /* @kind color */
+  --text-icons-light-purple-2: var(--purple-600); /* @kind color */
+  --text-icons-light-purple: var(--purple-600); /* @kind color */
+  --text-icons-light-success-2: var(--success-500); /* @kind color */
+  --text-icons-light-success: var(--success-500); /* @kind color */
+  --text-icons-light-warning-2: var(--warning-500); /* @kind color */
+  --text-icons-light-warning: var(--warning-500); /* @kind color */
+  --text-icons-primary-on-color: var(--colors-base-white-3); /* @kind color */
+  --text-icons-primary: var(--colors-l-gray-900); /* @kind color */
+  --text-icons-quaternary: var(--colors-l-gray-500); /* @kind color */
+  --text-icons-quinary: var(--colors-l-gray-400); /* @kind color */
+  --text-icons-secondary-hover: var(--colors-l-gray-800); /* @kind color */
+  --text-icons-secondary: var(--colors-l-gray-700); /* @kind color */
+  --text-icons-subtle: var(--colors-l-gray-300); /* @kind color */
+  --text-icons-tertiary: var(--colors-l-gray-600); /* @kind color */
+  --theme-border: rgb(222,226,230); /* @kind color */
+  --theme-colors-background-colors-bg-danger: var(--theme-colors-base-colors-danger); /* @kind color */
+  --theme-colors-background-colors-bg-dark: var(--theme-colors-base-colors-dark); /* @kind color */
+  --theme-colors-background-colors-bg-info: var(--theme-colors-base-colors-info); /* @kind color */
+  --theme-colors-background-colors-bg-light: var(--theme-colors-base-colors-light); /* @kind color */
+  --theme-colors-background-colors-bg-primary: var(--theme-colors-base-colors-primary); /* @kind color */
+  --theme-colors-background-colors-bg-secondary: var(--theme-colors-base-colors-secondary); /* @kind color */
+  --theme-colors-background-colors-bg-success: var(--theme-colors-base-colors-success); /* @kind color */
+  --theme-colors-background-colors-bg-warning: var(--theme-colors-base-colors-warning); /* @kind color */
+  --theme-colors-background-colors-bg-white: var(--theme-colors-base-colors-white); /* @kind color */
+  --theme-colors-base-colors-danger: rgb(220,53,69); /* @kind color */
+  --theme-colors-base-colors-dark: rgb(33,37,41); /* @kind color */
+  --theme-colors-base-colors-grey: rgb(206,212,218); /* @kind color */
+  --theme-colors-base-colors-info: rgb(13,202,240); /* @kind color */
+  --theme-colors-base-colors-light: rgb(248,249,250); /* @kind color */
+  --theme-colors-base-colors-primary: rgb(13,110,253); /* @kind color */
+  --theme-colors-base-colors-secondary: rgb(108,117,125); /* @kind color */
+  --theme-colors-base-colors-success: rgb(25,135,84); /* @kind color */
+  --theme-colors-base-colors-warning: rgb(255,193,7); /* @kind color */
+  --theme-colors-base-colors-white: rgb(255,255,255); /* @kind color */
+  --theme-colors-border-colors-border-danger: var(--theme-colors-base-colors-danger); /* @kind color */
+  --theme-colors-border-colors-border-dark: var(--theme-colors-base-colors-dark); /* @kind color */
+  --theme-colors-border-colors-border-grey: var(--theme-colors-base-colors-grey); /* @kind color */
+  --theme-colors-border-colors-border-info: var(--theme-colors-base-colors-info); /* @kind color */
+  --theme-colors-border-colors-border-light: var(--theme-colors-base-colors-light); /* @kind color */
+  --theme-colors-border-colors-border-primary: var(--theme-colors-base-colors-primary); /* @kind color */
+  --theme-colors-border-colors-border-secondary: var(--theme-colors-base-colors-secondary); /* @kind color */
+  --theme-colors-border-colors-border-success: var(--theme-colors-base-colors-success); /* @kind color */
+  --theme-colors-border-colors-border-warning: var(--theme-colors-base-colors-warning); /* @kind color */
+  --theme-colors-border-colors-border-white: var(--theme-colors-base-colors-white); /* @kind color */
+  --theme-colors-brand-colors-aqua: rgb(0,182,189); /* @kind color */
+  --theme-colors-brand-colors-sea-depths: rgb(13,82,87); /* @kind color */
+  --theme-colors-text-colors-text-black-50: rgba(0,0,0,0.005); /* @kind color */
+  --theme-colors-text-colors-text-danger: var(--theme-colors-base-colors-danger); /* @kind color */
+  --theme-colors-text-colors-text-dark: var(--theme-colors-base-colors-dark); /* @kind color */
+  --theme-colors-text-colors-text-grey: var(--theme-colors-base-colors-grey); /* @kind color */
+  --theme-colors-text-colors-text-info: var(--theme-colors-base-colors-info); /* @kind color */
+  --theme-colors-text-colors-text-light: var(--theme-colors-base-colors-light); /* @kind color */
+  --theme-colors-text-colors-text-primary: var(--theme-colors-base-colors-primary); /* @kind color */
+  --theme-colors-text-colors-text-secondary: var(--theme-colors-base-colors-secondary); /* @kind color */
+  --theme-colors-text-colors-text-success: var(--theme-colors-base-colors-success); /* @kind color */
+  --theme-colors-text-colors-text-warning: var(--theme-colors-base-colors-warning); /* @kind color */
+  --theme-colors-text-colors-text-white-50: rgba(225,225,225,0.005); /* @kind color */
+  --theme-colors-text-colors-text-white: var(--theme-colors-base-colors-light); /* @kind color */
+  --theme-danger: rgb(220,53,69); /* @kind color */
+  --theme-dark: rgb(33,37,41); /* @kind color */
+  --theme-info: rgb(13,202,240); /* @kind color */
+  --theme-light: rgb(248,249,250); /* @kind color */
+  --theme-primary: rgb(13,110,253); /* @kind color */
+  --theme-secondary: rgb(108,117,125); /* @kind color */
+  --theme-success: rgb(25,135,84); /* @kind color */
+  --theme-warning: rgb(255,193,7); /* @kind color */
+  --warning-200-2: rgb(249,218,172); /* @kind color */
+  --warning-200: rgb(249,218,172); /* @kind color */
+  --warning-25: rgb(253,246,234); /* @kind color */
+  --warning-500: rgb(239,162,47); /* @kind color */
+  --warning-600: rgb(220,157,36); /* @kind color */
+  --white-1000: rgb(255,255,255); /* @kind color */
+  --width-2xl: var(--spacing-256-1-024px);
+  --width-move-width-md: var(--spacing-192-768px);
+  --width-xxs: var(--spacing-80-320px);
+  --yellow-100-2: rgb(255,243,205); /* @kind color */
+  --yellow-100: rgb(255,243,205); /* @kind color */
+  --yellow-200-2: rgb(255,230,156); /* @kind color */
+  --yellow-200: rgb(255,230,156); /* @kind color */
+  --yellow-300-2: rgb(255,218,106); /* @kind color */
+  --yellow-300: rgb(255,218,106); /* @kind color */
+  --yellow-400-2: rgb(255,205,57); /* @kind color */
+  --yellow-400: rgb(255,205,57); /* @kind color */
+  --yellow-500-2: rgb(255,193,7); /* @kind color */
+  --yellow-500: rgb(255,193,7); /* @kind color */
+  --yellow-50: rgb(255,250,235); /* @kind color */
+  --yellow-600-2: rgb(204,154,6); /* @kind color */
+  --yellow-600: rgb(204,154,6); /* @kind color */
+  --yellow-700-2: rgb(153,116,4); /* @kind color */
+  --yellow-700: rgb(153,116,4); /* @kind color */
+  --yellow-800-2: rgb(102,77,3); /* @kind color */
+  --yellow-800: rgb(102,77,3); /* @kind color */
+  --yellow-900-3: rgb(51,39,1); /* @kind color */
+  --yellow-900: rgb(51,39,1); /* @kind color */
+}
+
+:root[data-theme="dark"], .dark {
+  --alpha-alpha-black-100: rgb(255,255,255); /* @kind color */
+  --alpha-alpha-black-5: rgba(255,255,255,0.05); /* @kind color */
+  --alpha-alpha-white-100: var(--colors-d-gray-950); /* @kind color */
+  --alpha-alpha-white-10: rgba(12,14,18,0.1); /* @kind color */
+  --bg-active: var(--colors-d-gray-800); /* @kind color */
+  --bg-brand-primary-color-hover: var(--colors-brand-500-2); /* @kind color */
+  --bg-brand-primary-color: var(--colors-brand-600-2); /* @kind color */
+  --bg-brand-primary: var(--colors-brand-900-2); /* @kind color */
+  --bg-brand-secondary-color: var(--bg-secondary); /* @kind color */
+  --bg-disabled-subtle: var(--colors-d-gray-900); /* @kind color */
+  --bg-feedback-error-primary: var(--colors-error-950-2); /* @kind color */
+  --bg-feedback-success-primary: var(--colors-success-950-2); /* @kind color */
+  --bg-feedback-success-secondary: var(--colors-success-600-3); /* @kind color */
+  --bg-feedback-warning-primary: var(--colors-warning-950-2); /* @kind color */
+  --bg-primary: var(--colors-d-gray-950); /* @kind color */
+  --bg-quaternary: var(--colors-d-gray-700); /* @kind color */
+  --bg-secondary: var(--colors-d-gray-900); /* @kind color */
+  --bg-tertiary-2: var(--colors-d-gray-800); /* @kind color */
+  --bg-tertiary: var(--colors-d-gray-800); /* @kind color */
+  --bg-transparent: var(--alpha-alpha-white-10); /* @kind color */
+  --border-brand-brand-primary: var(--colors-brand-400-2); /* @kind color */
+  --border-brand-brand-subtle: var(--colors-brand-500-2); /* @kind color */
+  --border-disabled-subtle: var(--colors-d-gray-800); /* @kind color */
+  --border-disabled: var(--colors-d-gray-700); /* @kind color */
+  --border-feedback-error-focused: var(--colors-error-400-2); /* @kind color */
+  --border-feedback-error-light: var(--colors-error-500-2); /* @kind color */
+  --border-feedback-error-subtle: var(--colors-error-500-2); /* @kind color */
+  --border-feedback-success: var(--colors-success-600-3); /* @kind color */
+  --border-feedback-warning: var(--colors-warning-600-2); /* @kind color */
+  --border-primary: var(--colors-d-gray-800); /* @kind color */
+  --border-secondary: var(--colors-d-gray-700); /* @kind color */
+  --colors-background-bg-active-2: var(--colors-gray-dark-mode-800); /* @kind color */
+  --colors-background-bg-active: var(--colors-gray-dark-mode-800); /* @kind color */
+  --colors-background-bg-brand-primary-2: var(--colors-brand-500); /* @kind color */
+  --colors-background-bg-brand-primary-alt-2: var(--colors-background-bg-secondary); /* @kind color */
+  --colors-background-bg-brand-primary-alt: var(--colors-background-bg-secondary); /* @kind color */
+  --colors-background-bg-brand-primary: var(--colors-brand-500); /* @kind color */
+  --colors-background-bg-brand-secondary: var(--colors-brand-600); /* @kind color */
+  --colors-background-bg-brand-solid-2: var(--colors-brand-600); /* @kind color */
+  --colors-background-bg-brand-solid-hover-2: var(--colors-brand-500); /* @kind color */
+  --colors-background-bg-brand-solid-hover: var(--colors-brand-500); /* @kind color */
+  --colors-background-bg-brand-solid: var(--colors-brand-600); /* @kind color */
+  --colors-background-bg-disabled-2: var(--colors-gray-dark-mode-800); /* @kind color */
+  --colors-background-bg-disabled-subtle-2: var(--colors-gray-dark-mode-900); /* @kind color */
+  --colors-background-bg-disabled-subtle: var(--colors-gray-dark-mode-900); /* @kind color */
+  --colors-background-bg-disabled: var(--colors-gray-dark-mode-800); /* @kind color */
+  --colors-background-bg-error-primary-2: var(--colors-error-950); /* @kind color */
+  --colors-background-bg-error-primary: var(--colors-error-950); /* @kind color */
+  --colors-background-bg-error-secondary: var(--colors-error-600); /* @kind color */
+  --colors-background-bg-error-solid-2: var(--colors-error-600); /* @kind color */
+  --colors-background-bg-error-solid: var(--colors-error-600); /* @kind color */
+  --colors-background-bg-overlay-2: var(--colors-gray-dark-mode-800); /* @kind color */
+  --colors-background-bg-overlay: var(--colors-gray-dark-mode-800); /* @kind color */
+  --colors-background-bg-primary-2: var(--colors-gray-dark-mode-950); /* @kind color */
+  --colors-background-bg-primary-3: var(--colors-gray-dark-mode-950); /* @kind color */
+  --colors-background-bg-primary-alt-2: var(--colors-background-bg-secondary); /* @kind color */
+  --colors-background-bg-primary-alt: var(--colors-background-bg-secondary); /* @kind color */
+  --colors-background-bg-primary-hover-2: var(--colors-gray-dark-mode-800); /* @kind color */
+  --colors-background-bg-primary-hover: var(--colors-gray-dark-mode-800); /* @kind color */
+  --colors-background-bg-primary-solid-2: var(--colors-background-bg-secondary); /* @kind color */
+  --colors-background-bg-primary-solid: var(--colors-background-bg-secondary); /* @kind color */
+  --colors-background-bg-primary: var(--colors-gray-dark-mode-950); /* @kind color */
+  --colors-background-bg-quaternary-2: var(--colors-gray-dark-mode-700); /* @kind color */
+  --colors-background-bg-quaternary: var(--colors-gray-dark-mode-700); /* @kind color */
+  --colors-background-bg-secondary-alt-2: var(--colors-background-bg-primary); /* @kind color */
+  --colors-background-bg-secondary-alt: var(--colors-background-bg-primary); /* @kind color */
+  --colors-background-bg-secondary-hover: var(--colors-gray-dark-mode-800); /* @kind color */
+  --colors-background-bg-secondary-solid-2: var(--colors-gray-dark-mode-600); /* @kind color */
+  --colors-background-bg-secondary-solid: var(--colors-gray-dark-mode-600); /* @kind color */
+  --colors-background-bg-secondary-subtle-2: var(--colors-gray-dark-mode-900); /* @kind color */
+  --colors-background-bg-secondary-subtle: var(--colors-gray-dark-mode-900); /* @kind color */
+  --colors-background-bg-secondary: var(--colors-gray-dark-mode-900); /* @kind color */
+  --colors-background-bg-success-secondary-2: var(--colors-success-600); /* @kind color */
+  --colors-background-bg-success-secondary: var(--colors-success-600); /* @kind color */
+  --colors-background-bg-success-solid-2: var(--colors-success-600); /* @kind color */
+  --colors-background-bg-success-solid: var(--colors-success-600); /* @kind color */
+  --colors-background-bg-tertiary-2: var(--colors-gray-dark-mode-800); /* @kind color */
+  --colors-background-bg-tertiary: var(--colors-gray-dark-mode-800); /* @kind color */
+  --colors-background-bg-warning-secondary: var(--colors-warning-600); /* @kind color */
+  --colors-background-bg-warning-solid: var(--colors-warning-600); /* @kind color */
+  --colors-border-border-brand-2: var(--colors-brand-400); /* @kind color */
+  --colors-border-border-brand: var(--colors-brand-400); /* @kind color */
+  --colors-border-border-disabled-2: var(--colors-gray-dark-mode-700); /* @kind color */
+  --colors-border-border-disabled-subtle-2: var(--colors-gray-dark-mode-800); /* @kind color */
+  --colors-border-border-disabled-subtle: var(--colors-gray-dark-mode-800); /* @kind color */
+  --colors-border-border-disabled: var(--colors-gray-dark-mode-700); /* @kind color */
+  --colors-border-border-error-2: var(--colors-error-400); /* @kind color */
+  --colors-border-border-error-subtle-2: var(--colors-error-500); /* @kind color */
+  --colors-border-border-error-subtle: var(--colors-error-500); /* @kind color */
+  --colors-border-border-error: var(--colors-error-400); /* @kind color */
+  --colors-border-border-primary-2: var(--colors-gray-dark-mode-700); /* @kind color */
+  --colors-border-border-primary: var(--colors-gray-dark-mode-700); /* @kind color */
+  --colors-border-border-secondary-2: var(--colors-gray-dark-mode-800); /* @kind color */
+  --colors-border-border-secondary-alt-2: var(--colors-gray-dark-mode-700); /* @kind color */
+  --colors-border-border-secondary-alt: var(--colors-gray-dark-mode-700); /* @kind color */
+  --colors-border-border-secondary: var(--colors-gray-dark-mode-800); /* @kind color */
+  --colors-effects-focus-rings-focus-ring-2: var(--colors-brand-500); /* @kind color */
+  --colors-effects-focus-rings-focus-ring-error-2: var(--colors-error-500); /* @kind color */
+  --colors-effects-focus-rings-focus-ring-error: var(--colors-error-500); /* @kind color */
+  --colors-effects-focus-rings-focus-ring: var(--colors-brand-500); /* @kind color */
+  --colors-effects-shadows-shadow-2xl-01: var(--colors-base-transparent); /* @kind color */
+  --colors-effects-shadows-shadow-2xl-02: var(--colors-base-transparent); /* @kind color */
+  --colors-effects-shadows-shadow-lg-01-2: var(--colors-base-transparent); /* @kind color */
+  --colors-effects-shadows-shadow-lg-01: var(--colors-base-transparent); /* @kind color */
+  --colors-effects-shadows-shadow-lg-02-2: var(--colors-base-transparent); /* @kind color */
+  --colors-effects-shadows-shadow-lg-02: var(--colors-base-transparent); /* @kind color */
+  --colors-effects-shadows-shadow-lg-03-2: var(--colors-base-transparent); /* @kind color */
+  --colors-effects-shadows-shadow-lg-03: var(--colors-base-transparent); /* @kind color */
+  --colors-effects-shadows-shadow-skeumorphic-inner-2: rgba(12,14,18,0.05); /* @kind color */
+  --colors-effects-shadows-shadow-skeumorphic-inner-border-2: rgba(12,14,18,0.18); /* @kind color */
+  --colors-effects-shadows-shadow-skeumorphic-inner-border: rgba(12,14,18,0.18); /* @kind color */
+  --colors-effects-shadows-shadow-skeumorphic-inner: rgba(12,14,18,0.05); /* @kind color */
+  --colors-effects-shadows-shadow-sm-01-2: var(--colors-base-transparent); /* @kind color */
+  --colors-effects-shadows-shadow-sm-01: var(--colors-base-transparent); /* @kind color */
+  --colors-effects-shadows-shadow-sm-02-2: var(--colors-base-transparent); /* @kind color */
+  --colors-effects-shadows-shadow-sm-02: var(--colors-base-transparent); /* @kind color */
+  --colors-effects-shadows-shadow-xl-01: var(--colors-base-transparent); /* @kind color */
+  --colors-effects-shadows-shadow-xl-02: var(--colors-base-transparent); /* @kind color */
+  --colors-effects-shadows-shadow-xl-03: var(--colors-base-transparent); /* @kind color */
+  --colors-effects-shadows-shadow-xs-2: var(--colors-base-transparent); /* @kind color */
+  --colors-effects-shadows-shadow-xs: var(--colors-base-transparent); /* @kind color */
+  --colors-foreground-fg-brand-primary-600-2: var(--colors-brand-500); /* @kind color */
+  --colors-foreground-fg-brand-primary-600: var(--colors-brand-500); /* @kind color */
+  --colors-foreground-fg-brand-primary-alt-2: var(--colors-gray-dark-mode-300); /* @kind color */
+  --colors-foreground-fg-brand-primary-alt: var(--colors-gray-dark-mode-300); /* @kind color */
+  --colors-foreground-fg-brand-secondary-500: var(--colors-brand-500); /* @kind color */
+  --colors-foreground-fg-brand-secondary-alt-2: var(--colors-gray-dark-mode-600); /* @kind color */
+  --colors-foreground-fg-brand-secondary-alt: var(--colors-gray-dark-mode-600); /* @kind color */
+  --colors-foreground-fg-brand-secondary-hover-2: var(--colors-gray-dark-mode-500); /* @kind color */
+  --colors-foreground-fg-brand-secondary-hover: var(--colors-gray-dark-mode-500); /* @kind color */
+  --colors-foreground-fg-disabled-2: var(--colors-gray-dark-mode-500); /* @kind color */
+  --colors-foreground-fg-disabled-subtle-2: var(--colors-gray-dark-mode-600); /* @kind color */
+  --colors-foreground-fg-disabled-subtle: var(--colors-gray-dark-mode-600); /* @kind color */
+  --colors-foreground-fg-disabled: var(--colors-gray-dark-mode-500); /* @kind color */
+  --colors-foreground-fg-error-primary-2: var(--colors-error-500); /* @kind color */
+  --colors-foreground-fg-error-primary: var(--colors-error-500); /* @kind color */
+  --colors-foreground-fg-error-secondary: var(--colors-error-400); /* @kind color */
+  --colors-foreground-fg-primary-900-2: var(--colors-base-white); /* @kind color */
+  --colors-foreground-fg-primary-900: var(--colors-base-white); /* @kind color */
+  --colors-foreground-fg-quaternary-400-2: var(--colors-gray-dark-mode-600); /* @kind color */
+  --colors-foreground-fg-quaternary-400: var(--colors-gray-dark-mode-600); /* @kind color */
+  --colors-foreground-fg-quaternary-hover-2: var(--colors-gray-dark-mode-500); /* @kind color */
+  --colors-foreground-fg-quaternary-hover: var(--colors-gray-dark-mode-500); /* @kind color */
+  --colors-foreground-fg-secondary-700-2: var(--colors-gray-dark-mode-300); /* @kind color */
+  --colors-foreground-fg-secondary-700: var(--colors-gray-dark-mode-300); /* @kind color */
+  --colors-foreground-fg-success-primary-2: var(--colors-success-500); /* @kind color */
+  --colors-foreground-fg-success-primary: var(--colors-success-500); /* @kind color */
+  --colors-foreground-fg-success-secondary-2: var(--colors-success-400); /* @kind color */
+  --colors-foreground-fg-success-secondary: var(--colors-success-400); /* @kind color */
+  --colors-foreground-fg-tertiary-600-2: var(--colors-gray-dark-mode-400); /* @kind color */
+  --colors-foreground-fg-tertiary-600: var(--colors-gray-dark-mode-400); /* @kind color */
+  --colors-foreground-fg-warning-primary-2: var(--colors-warning-500); /* @kind color */
+  --colors-foreground-fg-warning-primary: var(--colors-warning-500); /* @kind color */
+  --colors-foreground-fg-white-2: var(--colors-base-white); /* @kind color */
+  --colors-foreground-fg-white: var(--colors-base-white); /* @kind color */
+  --colors-text-text-brand-secondary-700-2: var(--colors-gray-dark-mode-300); /* @kind color */
+  --colors-text-text-brand-secondary-700: var(--colors-gray-dark-mode-300); /* @kind color */
+  --colors-text-text-brand-secondary-hover-2: var(--colors-gray-dark-mode-200); /* @kind color */
+  --colors-text-text-brand-secondary-hover: var(--colors-gray-dark-mode-200); /* @kind color */
+  --colors-text-text-brand-tertiary-600-2: var(--colors-gray-dark-mode-400); /* @kind color */
+  --colors-text-text-brand-tertiary-600: var(--colors-gray-dark-mode-400); /* @kind color */
+  --colors-text-text-brand-tertiary-alt: var(--colors-gray-dark-mode-50); /* @kind color */
+  --colors-text-text-disabled-2: var(--colors-gray-dark-mode-500); /* @kind color */
+  --colors-text-text-disabled: var(--colors-gray-dark-mode-500); /* @kind color */
+  --colors-text-text-error-primary-600-2: var(--colors-error-400); /* @kind color */
+  --colors-text-text-error-primary-600: var(--colors-error-400); /* @kind color */
+  --colors-text-text-error-primary-hover-2: var(--colors-error-300); /* @kind color */
+  --colors-text-text-error-primary-hover: var(--colors-error-300); /* @kind color */
+  --colors-text-text-placeholder-2: var(--colors-gray-dark-mode-500); /* @kind color */
+  --colors-text-text-placeholder-subtle: var(--colors-gray-dark-mode-700); /* @kind color */
+  --colors-text-text-placeholder: var(--colors-gray-dark-mode-500); /* @kind color */
+  --colors-text-text-primary-900-2: var(--colors-gray-dark-mode-50); /* @kind color */
+  --colors-text-text-primary-900: var(--colors-gray-dark-mode-50); /* @kind color */
+  --colors-text-text-quaternary-500-2: var(--colors-gray-dark-mode-400); /* @kind color */
+  --colors-text-text-quaternary-500: var(--colors-gray-dark-mode-400); /* @kind color */
+  --colors-text-text-secondary-700-2: var(--colors-gray-dark-mode-300); /* @kind color */
+  --colors-text-text-secondary-700: var(--colors-gray-dark-mode-300); /* @kind color */
+  --colors-text-text-secondary-hover-2: var(--colors-gray-dark-mode-200); /* @kind color */
+  --colors-text-text-secondary-hover: var(--colors-gray-dark-mode-200); /* @kind color */
+  --colors-text-text-success-primary-600: var(--colors-success-400); /* @kind color */
+  --colors-text-text-tertiary-600-2: var(--colors-gray-dark-mode-400); /* @kind color */
+  --colors-text-text-tertiary-600: var(--colors-gray-dark-mode-400); /* @kind color */
+  --colors-text-text-tertiary-hover-2: var(--colors-gray-dark-mode-300); /* @kind color */
+  --colors-text-text-tertiary-hover: var(--colors-gray-dark-mode-300); /* @kind color */
+  --colors-text-text-white-2: var(--colors-base-white); /* @kind color */
+  --colors-text-text-white: var(--colors-base-white); /* @kind color */
+  --component-colors-alpha-alpha-black-100-2: rgb(255,255,255); /* @kind color */
+  --component-colors-alpha-alpha-black-100: rgb(255,255,255); /* @kind color */
+  --component-colors-alpha-alpha-black-20: rgba(255,255,255,0.2); /* @kind color */
+  --component-colors-alpha-alpha-white-100-2: var(--colors-gray-dark-mode-950); /* @kind color */
+  --component-colors-alpha-alpha-white-100: var(--colors-gray-dark-mode-950); /* @kind color */
+  --component-colors-alpha-alpha-white-10: rgba(12,14,18,0.1); /* @kind color */
+  --component-colors-alpha-alpha-white-20: rgba(12,14,18,0.2); /* @kind color */
+  --component-colors-alpha-alpha-white-30: rgba(12,14,18,0.3); /* @kind color */
+  --component-colors-alpha-alpha-white-40: rgba(12,14,18,0.4); /* @kind color */
+  --component-colors-components-app-store-badges-app-store-badge-border: var(--colors-base-white); /* @kind color */
+  --component-colors-components-buttons-button-destructive-primary-icon-hover: var(--colors-error-200); /* @kind color */
+  --component-colors-components-buttons-button-destructive-primary-icon: var(--colors-error-300); /* @kind color */
+  --component-colors-components-buttons-button-primary-icon-2: var(--colors-brand-300); /* @kind color */
+  --component-colors-components-buttons-button-primary-icon-hover-2: var(--colors-brand-200); /* @kind color */
+  --component-colors-components-buttons-button-primary-icon-hover: var(--colors-brand-200); /* @kind color */
+  --component-colors-components-buttons-button-primary-icon: var(--colors-brand-300); /* @kind color */
+  --component-colors-components-icons-featured-icons-featured-icon-light-fg-brand-2: var(--colors-brand-200); /* @kind color */
+  --component-colors-components-icons-featured-icons-featured-icon-light-fg-brand: var(--colors-brand-200); /* @kind color */
+  --component-colors-components-icons-featured-icons-featured-icon-light-fg-error: var(--colors-error-200); /* @kind color */
+  --component-colors-components-icons-featured-icons-featured-icon-light-fg-gray-2: var(--colors-gray-dark-mode-200); /* @kind color */
+  --component-colors-components-icons-featured-icons-featured-icon-light-fg-gray: var(--colors-gray-dark-mode-200); /* @kind color */
+  --component-colors-components-icons-featured-icons-featured-icon-light-fg-success-2: var(--colors-success-200); /* @kind color */
+  --component-colors-components-icons-featured-icons-featured-icon-light-fg-success: var(--colors-success-200); /* @kind color */
+  --component-colors-components-icons-featured-icons-featured-icon-light-fg-warning: var(--colors-warning-200); /* @kind color */
+  --component-colors-components-toggles-toggle-border-2: var(--colors-base-transparent); /* @kind color */
+  --component-colors-components-toggles-toggle-border: var(--colors-base-transparent); /* @kind color */
+  --component-colors-components-toggles-toggle-button-fg-disabled-2: var(--colors-gray-dark-mode-600); /* @kind color */
+  --component-colors-components-toggles-toggle-button-fg-disabled: var(--colors-gray-dark-mode-600); /* @kind color */
+  --component-colors-components-toggles-toggle-slim-border-pressed-2: var(--colors-base-transparent); /* @kind color */
+  --component-colors-components-toggles-toggle-slim-border-pressed-hover-2: var(--colors-base-transparent); /* @kind color */
+  --component-colors-components-toggles-toggle-slim-border-pressed-hover: var(--colors-base-transparent); /* @kind color */
+  --component-colors-components-toggles-toggle-slim-border-pressed: var(--colors-base-transparent); /* @kind color */
+  --component-colors-components-tooltips-tooltip-supporting-text-2: var(--colors-gray-dark-mode-300); /* @kind color */
+  --component-colors-components-tooltips-tooltip-supporting-text: var(--colors-gray-dark-mode-300); /* @kind color */
+  --component-colors-utility-blue-dark-utility-blue-dark-600-2: var(--colors-blue-dark-400); /* @kind color */
+  --component-colors-utility-blue-dark-utility-blue-dark-600: var(--colors-blue-dark-400); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-100-2: var(--colors-blue-light-900); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-100-3: var(--colors-extra-blues-blue-light-900); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-100: var(--colors-blue-light-900); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-200-2: var(--colors-blue-light-800); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-200-3: var(--colors-extra-blues-blue-light-800); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-200: var(--colors-blue-light-800); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-400-2: var(--colors-blue-light-600); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-400-3: var(--colors-extra-blues-blue-light-600); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-400: var(--colors-blue-light-600); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-50-2: var(--colors-blue-light-950); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-50-3: var(--colors-extra-blues-blue-light-950); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-500-2: var(--colors-blue-light-500); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-500-3: var(--colors-extra-blues-blue-light-500); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-500: var(--colors-blue-light-500); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-50: var(--colors-blue-light-950); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-700-2: var(--colors-blue-light-300); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-700-3: var(--colors-extra-blues-blue-light-300); /* @kind color */
+  --component-colors-utility-blue-light-utility-blue-light-700: var(--colors-blue-light-300); /* @kind color */
+  --component-colors-utility-blue-utility-blue-100-2: var(--colors-blue-900); /* @kind color */
+  --component-colors-utility-blue-utility-blue-100-3: var(--colors-extra-blues-blue-900); /* @kind color */
+  --component-colors-utility-blue-utility-blue-100: var(--colors-blue-900); /* @kind color */
+  --component-colors-utility-blue-utility-blue-200-2: var(--colors-blue-800); /* @kind color */
+  --component-colors-utility-blue-utility-blue-200-3: var(--colors-extra-blues-blue-800); /* @kind color */
+  --component-colors-utility-blue-utility-blue-200: var(--colors-blue-800); /* @kind color */
+  --component-colors-utility-blue-utility-blue-400-2: var(--colors-blue-600); /* @kind color */
+  --component-colors-utility-blue-utility-blue-400-3: var(--colors-extra-blues-blue-600); /* @kind color */
+  --component-colors-utility-blue-utility-blue-400: var(--colors-blue-600); /* @kind color */
+  --component-colors-utility-blue-utility-blue-50-2: var(--colors-blue-950); /* @kind color */
+  --component-colors-utility-blue-utility-blue-50-3: var(--colors-extra-blues-blue-950); /* @kind color */
+  --component-colors-utility-blue-utility-blue-500-2: var(--colors-blue-500); /* @kind color */
+  --component-colors-utility-blue-utility-blue-500-3: var(--colors-extra-blues-blue-500); /* @kind color */
+  --component-colors-utility-blue-utility-blue-500: var(--colors-blue-500); /* @kind color */
+  --component-colors-utility-blue-utility-blue-50: var(--colors-blue-950); /* @kind color */
+  --component-colors-utility-blue-utility-blue-700-2: var(--colors-blue-300); /* @kind color */
+  --component-colors-utility-blue-utility-blue-700-3: var(--colors-extra-blues-blue-300); /* @kind color */
+  --component-colors-utility-blue-utility-blue-700: var(--colors-blue-300); /* @kind color */
+  --component-colors-utility-brand-utility-brand-100-2: var(--colors-brand-900); /* @kind color */
+  --component-colors-utility-brand-utility-brand-100-3: var(--colors-brand-900-2); /* @kind color */
+  --component-colors-utility-brand-utility-brand-100: var(--colors-brand-900); /* @kind color */
+  --component-colors-utility-brand-utility-brand-200-2: var(--colors-brand-800); /* @kind color */
+  --component-colors-utility-brand-utility-brand-200: var(--colors-brand-800); /* @kind color */
+  --component-colors-utility-brand-utility-brand-400-2: var(--colors-brand-600); /* @kind color */
+  --component-colors-utility-brand-utility-brand-400-3: var(--colors-brand-600-2); /* @kind color */
+  --component-colors-utility-brand-utility-brand-400: var(--colors-brand-600); /* @kind color */
+  --component-colors-utility-brand-utility-brand-50-2: var(--colors-brand-950); /* @kind color */
+  --component-colors-utility-brand-utility-brand-500-2: var(--colors-brand-500); /* @kind color */
+  --component-colors-utility-brand-utility-brand-500-3: var(--colors-brand-500-2); /* @kind color */
+  --component-colors-utility-brand-utility-brand-500: var(--colors-brand-500); /* @kind color */
+  --component-colors-utility-brand-utility-brand-50: var(--colors-brand-950); /* @kind color */
+  --component-colors-utility-brand-utility-brand-600-2: var(--colors-brand-400); /* @kind color */
+  --component-colors-utility-brand-utility-brand-600-3: var(--colors-brand-400-2); /* @kind color */
+  --component-colors-utility-brand-utility-brand-600: var(--colors-brand-400); /* @kind color */
+  --component-colors-utility-brand-utility-brand-700-2: var(--colors-brand-300); /* @kind color */
+  --component-colors-utility-brand-utility-brand-700: var(--colors-brand-300); /* @kind color */
+  --component-colors-utility-error-utility-error-100-2: var(--colors-error-900); /* @kind color */
+  --component-colors-utility-error-utility-error-100-3: var(--colors-error-900-2); /* @kind color */
+  --component-colors-utility-error-utility-error-100: var(--colors-error-900); /* @kind color */
+  --component-colors-utility-error-utility-error-200-2: var(--colors-error-800); /* @kind color */
+  --component-colors-utility-error-utility-error-200: var(--colors-error-800); /* @kind color */
+  --component-colors-utility-error-utility-error-400-2: var(--colors-error-600); /* @kind color */
+  --component-colors-utility-error-utility-error-400-3: var(--colors-error-600-3); /* @kind color */
+  --component-colors-utility-error-utility-error-400: var(--colors-error-600); /* @kind color */
+  --component-colors-utility-error-utility-error-50-2: var(--colors-error-950); /* @kind color */
+  --component-colors-utility-error-utility-error-500-2: var(--colors-error-500); /* @kind color */
+  --component-colors-utility-error-utility-error-500-3: var(--colors-error-500-2); /* @kind color */
+  --component-colors-utility-error-utility-error-500: var(--colors-error-500); /* @kind color */
+  --component-colors-utility-error-utility-error-50: var(--colors-error-950); /* @kind color */
+  --component-colors-utility-error-utility-error-600-2: var(--colors-error-400); /* @kind color */
+  --component-colors-utility-error-utility-error-600-3: var(--colors-error-400-2); /* @kind color */
+  --component-colors-utility-error-utility-error-600: var(--colors-error-400); /* @kind color */
+  --component-colors-utility-error-utility-error-700-2: var(--colors-error-300); /* @kind color */
+  --component-colors-utility-error-utility-error-700: var(--colors-error-300); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-100-2: var(--colors-gray-blue-900); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-100-3: var(--colors-extra-grays-gray-blue-900); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-100: var(--colors-gray-blue-900); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-200-2: var(--colors-gray-blue-800); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-200-3: var(--colors-extra-grays-gray-blue-800); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-200: var(--colors-gray-blue-800); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-400-2: var(--colors-gray-blue-600); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-400-3: var(--colors-extra-grays-gray-blue-600); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-400: var(--colors-gray-blue-600); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-50-2: var(--colors-gray-blue-950); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-50-3: var(--colors-extra-grays-gray-blue-950); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-500-2: var(--colors-gray-blue-500); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-500-3: var(--colors-extra-grays-gray-blue-500); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-500: var(--colors-gray-blue-500); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-50: var(--colors-gray-blue-950); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-600-2: var(--colors-gray-blue-400); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-600-3: var(--colors-extra-grays-gray-blue-400); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-600: var(--colors-gray-blue-400); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-700-2: var(--colors-gray-blue-300); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-700-3: var(--colors-extra-grays-gray-blue-300); /* @kind color */
+  --component-colors-utility-gray-blue-utility-gray-blue-700: var(--colors-gray-blue-300); /* @kind color */
+  --component-colors-utility-gray-utility-gray-100-2: var(--colors-gray-dark-mode-800); /* @kind color */
+  --component-colors-utility-gray-utility-gray-100-3: var(--colors-d-gray-800); /* @kind color */
+  --component-colors-utility-gray-utility-gray-100: var(--colors-gray-dark-mode-800); /* @kind color */
+  --component-colors-utility-gray-utility-gray-200-2: var(--colors-gray-dark-mode-700); /* @kind color */
+  --component-colors-utility-gray-utility-gray-200: var(--colors-gray-dark-mode-700); /* @kind color */
+  --component-colors-utility-gray-utility-gray-300: var(--colors-gray-dark-mode-700); /* @kind color */
+  --component-colors-utility-gray-utility-gray-400-2: var(--colors-gray-dark-mode-600); /* @kind color */
+  --component-colors-utility-gray-utility-gray-400-3: var(--colors-d-gray-600); /* @kind color */
+  --component-colors-utility-gray-utility-gray-400: var(--colors-gray-dark-mode-600); /* @kind color */
+  --component-colors-utility-gray-utility-gray-50-2: var(--colors-gray-dark-mode-900); /* @kind color */
+  --component-colors-utility-gray-utility-gray-500-2: var(--colors-gray-dark-mode-500); /* @kind color */
+  --component-colors-utility-gray-utility-gray-500-3: var(--colors-d-gray-500); /* @kind color */
+  --component-colors-utility-gray-utility-gray-500: var(--colors-gray-dark-mode-500); /* @kind color */
+  --component-colors-utility-gray-utility-gray-50: var(--colors-gray-dark-mode-900); /* @kind color */
+  --component-colors-utility-gray-utility-gray-700-2: var(--colors-gray-dark-mode-300); /* @kind color */
+  --component-colors-utility-gray-utility-gray-700: var(--colors-gray-dark-mode-300); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-100-2: var(--colors-indigo-900); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-100-3: var(--colors-extra-blues-indigo-900); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-100: var(--colors-indigo-900); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-200-2: var(--colors-indigo-800); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-200-3: var(--colors-extra-blues-indigo-800); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-200: var(--colors-indigo-800); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-400-2: var(--colors-indigo-600); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-400-3: var(--colors-extra-blues-indigo-600); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-400: var(--colors-indigo-600); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-50-2: var(--colors-indigo-950); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-50-3: var(--colors-extra-blues-indigo-950); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-500-2: var(--colors-indigo-500); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-500-3: var(--colors-extra-blues-indigo-500); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-500: var(--colors-indigo-500); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-50: var(--colors-indigo-950); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-600-2: var(--colors-indigo-400); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-600: var(--colors-indigo-400); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-700-2: var(--colors-indigo-300); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-700-3: var(--colors-extra-blues-indigo-300); /* @kind color */
+  --component-colors-utility-indigo-utility-indigo-700: var(--colors-indigo-300); /* @kind color */
+  --component-colors-utility-orange-utility-orange-100-2: var(--colors-orange-900); /* @kind color */
+  --component-colors-utility-orange-utility-orange-100-3: var(--colors-extra-orange-yellow-orange-900); /* @kind color */
+  --component-colors-utility-orange-utility-orange-100: var(--colors-orange-900); /* @kind color */
+  --component-colors-utility-orange-utility-orange-200-2: var(--colors-orange-800); /* @kind color */
+  --component-colors-utility-orange-utility-orange-200-3: var(--colors-extra-orange-yellow-orange-800); /* @kind color */
+  --component-colors-utility-orange-utility-orange-200: var(--colors-orange-800); /* @kind color */
+  --component-colors-utility-orange-utility-orange-400-2: var(--colors-orange-600); /* @kind color */
+  --component-colors-utility-orange-utility-orange-400-3: var(--colors-extra-orange-yellow-orange-600); /* @kind color */
+  --component-colors-utility-orange-utility-orange-400: var(--colors-orange-600); /* @kind color */
+  --component-colors-utility-orange-utility-orange-50-2: var(--colors-orange-950); /* @kind color */
+  --component-colors-utility-orange-utility-orange-50-3: var(--colors-extra-orange-yellow-orange-950); /* @kind color */
+  --component-colors-utility-orange-utility-orange-500-2: var(--colors-orange-500); /* @kind color */
+  --component-colors-utility-orange-utility-orange-500-3: var(--colors-extra-orange-yellow-orange-500); /* @kind color */
+  --component-colors-utility-orange-utility-orange-500: var(--colors-orange-500); /* @kind color */
+  --component-colors-utility-orange-utility-orange-50: var(--colors-orange-950); /* @kind color */
+  --component-colors-utility-orange-utility-orange-700-2: var(--colors-orange-300); /* @kind color */
+  --component-colors-utility-orange-utility-orange-700-3: var(--colors-extra-orange-yellow-orange-300); /* @kind color */
+  --component-colors-utility-orange-utility-orange-700: var(--colors-orange-300); /* @kind color */
+  --component-colors-utility-pink-utility-pink-100-2: var(--colors-pink-900); /* @kind color */
+  --component-colors-utility-pink-utility-pink-100-3: var(--colors-extra-purples-pinks-pink-900); /* @kind color */
+  --component-colors-utility-pink-utility-pink-100: var(--colors-pink-900); /* @kind color */
+  --component-colors-utility-pink-utility-pink-200-2: var(--colors-pink-800); /* @kind color */
+  --component-colors-utility-pink-utility-pink-200-3: var(--colors-extra-purples-pinks-pink-800); /* @kind color */
+  --component-colors-utility-pink-utility-pink-200: var(--colors-pink-800); /* @kind color */
+  --component-colors-utility-pink-utility-pink-400-2: var(--colors-pink-600); /* @kind color */
+  --component-colors-utility-pink-utility-pink-400-3: var(--colors-extra-purples-pinks-pink-600); /* @kind color */
+  --component-colors-utility-pink-utility-pink-400: var(--colors-pink-600); /* @kind color */
+  --component-colors-utility-pink-utility-pink-50-2: var(--colors-pink-950); /* @kind color */
+  --component-colors-utility-pink-utility-pink-50-3: var(--colors-extra-purples-pinks-pink-950); /* @kind color */
+  --component-colors-utility-pink-utility-pink-500-2: var(--colors-pink-500); /* @kind color */
+  --component-colors-utility-pink-utility-pink-500-3: var(--colors-extra-purples-pinks-pink-500); /* @kind color */
+  --component-colors-utility-pink-utility-pink-500: var(--colors-pink-500); /* @kind color */
+  --component-colors-utility-pink-utility-pink-50: var(--colors-pink-950); /* @kind color */
+  --component-colors-utility-pink-utility-pink-600-2: var(--colors-pink-400); /* @kind color */
+  --component-colors-utility-pink-utility-pink-600: var(--colors-pink-400); /* @kind color */
+  --component-colors-utility-pink-utility-pink-700-2: var(--colors-pink-300); /* @kind color */
+  --component-colors-utility-pink-utility-pink-700-3: var(--colors-extra-purples-pinks-pink-300); /* @kind color */
+  --component-colors-utility-pink-utility-pink-700: var(--colors-pink-300); /* @kind color */
+  --component-colors-utility-purple-utility-purple-100-2: var(--colors-purple-900); /* @kind color */
+  --component-colors-utility-purple-utility-purple-100-3: var(--colors-extra-purples-pinks-purple-900); /* @kind color */
+  --component-colors-utility-purple-utility-purple-100: var(--colors-purple-900); /* @kind color */
+  --component-colors-utility-purple-utility-purple-200-2: var(--colors-purple-800); /* @kind color */
+  --component-colors-utility-purple-utility-purple-200-3: var(--colors-extra-purples-pinks-purple-800); /* @kind color */
+  --component-colors-utility-purple-utility-purple-200: var(--colors-purple-800); /* @kind color */
+  --component-colors-utility-purple-utility-purple-400-2: var(--colors-purple-600); /* @kind color */
+  --component-colors-utility-purple-utility-purple-400-3: var(--colors-extra-purples-pinks-purple-600); /* @kind color */
+  --component-colors-utility-purple-utility-purple-400: var(--colors-purple-600); /* @kind color */
+  --component-colors-utility-purple-utility-purple-50-2: var(--colors-purple-950); /* @kind color */
+  --component-colors-utility-purple-utility-purple-50-3: var(--colors-extra-purples-pinks-purple-950); /* @kind color */
+  --component-colors-utility-purple-utility-purple-500-2: var(--colors-purple-500); /* @kind color */
+  --component-colors-utility-purple-utility-purple-500-3: var(--colors-extra-purples-pinks-purple-500); /* @kind color */
+  --component-colors-utility-purple-utility-purple-500: var(--colors-purple-500); /* @kind color */
+  --component-colors-utility-purple-utility-purple-50: var(--colors-purple-950); /* @kind color */
+  --component-colors-utility-purple-utility-purple-700-2: var(--colors-purple-300); /* @kind color */
+  --component-colors-utility-purple-utility-purple-700-3: var(--colors-extra-purples-pinks-purple-300); /* @kind color */
+  --component-colors-utility-purple-utility-purple-700: var(--colors-purple-300); /* @kind color */
+  --component-colors-utility-success-utility-success-100-2: var(--colors-success-900); /* @kind color */
+  --component-colors-utility-success-utility-success-100-3: var(--colors-success-900-2); /* @kind color */
+  --component-colors-utility-success-utility-success-100: var(--colors-success-900); /* @kind color */
+  --component-colors-utility-success-utility-success-200-2: var(--colors-success-800); /* @kind color */
+  --component-colors-utility-success-utility-success-200: var(--colors-success-800); /* @kind color */
+  --component-colors-utility-success-utility-success-400-2: var(--colors-success-600); /* @kind color */
+  --component-colors-utility-success-utility-success-400-3: var(--colors-success-600-3); /* @kind color */
+  --component-colors-utility-success-utility-success-400: var(--colors-success-600); /* @kind color */
+  --component-colors-utility-success-utility-success-50-2: var(--colors-success-950); /* @kind color */
+  --component-colors-utility-success-utility-success-500-2: var(--colors-success-500); /* @kind color */
+  --component-colors-utility-success-utility-success-500-3: var(--colors-success-500-2); /* @kind color */
+  --component-colors-utility-success-utility-success-500: var(--colors-success-500); /* @kind color */
+  --component-colors-utility-success-utility-success-50: var(--colors-success-950); /* @kind color */
+  --component-colors-utility-success-utility-success-600-2: var(--colors-success-400); /* @kind color */
+  --component-colors-utility-success-utility-success-600: var(--colors-success-400); /* @kind color */
+  --component-colors-utility-success-utility-success-700-2: var(--colors-success-300); /* @kind color */
+  --component-colors-utility-success-utility-success-700: var(--colors-success-300); /* @kind color */
+  --component-colors-utility-warning-utility-warning-100-2: var(--colors-warning-900); /* @kind color */
+  --component-colors-utility-warning-utility-warning-100-3: var(--colors-warning-900-2); /* @kind color */
+  --component-colors-utility-warning-utility-warning-100: var(--colors-warning-900); /* @kind color */
+  --component-colors-utility-warning-utility-warning-200-2: var(--colors-warning-800); /* @kind color */
+  --component-colors-utility-warning-utility-warning-200: var(--colors-warning-800); /* @kind color */
+  --component-colors-utility-warning-utility-warning-400-2: var(--colors-warning-600); /* @kind color */
+  --component-colors-utility-warning-utility-warning-400-3: var(--colors-warning-600-2); /* @kind color */
+  --component-colors-utility-warning-utility-warning-400: var(--colors-warning-600); /* @kind color */
+  --component-colors-utility-warning-utility-warning-50-2: var(--colors-warning-950); /* @kind color */
+  --component-colors-utility-warning-utility-warning-500-2: var(--colors-warning-500); /* @kind color */
+  --component-colors-utility-warning-utility-warning-500-3: var(--colors-warning-500-2); /* @kind color */
+  --component-colors-utility-warning-utility-warning-500: var(--colors-warning-500); /* @kind color */
+  --component-colors-utility-warning-utility-warning-50: var(--colors-warning-950); /* @kind color */
+  --component-colors-utility-warning-utility-warning-600-2: var(--colors-warning-400); /* @kind color */
+  --component-colors-utility-warning-utility-warning-600: var(--colors-warning-400); /* @kind color */
+  --component-colors-utility-warning-utility-warning-700-2: var(--colors-warning-300); /* @kind color */
+  --component-colors-utility-warning-utility-warning-700: var(--colors-warning-300); /* @kind color */
+  --effects-focus-rings-focus-ring: var(--colors-brand-500-2); /* @kind color */
+  --effects-shadows-shadow-lg-01: var(--colors-base-transparent-2); /* @kind color */
+  --effects-shadows-shadow-lg-02: var(--colors-base-transparent-2); /* @kind color */
+  --effects-shadows-shadow-lg-03: var(--colors-base-transparent-2); /* @kind color */
+  --effects-shadows-shadow-skeumorphic-inner-border: rgba(12,14,18,0.18); /* @kind color */
+  --effects-shadows-shadow-skeumorphic-inner: rgba(12,14,18,0.05); /* @kind color */
+  --effects-shadows-shadow-xs: var(--colors-base-transparent-2); /* @kind color */
+  --fg-disabled-subtle: var(--colors-d-gray-600); /* @kind color */
+  --fg-quaternary-400: var(--colors-d-gray-600); /* @kind color */
+  --fg-quaternary-hover: var(--colors-d-gray-500); /* @kind color */
+  --fg-white: var(--colors-base-white-3); /* @kind color */
+  --icon-default-default: var(--white-1000); /* @kind color */
+  --text-icons-base-second: var(--greys-deepgray); /* @kind color */
+  --text-icons-brand-hover: var(--colors-d-gray-200); /* @kind color */
+  --text-icons-brand-primary: var(--colors-d-gray-300); /* @kind color */
+  --text-icons-brand-quarterinary: var(--colors-brand-500-2); /* @kind color */
+  --text-icons-brand-secondary-on-brand-hover: var(--colors-d-gray-300); /* @kind color */
+  --text-icons-brand-secondary-on-brand: var(--colors-d-gray-400); /* @kind color */
+  --text-icons-brand-secondary: var(--colors-d-gray-50); /* @kind color */
+  --text-icons-brand-tertiary: var(--colors-d-gray-400); /* @kind color */
+  --text-icons-feedback-error-primary-hover: var(--colors-error-300-2); /* @kind color */
+  --text-icons-feedback-error-primary: var(--colors-error-400-2); /* @kind color */
+  --text-icons-feedback-error-secondary: var(--colors-error-400-2); /* @kind color */
+  --text-icons-feedback-success-primary-on-color: var(--colors-success-400-2); /* @kind color */
+  --text-icons-feedback-success-secondary: var(--colors-success-400-2); /* @kind color */
+  --text-icons-feedback-warning-primary: var(--colors-warning-400-3); /* @kind color */
+  --text-icons-feedback-warning-secondary: var(--colors-warning-400-3); /* @kind color */
+  --text-icons-feedback-warning-tertiary: var(--colors-warning-400-3); /* @kind color */
+  --text-icons-primary-on-color: var(--colors-d-gray-50); /* @kind color */
+  --text-icons-primary: var(--colors-d-gray-50); /* @kind color */
+  --text-icons-quaternary: var(--colors-d-gray-400); /* @kind color */
+  --text-icons-quinary: var(--colors-d-gray-500); /* @kind color */
+  --text-icons-secondary-hover: var(--colors-d-gray-200); /* @kind color */
+  --text-icons-secondary: var(--colors-d-gray-300); /* @kind color */
+  --text-icons-subtle: var(--colors-d-gray-700); /* @kind color */
+  --text-icons-tertiary: var(--colors-d-gray-400); /* @kind color */
+  --width-move-width-md: var(--spacing-192-768px);
+}
+
+:root[data-mode="desktop-l"] {
+  --breakpoints-widths-breakpoint-lg: 992;
+  --breakpoints-widths-breakpoint-md: 768;
+  --breakpoints-widths-breakpoint-sm: 576;
+  --breakpoints-widths-breakpoint-xl: 1200;
+  --breakpoints-widths-breakpoint-xs: 393;
+  --breakpoints-widths-breakpoint-xxl: 1400;
+  --column-counts-column-default: 12;
+  --column-counts-column-tablet: 6;
+  --column-counts-column-xs: 4;
+  --container-widths-breakpoint-lg: 960;
+  --container-widths-breakpoint-md: 720;
+  --container-widths-breakpoint-sm: 540;
+  --container-widths-breakpoint-xl: 1140;
+  --container-widths-breakpoint-xs: 393;
+  --container-widths-breakpoint-xxl: 1320;
+  --frame-widths-frame-lg: 1280;
+  --frame-widths-frame-md: 768;
+  --frame-widths-frame-sm: 600;
+  --frame-widths-frame-xl: 1440;
+  --frame-widths-frame-xs: 393;
+  --frame-widths-frame-xxl: 1650;
+  --grid-layout-breakpoint: var(--frame-widths-frame-lg);
+  --grid-layout-columns: var(--column-counts-column-default);
+  --grid-layout-gutter: var(--gutters-gutter-default);
+  --grid-layout-margin: var(--margins-margin-lg);
+  --gutters-gutter-default: 30;
+  --gutters-gutter-mobile: 16;
+  --margins-margin-lg: 47;
+  --margins-margin-md: 39;
+  --margins-margin-sm: 45;
+  --margins-margin-xl: 165;
+  --margins-margin-xs: 16;
+  --margins-margin-xxl: 165;
+}
+
+:root[data-mode="desktop-m"] {
+  --breakpoints-widths-breakpoint-lg: 992;
+  --breakpoints-widths-breakpoint-md: 768;
+  --breakpoints-widths-breakpoint-sm: 576;
+  --breakpoints-widths-breakpoint-xl: 1200;
+  --breakpoints-widths-breakpoint-xs: 393;
+  --breakpoints-widths-breakpoint-xxl: 1400;
+  --column-counts-column-default: 12;
+  --column-counts-column-tablet: 6;
+  --column-counts-column-xs: 4;
+  --container-widths-breakpoint-lg: 960;
+  --container-widths-breakpoint-md: 720;
+  --container-widths-breakpoint-sm: 540;
+  --container-widths-breakpoint-xl: 1140;
+  --container-widths-breakpoint-xs: 393;
+  --container-widths-breakpoint-xxl: 1320;
+  --frame-widths-frame-lg: 1280;
+  --frame-widths-frame-md: 768;
+  --frame-widths-frame-sm: 600;
+  --frame-widths-frame-xl: 1440;
+  --frame-widths-frame-xs: 393;
+  --frame-widths-frame-xxl: 1650;
+  --grid-layout-breakpoint: var(--frame-widths-frame-md);
+  --grid-layout-columns: var(--column-counts-column-tablet);
+  --grid-layout-gutter: var(--gutters-gutter-default);
+  --grid-layout-margin: var(--margins-margin-md);
+  --gutters-gutter-default: 30;
+  --gutters-gutter-mobile: 16;
+  --margins-margin-lg: 47;
+  --margins-margin-md: 39;
+  --margins-margin-sm: 45;
+  --margins-margin-xl: 165;
+  --margins-margin-xs: 16;
+  --margins-margin-xxl: 165;
+}
+
+:root[data-mode="mobile-xs"] {
+  --breakpoints-widths-breakpoint-lg: 992;
+  --breakpoints-widths-breakpoint-md: 768;
+  --breakpoints-widths-breakpoint-sm: 576;
+  --breakpoints-widths-breakpoint-xl: 1200;
+  --breakpoints-widths-breakpoint-xs: 375;
+  --breakpoints-widths-breakpoint-xxl: 1400;
+  --column-counts-column-default: 12;
+  --column-counts-column-tablet: 6;
+  --column-counts-column-xs: 4;
+  --container-widths-breakpoint-lg: 960;
+  --container-widths-breakpoint-md: 720;
+  --container-widths-breakpoint-sm: 540;
+  --container-widths-breakpoint-xl: 1140;
+  --container-widths-breakpoint-xs: 375;
+  --container-widths-breakpoint-xxl: 1320;
+  --frame-widths-frame-lg: 1280;
+  --frame-widths-frame-md: 768;
+  --frame-widths-frame-sm: 600;
+  --frame-widths-frame-xl: 1440;
+  --frame-widths-frame-xs: 375;
+  --frame-widths-frame-xxl: 1650;
+  --grid-layout-breakpoint: var(--frame-widths-frame-xs);
+  --grid-layout-columns: var(--column-counts-column-xs);
+  --grid-layout-gutter: var(--gutters-gutter-mobile);
+  --grid-layout-margin: var(--margins-margin-xs);
+  --gutters-gutter-default: 30;
+  --gutters-gutter-mobile: 16;
+  --margins-margin-lg: 47;
+  --margins-margin-md: 39;
+  --margins-margin-sm: 45;
+  --margins-margin-xl: 165;
+  --margins-margin-xs: 16;
+  --margins-margin-xxl: 165;
+}

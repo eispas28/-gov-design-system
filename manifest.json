@@ -1,0 +1,1690 @@
+{
+  "manifestVersion": 3,
+  "name": "ApostilleXpress Design System",
+  "namespace": "ApostilleXpressDesignSystem_141fbe",
+  "files": [
+    "assets/Uploads/README.md",
+    "assets/flags/README.md",
+    "assets/logos/README.md",
+    "assets/notes/MIGRATION-REPORT.md",
+    "assets/notes/SKILL.from-standalone.md",
+    "components/Accordion/Accordion.d.ts",
+    "components/Accordion/README.md",
+    "components/AdvancedInputs/README.md",
+    "components/Alert/Alert.d.ts",
+    "components/Alert/README.md",
+    "components/Avatar/Avatar.d.ts",
+    "components/Avatar/README.md",
+    "components/AvatarGroup/README.md",
+    "components/Badge/Badge.d.ts",
+    "components/Badge/README.md",
+    "components/BadgeGroup/README.md",
+    "components/Brand/README.md",
+    "components/Breadcrumb/Breadcrumb.d.ts",
+    "components/Breadcrumb/README.md",
+    "components/Button/Button.d.ts",
+    "components/Button/README.md",
+    "components/ButtonGroup/ButtonGroup.d.ts",
+    "components/ButtonGroup/README.md",
+    "components/ButtonSpinner/README.md",
+    "components/Buttons/README.md",
+    "components/Card/Card.d.ts",
+    "components/Card/README.md",
+    "components/CardBody/README.md",
+    "components/CardFooter/README.md",
+    "components/CardHeader/README.md",
+    "components/Carousel/Carousel.d.ts",
+    "components/Carousel/README.md",
+    "components/Checkbox/Checkbox.d.ts",
+    "components/Checkbox/README.md",
+    "components/CloseButton/CloseButton.d.ts",
+    "components/CloseButton/README.md",
+    "components/DataDisplay/README.md",
+    "components/Datepicker/Datepicker.d.ts",
+    "components/Datepicker/README.md",
+    "components/Divider/Divider.d.ts",
+    "components/Divider/README.md",
+    "components/Drawer/Drawer.d.ts",
+    "components/Drawer/README.md",
+    "components/Dropdown/Dropdown.d.ts",
+    "components/Dropdown/README.md",
+    "components/EmptyState/EmptyState.d.ts",
+    "components/EmptyState/README.md",
+    "components/FeaturedIcon/FeaturedIcon.d.ts",
+    "components/FeaturedIcon/README.md",
+    "components/Feedback/README.md",
+    "components/FileUpload/FileUpload.d.ts",
+    "components/FileUpload/README.md",
+    "components/FormField/FormField.d.ts",
+    "components/FormField/README.md",
+    "components/Forms/README.md",
+    "components/IconButton/IconButton.d.ts",
+    "components/IconButton/README.md",
+    "components/Index/InfoCard.jsx",
+    "components/Index/OrderDetail.jsx",
+    "components/Index/OrderList.jsx",
+    "components/Index/PortalSidebar.jsx",
+    "components/Index/PortalTopBar.jsx",
+    "components/Index/README.md",
+    "components/Input/Input.d.ts",
+    "components/Input/README.md",
+    "components/Layout/README.md",
+    "components/ListGroup/ListGroup.d.ts",
+    "components/ListGroup/README.md",
+    "components/ListItem/README.md",
+    "components/Lists/README.md",
+    "components/Logo/Logo.d.ts",
+    "components/Logo/README.md",
+    "components/Menus/README.md",
+    "components/Modal/Modal.d.ts",
+    "components/Modal/README.md",
+    "components/Modal2/README.md",
+    "components/Navbar/Navbar.d.ts",
+    "components/Navbar/README.md",
+    "components/Navbar2/README.md",
+    "components/Navigation/README.md",
+    "components/NotificationItem/NotificationItem.d.ts",
+    "components/NotificationItem/README.md",
+    "components/OrxBrand/README.md",
+    "components/Pagination/Pagination.d.ts",
+    "components/Pagination/README.md",
+    "components/Payment/README.md",
+    "components/PaymentMethod/PaymentMethod.d.ts",
+    "components/PaymentMethod/README.md",
+    "components/ProgressBar/README.md",
+    "components/Radio/README.md",
+    "components/Radio/Radio.d.ts",
+    "components/RadioGroup/README.md",
+    "components/RadioGroupItem/README.md",
+    "components/RadioGroupItem/RadioGroupItem.d.ts",
+    "components/RadioGroupItem2/README.md",
+    "components/RadioGroupItemGroup/README.md",
+    "components/SearchBox/README.md",
+    "components/SearchBox/SearchBox.d.ts",
+    "components/Select/README.md",
+    "components/Select/Select.d.ts",
+    "components/SideNav/README.md",
+    "components/SideNav/SideNav.d.ts",
+    "components/Sidenav/README.md",
+    "components/Skeleton/README.md",
+    "components/Skeleton/Skeleton.d.ts",
+    "components/Spinner/README.md",
+    "components/Spinner/Spinner.d.ts",
+    "components/Stepper/README.md",
+    "components/Stepper/Stepper.d.ts",
+    "components/Switch/README.md",
+    "components/Switch/Switch.d.ts",
+    "components/Table/README.md",
+    "components/Table/Table.d.ts",
+    "components/Tabs/README.md",
+    "components/Tabs/Tabs.d.ts",
+    "components/Tag/README.md",
+    "components/Textarea/README.md",
+    "components/Toast/README.md",
+    "components/Toast/Toast.d.ts",
+    "components/Tooltip/README.md",
+    "components/Tooltip/Tooltip.d.ts",
+    "components/UtilityButton/README.md",
+    "components/UtilityButton/UtilityButton.d.ts",
+    "components/bundle.css",
+    "components/bundle.js",
+    "components/index.d.ts",
+    "components/lib/react-dom.production.min.js",
+    "components/lib/react.production.min.js",
+    "docs/_ds_bundle.js",
+    "docs/_ds_manifest.json",
+    "fonts/Roboto-Italic-Variable.ttf",
+    "fonts/Roboto-Variable.ttf",
+    "fonts/RobotoCondensed-Medium.ttf",
+    "fonts/RobotoCondensed-SemiBold.ttf",
+    "guidelines/colors-accent.card.html",
+    "guidelines/colors-brand.card.html",
+    "guidelines/colors-neutral.card.html",
+    "guidelines/colors-palettes.card.html",
+    "guidelines/colors-semantic.card.html",
+    "guidelines/colors-theme.card.html",
+    "guidelines/radius.card.html",
+    "guidelines/shadow.card.html",
+    "guidelines/spacing-primitives.card.html",
+    "guidelines/spacing.card.html",
+    "guidelines/type-body.card.html",
+    "guidelines/type-display.card.html",
+    "guidelines/type-headings.card.html",
+    "templates/customer-auth/CustomerAuth.dc.html",
+    "templates/customer-auth/ds-base.js",
+    "templates/customer-auth/support.js",
+    "templates/orders-home/ds-base.js",
+    "tokens-raw/fig-tokens.css",
+    "tokens.css",
+    "ui_kits/competent-authority-portal/README.md"
+  ],
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18.3.1",
+      "global": "React",
+      "file": "components/lib/react.production.min.js"
+    },
+    {
+      "name": "react-dom",
+      "version": "18.3.1",
+      "global": "ReactDOM",
+      "file": "components/lib/react-dom.production.min.js"
+    }
+  ],
+  "components": [
+    {
+      "name": "Logo",
+      "group": "Brand",
+      "summary": "ApostilleXpress brand logos."
+    },
+    {
+      "name": "ButtonSpinner",
+      "group": "Buttons",
+      "summary": "ButtonSpinner — the Buttons.fig \"Button loading icon\": a 20px (sm) or 24px (md) spinner drawn in currentColor."
+    },
+    {
+      "name": "Button",
+      "group": "Buttons",
+      "summary": "Action buttons for ApostilleXpress — teal primary plus secondary, outline, tertiary, link and danger variants in three sizes."
+    },
+    {
+      "name": "ButtonGroup",
+      "group": "Buttons",
+      "summary": "ButtonGroup — segmented control of connected buttons (Buttons.fig \"_Button group base\")."
+    },
+    {
+      "name": "CloseButton",
+      "group": "Buttons",
+      "summary": "CloseButton — Buttons.fig \"Buttons/Button close X\". sm 36 / md 40 / lg 44, radius 8."
+    },
+    {
+      "name": "IconButton",
+      "group": "Buttons",
+      "summary": "IconButton — square icon-only button (tertiary by default)."
+    },
+    {
+      "name": "UtilityButton",
+      "group": "Buttons",
+      "summary": "UtilityButton — Buttons.fig \"Buttons/Button utility\"."
+    },
+    {
+      "name": "PaymentMethod",
+      "group": "Commerce",
+      "summary": "Saved payment-method rows for the order checkout — brand chip, masked number, \"Credit Card (CC)\" subtitle, and a radio affordance when selectable."
+    },
+    {
+      "name": "Accordion",
+      "group": "Data display",
+      "summary": "Accordion — stacked expandable panels."
+    },
+    {
+      "name": "Avatar",
+      "group": "Data display",
+      "summary": "Avatar — circular image with initials fallback + status dot."
+    },
+    {
+      "name": "AvatarGroup",
+      "group": "Data display",
+      "summary": "AvatarGroup — overlapping stack with +N overflow."
+    },
+    {
+      "name": "Card",
+      "group": "Data display",
+      "summary": "Data-display surfaces for ApostilleXpress dashboards: Card (with header/body/footer), Avatar / AvatarGroup, and Table for order lists."
+    },
+    {
+      "name": "CardHeader",
+      "group": "Data display",
+      "summary": "CardHeader — the title row of a Card: title, subtitle and a right-aligned action."
+    },
+    {
+      "name": "CardBody",
+      "group": "Data display",
+      "summary": "CardBody — the padded content area of a Card."
+    },
+    {
+      "name": "CardFooter",
+      "group": "Data display",
+      "summary": "CardFooter — the action row at the bottom of a Card."
+    },
+    {
+      "name": "Carousel",
+      "group": "Data display",
+      "summary": "Carousel — slide deck with prev/next and dot indicators."
+    },
+    {
+      "name": "EmptyState",
+      "group": "Data display",
+      "summary": "EmptyState — placeholder for empty lists / no results."
+    },
+    {
+      "name": "ListGroup",
+      "group": "Data display",
+      "summary": "ListGroup — bordered vertical list; compose with ListItem."
+    },
+    {
+      "name": "ListItem",
+      "group": "Data display",
+      "summary": "ListItem — a row with optional leading media, title/subtitle, trailing."
+    },
+    {
+      "name": "Skeleton",
+      "group": "Data display",
+      "summary": "Skeleton — shimmering loading placeholder."
+    },
+    {
+      "name": "Table",
+      "group": "Data display",
+      "summary": "Table — data table for order / document lists."
+    },
+    {
+      "name": "Alert",
+      "group": "Feedback",
+      "summary": "Alert — inline contextual message (info/success/warning/danger/brand)."
+    },
+    {
+      "name": "Badge",
+      "group": "Feedback",
+      "summary": "Feedback & status components for ApostilleXpress: order-status badges, inline alerts, the order-flow Stepper, toasts, tooltips and loaders."
+    },
+    {
+      "name": "BadgeGroup",
+      "group": "Feedback",
+      "summary": "BadgeGroup — a badge and a message in one pill (kit \"Badge group\", leading or trailing)."
+    },
+    {
+      "name": "Tag",
+      "group": "Feedback",
+      "summary": "Tag — removable chip (filters, selections)."
+    },
+    {
+      "name": "NotificationItem",
+      "group": "Feedback",
+      "summary": "NotificationItem — a notification row for a bell/inbox panel."
+    },
+    {
+      "name": "Spinner",
+      "group": "Feedback",
+      "summary": "Spinner — indeterminate loading indicator."
+    },
+    {
+      "name": "ProgressBar",
+      "group": "Feedback",
+      "summary": "ProgressBar — determinate progress (0–100)."
+    },
+    {
+      "name": "Stepper",
+      "group": "Feedback",
+      "summary": "Stepper — horizontal order-flow progress (completed/current/upcoming)."
+    },
+    {
+      "name": "Toast",
+      "group": "Feedback",
+      "summary": "Toast — transient notification card (place in a fixed stack container)."
+    },
+    {
+      "name": "Tooltip",
+      "group": "Feedback",
+      "summary": "Tooltip — dark hover/focus label around any child."
+    },
+    {
+      "name": "Checkbox",
+      "group": "Forms",
+      "summary": "Checkbox — teal when checked; supports indeterminate."
+    },
+    {
+      "name": "Datepicker",
+      "group": "Forms",
+      "summary": "Datepicker — calendar input."
+    },
+    {
+      "name": "FileUpload",
+      "group": "Forms",
+      "summary": "FileUpload — dashed dropzone + file list with progress."
+    },
+    {
+      "name": "FormField",
+      "group": "Forms",
+      "summary": "FormField — label + hint/error wrapper for a control."
+    },
+    {
+      "name": "Input",
+      "group": "Forms",
+      "summary": "Form controls for ApostilleXpress order flows — inputs, textarea, select, checkbox, radio, switch."
+    },
+    {
+      "name": "Textarea",
+      "group": "Forms",
+      "summary": "Textarea — multi-line text field, styled like Input; wrap with FormField for label/hint/error."
+    },
+    {
+      "name": "Radio",
+      "group": "Forms",
+      "summary": "Radio — single radio; group via matching name."
+    },
+    {
+      "name": "RadioGroup",
+      "group": "Forms",
+      "summary": "RadioGroup — a set of Radio options sharing one name, laid out in a row or column."
+    },
+    {
+      "name": "RadioGroupItem",
+      "group": "Forms",
+      "summary": "RadioGroupItem — selectable card row: radio/checkbox/icon/card/payment/avatar."
+    },
+    {
+      "name": "RadioGroupItemGroup",
+      "group": "Forms",
+      "summary": "RadioGroupItemGroup — a list of RadioGroupItem rows with one selected value."
+    },
+    {
+      "name": "SearchBox",
+      "group": "Forms",
+      "summary": "SearchBox — search field with a live results dropdown."
+    },
+    {
+      "name": "Select",
+      "group": "Forms",
+      "summary": "Select — styled native select with chevron."
+    },
+    {
+      "name": "Switch",
+      "group": "Forms",
+      "summary": "Switch — on/off toggle, teal track when on."
+    },
+    {
+      "name": "Divider",
+      "group": "Layout",
+      "summary": "Layout & decoration primitives: Divider (rule, optionally labelled) and FeaturedIcon (colored icon container)."
+    },
+    {
+      "name": "FeaturedIcon",
+      "group": "Layout",
+      "summary": "FeaturedIcon — colored icon container (empty states, tiles, alerts)."
+    },
+    {
+      "name": "Breadcrumb",
+      "group": "Navigation",
+      "summary": "Breadcrumb — page hierarchy; last item is current."
+    },
+    {
+      "name": "Navbar",
+      "group": "Navigation",
+      "summary": "Navbar — horizontal top navigation (logo / links / actions)."
+    },
+    {
+      "name": "Pagination",
+      "group": "Navigation",
+      "summary": "Pagination — page nav with prev/next + ellipsis."
+    },
+    {
+      "name": "SideNav",
+      "group": "Navigation",
+      "summary": "SideNav — the Competent Authority Portal's primary left navigation rail."
+    },
+    {
+      "name": "Tabs",
+      "group": "Navigation",
+      "summary": "Navigation primitives: Tabs (underline / pill), Breadcrumb, Pagination."
+    },
+    {
+      "name": "Drawer",
+      "group": "Overlays",
+      "summary": "Drawer (Offcanvas) — side panel sliding over a scrim."
+    },
+    {
+      "name": "Dropdown",
+      "group": "Overlays",
+      "summary": "Overlay & menu components: Dropdown (click menu), Drawer / Offcanvas (side panel), Modal (centered dialog)."
+    },
+    {
+      "name": "Modal",
+      "group": "Overlays",
+      "summary": "Modal — centered dialog over a midnight-blue scrim."
+    },
+    {
+      "name": "AdvancedInputs",
+      "group": "Components",
+      "summary": "File dropzone, datepicker, search-with-results",
+      "page": true
+    },
+    {
+      "name": "Brand",
+      "group": "Brand",
+      "summary": "AX monogram, ApostilleXpress wordmark, @Gov lockup · color/dark/white",
+      "page": true
+    },
+    {
+      "name": "Buttons",
+      "group": "Components",
+      "summary": "Primary, secondary, outline, tertiary, link, danger · 3 sizes",
+      "page": true
+    },
+    {
+      "name": "DataDisplay",
+      "group": "Components",
+      "summary": "Surfaces, avatars and the order-list table",
+      "page": true
+    },
+    {
+      "name": "Feedback",
+      "group": "Components",
+      "summary": "Badges, alerts, stepper, toast, tooltip, loaders",
+      "page": true
+    },
+    {
+      "name": "Forms",
+      "group": "Components",
+      "summary": "Input, textarea, select, checkbox, radio, switch",
+      "page": true
+    },
+    {
+      "name": "Index",
+      "group": "Competent Authority Portal",
+      "summary": "Order list → order detail → process · interactive",
+      "page": true
+    },
+    {
+      "name": "Layout",
+      "group": "Components",
+      "summary": "FeaturedIcon (6 colors · 3 styles) · Divider (rule, labeled, vertical)",
+      "page": true
+    },
+    {
+      "name": "Lists",
+      "group": "Components",
+      "summary": "List group, accordion, skeleton, empty state, carousel",
+      "page": true
+    },
+    {
+      "name": "Menus",
+      "group": "Components",
+      "summary": "Dropdown menu, drawer / offcanvas, modal",
+      "page": true
+    },
+    {
+      "name": "Modal2",
+      "group": "Components",
+      "summary": "Centered dialog with header, body and footer actions",
+      "page": true
+    },
+    {
+      "name": "Navbar2",
+      "group": "Components",
+      "summary": "App top navbar and notification rows",
+      "page": true
+    },
+    {
+      "name": "Navigation",
+      "group": "Components",
+      "summary": "Tabs (6 types, sm/md), breadcrumb, pagination",
+      "page": true
+    },
+    {
+      "name": "OrxBrand",
+      "group": "Brand",
+      "summary": "ORX logo lockups — the ORX block mark and wordmark in color, color ™ and white ™, shown on light and dark grounds.",
+      "page": true
+    },
+    {
+      "name": "Payment",
+      "group": "Components",
+      "summary": "Saved card rows · selectable, with brand chips",
+      "page": true
+    },
+    {
+      "name": "RadioGroupItem2",
+      "group": "Components",
+      "summary": "Selectable rows & plan cards — radio, checkbox, icon, avatar, payment, card",
+      "page": true
+    },
+    {
+      "name": "Sidenav",
+      "group": "Components",
+      "summary": "Competent Authority Portal rail — expanded, collapsed, subsections",
+      "page": true
+    }
+  ],
+  "assetGroups": [
+    {
+      "name": "Uploads",
+      "files": [
+        {
+          "path": "assets/Uploads/AX_COLOR_RGB 1.svg",
+          "id": "13ff4899a0e9f7eb3f33406b857f78bb"
+        },
+        {
+          "path": "assets/Uploads/AX_DK GRAY_RGB 1.svg",
+          "id": "8269259457ba183bb897961baaac9f94"
+        },
+        {
+          "path": "assets/Uploads/AX_LT GRAY_RGB 1.svg",
+          "id": "305d905b95f660ce58085ae54125d10e"
+        },
+        {
+          "path": "assets/Uploads/AX_WHITE_RGB 2.svg",
+          "id": "5d266ae28d8d294c7aa32efbc0449459"
+        },
+        {
+          "path": "assets/Uploads/Group 1.svg",
+          "id": "973dbbf2b2df5ce2385583d922f9c38c"
+        },
+        {
+          "path": "assets/Uploads/Group 2.svg",
+          "id": "b63a0d08cd9e82e9ca9c84feda09a4db"
+        },
+        {
+          "path": "assets/Uploads/Group 3.svg",
+          "id": "34bccac2f93295b52e97ee2822b18ad1"
+        },
+        {
+          "path": "assets/Uploads/Group 4.svg",
+          "id": "63c04e29d8757c60ad78a2bc252a9e0f"
+        },
+        {
+          "path": "assets/Uploads/Group 5.svg",
+          "id": "46ae0c5b244977845a04707666de7f04"
+        },
+        {
+          "path": "assets/Uploads/Group 6.svg",
+          "id": "d09438b666a74df3d0c94b86d75add19"
+        },
+        {
+          "path": "assets/Uploads/Group 7.svg",
+          "id": "71d0dc4d518ee4ad6f6acd88ec29d291"
+        },
+        {
+          "path": "assets/Uploads/Group 8.svg",
+          "id": "d70235717d3f36e1fe631961848f35cb"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782402139091-0.png",
+          "id": "aa6cded3e50b17f04a3b55237aba28cb"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782402146912-0.png",
+          "id": "b1da2645be918e7c8b008641b4379337"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782402154564-0.png",
+          "id": "8a854ede1cf755409863721a59fa8419"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782402161062-0.png",
+          "id": "f245e059fe0c0374ba51c57ee1649129"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782402167539-0.png",
+          "id": "c806ac2a78041c7289f4140b4fb5775f"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782402173542-0.png",
+          "id": "e7b37e3405407f7909104a78df0474a8"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782402179761-0.png",
+          "id": "be94abff02c036d249225e3579b61c8e"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782402186399-0.png",
+          "id": "f630ec6385fe909000b22e5256034f4e"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782402886542-0.png",
+          "id": "c07c4080b1c82d000e187410d664140b"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782403031465-0.png",
+          "id": "d4c166d12e54f1495a17be09c3eb1100"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782403044920-0.png",
+          "id": "c10f589deee59a59330804927c0ae530"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782403050583-0.png",
+          "id": "8dc09087a18b09a3648f93fffd99aedf"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782403055545-0.png",
+          "id": "8939c1b2cfb089a43902748d43f78557"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782403062081-0.png",
+          "id": "9ea36d730f75184b2ccc18505a74662a"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782407072099-0.png",
+          "id": "c10783698e89c8301c5eb1261620b344"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782407101112-0.png",
+          "id": "93c4dbb1d9967954fc6a6776351caac8"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782416071061-0.png",
+          "id": "3cba178c63a15a27678d59a6c8f61ba1"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782416080520-0.png",
+          "id": "26566b13c23c18265e0d02a2399ab921"
+        },
+        {
+          "path": "assets/Uploads/pasted-1782416090605-0.png",
+          "id": "d02bb7f0d4240d11518fc05d2dfdc9e5"
+        },
+        {
+          "path": "assets/Uploads/pasted-1787931445537-0.png",
+          "id": "282ffa39b746e735efbb3a7f592ff08e"
+        },
+        {
+          "path": "assets/Uploads/pasted-1788969583769-0.png",
+          "id": "8edefc72453e218af1a39dd6da451d6e"
+        },
+        {
+          "path": "assets/Uploads/pasted-1788969602627-0.png",
+          "id": "6dffec00ea4d6e17792201ca25fa9555"
+        },
+        {
+          "path": "assets/Uploads/pasted-1789046186653-0.png",
+          "id": "7e651a0d994487d10b827cd476d11df7"
+        },
+        {
+          "path": "assets/Uploads/pasted-1789046628787-0.png",
+          "id": "50e80bf20c746341000e0b2655d102ef"
+        },
+        {
+          "path": "assets/Uploads/Roboto-Black.ttf",
+          "id": "1df3c863ff0f43a7e9a7f8446033b1c1"
+        },
+        {
+          "path": "assets/Uploads/Roboto-BlackItalic.ttf",
+          "id": "ef13feca27d344d539b6ec770d2a011f"
+        },
+        {
+          "path": "assets/Uploads/Roboto-Bold.ttf",
+          "id": "fe1c60ce0fe7cdef3dd1593929b16830"
+        },
+        {
+          "path": "assets/Uploads/Roboto-BoldItalic.ttf",
+          "id": "07c771c7fef95a552f5c77ec117f9cad"
+        },
+        {
+          "path": "assets/Uploads/Roboto-ExtraBold.ttf",
+          "id": "5d97ab70a6ff84ee521aed89c948b067"
+        },
+        {
+          "path": "assets/Uploads/Roboto-ExtraBoldItalic.ttf",
+          "id": "7bb1f1763f31a7d82b07e7d7e6fd6cc4"
+        },
+        {
+          "path": "assets/Uploads/Roboto-ExtraLight.ttf",
+          "id": "aa3b6d6ff16ae78c938a0834a14d8653"
+        },
+        {
+          "path": "assets/Uploads/Roboto-ExtraLightItalic.ttf",
+          "id": "6e1660ac4fffd0efe7736c7bf60c1389"
+        },
+        {
+          "path": "assets/Uploads/Roboto-Italic-VariableFont_wdth,wght.ttf",
+          "id": "8d40216b22f2a0aef2bf1c33449d2156"
+        },
+        {
+          "path": "assets/Uploads/Roboto-Italic.ttf",
+          "id": "4f45faf5c6fe1a183cfa6f609c0a70e8"
+        },
+        {
+          "path": "assets/Uploads/Roboto-Light.ttf",
+          "id": "e1d4c10bf43f7a36734d162ac0ce7b3f"
+        },
+        {
+          "path": "assets/Uploads/Roboto-LightItalic.ttf",
+          "id": "27d1a1eb5a1df581ecfc9ac865850851"
+        },
+        {
+          "path": "assets/Uploads/Roboto-Medium.ttf",
+          "id": "aa2ef73f07a59f70d340aa9ac78bd6ed"
+        },
+        {
+          "path": "assets/Uploads/Roboto-MediumItalic.ttf",
+          "id": "68df1226ff4f02d102da8e7bc75efbf4"
+        },
+        {
+          "path": "assets/Uploads/Roboto-Regular.ttf",
+          "id": "0b414e09debc58271a38d8aa6bf1741d"
+        },
+        {
+          "path": "assets/Uploads/Roboto-SemiBold.ttf",
+          "id": "85e3071f1c5cc4a206d45eeaba1b30d5"
+        },
+        {
+          "path": "assets/Uploads/Roboto-SemiBoldItalic.ttf",
+          "id": "9b67c8165b9ab7059ab53ba75c223793"
+        },
+        {
+          "path": "assets/Uploads/Roboto-Thin.ttf",
+          "id": "ecc8363c0184ba9135d3a1d163037649"
+        },
+        {
+          "path": "assets/Uploads/Roboto-ThinItalic.ttf",
+          "id": "1a47b57168fa88b98260a493b0e04614"
+        },
+        {
+          "path": "assets/Uploads/Roboto-VariableFont_wdth,wght.ttf",
+          "id": "8ef92e22f83a61bc9bd26422400fe6ec"
+        },
+        {
+          "path": "assets/Uploads/Roboto_Condensed-Medium.ttf",
+          "id": "ac68d68f28d4e962baa222d558c57946"
+        },
+        {
+          "path": "assets/Uploads/Roboto_Condensed-MediumItalic.ttf",
+          "id": "793584a2e9ef91e7b1888b0c50edaf36"
+        },
+        {
+          "path": "assets/Uploads/Roboto_Condensed-Regular.ttf",
+          "id": "806b5ac40b3b53cd6318bb0d2679ed2b"
+        },
+        {
+          "path": "assets/Uploads/Roboto_Condensed-SemiBold.ttf",
+          "id": "05cf70f1c2a6279cb1012dd26f170e60"
+        },
+        {
+          "path": "assets/Uploads/Roboto_Condensed-SemiBoldItalic.ttf",
+          "id": "bbaee67f32e9392a6373349981da3c79"
+        },
+        {
+          "path": "assets/Uploads/Roboto_Condensed-Thin.ttf",
+          "id": "5eea11d4057e600b3ec2a9debe0242b1"
+        },
+        {
+          "path": "assets/Uploads/Roboto_Condensed-ThinItalic.ttf",
+          "id": "24d182c911028668f161f210417ed172"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-Black.ttf",
+          "id": "ffd7a32c03c04a3e7946787155971c7c"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-BlackItalic.ttf",
+          "id": "661a1cc81e5fef32d662847601f52765"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-Bold.ttf",
+          "id": "f86e83c048b52cb2cc72389f915f3596"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-BoldItalic.ttf",
+          "id": "a98872fe04eb5c872d7849a8bc4a76c7"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-ExtraBold.ttf",
+          "id": "8dc8b42d3197e0f1dee7156679b4cae2"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-ExtraBoldItalic.ttf",
+          "id": "3b60a6319e5060064cac2a073aa13ae8"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-ExtraLight.ttf",
+          "id": "1cece4eee08cba938d7cd37a587d7244"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-ExtraLightItalic.ttf",
+          "id": "f0c1c4053174a25ff4371a8d447c5408"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-Italic.ttf",
+          "id": "88ccc7e20a00cf63e4a8f79696e1971f"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-Light.ttf",
+          "id": "77375136d9305ebfc1bf8b59befea637"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-LightItalic.ttf",
+          "id": "6e5f8d59cc22a439ebcaa0caec791f6d"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-Medium.ttf",
+          "id": "ea0a92246dc1b6c97a29563722e9ae25"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-MediumItalic.ttf",
+          "id": "50e336f3e708ae62181cee6a9f8a43e5"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-Regular.ttf",
+          "id": "ec4091808e8dc3494f866a8ca7515017"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-SemiBold.ttf",
+          "id": "ed40c900c92d073302d566633ec367de"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-SemiBoldItalic.ttf",
+          "id": "e3e8faef3290c4d38be66286faa01f35"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-Thin.ttf",
+          "id": "d66c598b7b13570c3a2d2ff4d5ad8b31"
+        },
+        {
+          "path": "assets/Uploads/Roboto_SemiCondensed-ThinItalic.ttf",
+          "id": "38a0cfd9ec678e3a91891656e6d3b70c"
+        }
+      ]
+    },
+    {
+      "name": "Other",
+      "files": [
+        {
+          "path": "assets/avatar-08a3b476.jpg",
+          "id": "68b449e9b7e89d78796935ded3951da0"
+        }
+      ]
+    },
+    {
+      "name": "flags",
+      "files": [
+        {
+          "path": "assets/flags/us.png",
+          "id": "69425285b648bcd86a3e56e00ce59456"
+        }
+      ]
+    },
+    {
+      "name": "logos",
+      "files": [
+        {
+          "path": "assets/logos/ax-gov-color.svg",
+          "id": "973dbbf2b2df5ce2385583d922f9c38c"
+        },
+        {
+          "path": "assets/logos/ax-gov-dark.svg",
+          "id": "b63a0d08cd9e82e9ca9c84feda09a4db"
+        },
+        {
+          "path": "assets/logos/ax-gov-light.svg",
+          "id": "34bccac2f93295b52e97ee2822b18ad1"
+        },
+        {
+          "path": "assets/logos/ax-gov-white.svg",
+          "id": "63c04e29d8757c60ad78a2bc252a9e0f"
+        },
+        {
+          "path": "assets/logos/ax-mark-color.svg",
+          "id": "13ff4899a0e9f7eb3f33406b857f78bb"
+        },
+        {
+          "path": "assets/logos/ax-mark-dark.svg",
+          "id": "8269259457ba183bb897961baaac9f94"
+        },
+        {
+          "path": "assets/logos/ax-mark-light.svg",
+          "id": "305d905b95f660ce58085ae54125d10e"
+        },
+        {
+          "path": "assets/logos/ax-mark-white.svg",
+          "id": "5d266ae28d8d294c7aa32efbc0449459"
+        },
+        {
+          "path": "assets/logos/ax-wordmark-color.svg",
+          "id": "46ae0c5b244977845a04707666de7f04"
+        },
+        {
+          "path": "assets/logos/ax-wordmark-dark.svg",
+          "id": "d09438b666a74df3d0c94b86d75add19"
+        },
+        {
+          "path": "assets/logos/ax-wordmark-light.svg",
+          "id": "d70235717d3f36e1fe631961848f35cb"
+        },
+        {
+          "path": "assets/logos/ax-wordmark-white.svg",
+          "id": "71d0dc4d518ee4ad6f6acd88ec29d291"
+        },
+        {
+          "path": "assets/logos/orx-mark-color-tm.svg",
+          "id": "0b21aa4b3efa961bcd59e13887820dc3"
+        },
+        {
+          "path": "assets/logos/orx-mark-color.svg",
+          "id": "fa5b2e6353d6ff16af5c38d5862c1ac1"
+        },
+        {
+          "path": "assets/logos/orx-mark-white-tm.svg",
+          "id": "0ca90f1058fa3232013604f40e20d867"
+        },
+        {
+          "path": "assets/logos/orx-wordmark-color-tm.svg",
+          "id": "e6431ebe594d68deb5d39490e5ed1061"
+        },
+        {
+          "path": "assets/logos/orx-wordmark-color.svg",
+          "id": "099c5be5f2106182c33c82f2d07306e9"
+        },
+        {
+          "path": "assets/logos/orx-wordmark-white-tm.svg",
+          "id": "3b6af3e7bc8e0cb3395a9598e6c275a9"
+        }
+      ]
+    },
+    {
+      "name": "notes"
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/Uploads/AX_COLOR_RGB 1.svg": {
+        "store": "blob",
+        "id": "13ff4899a0e9f7eb3f33406b857f78bb",
+        "sha256": "1f79795cd24e4a03a8daa1ee6becbf268aff43c2b3f203dfabb2edd90ba68d60",
+        "bytes": 2037,
+        "type": "image/svg+xml"
+      },
+      "assets/Uploads/AX_DK GRAY_RGB 1.svg": {
+        "store": "blob",
+        "id": "8269259457ba183bb897961baaac9f94",
+        "sha256": "f199f760121ea0ba0b10440c982b8eea9559ce2df158fcf3c9480b692f4d549b",
+        "bytes": 2037,
+        "type": "image/svg+xml"
+      },
+      "assets/Uploads/AX_LT GRAY_RGB 1.svg": {
+        "store": "blob",
+        "id": "305d905b95f660ce58085ae54125d10e",
+        "sha256": "466044954e0299b31156d573e02758ca980fe1223797b79b60f590c44f5b30c1",
+        "bytes": 2034,
+        "type": "image/svg+xml"
+      },
+      "assets/Uploads/AX_WHITE_RGB 2.svg": {
+        "store": "blob",
+        "id": "5d266ae28d8d294c7aa32efbc0449459",
+        "sha256": "92d38c2fd3c24b12994fb7bf79ec0ddb463a27a667f85762c8380b2487e3c14d",
+        "bytes": 1278,
+        "type": "image/svg+xml"
+      },
+      "assets/Uploads/Group 1.svg": {
+        "store": "blob",
+        "id": "973dbbf2b2df5ce2385583d922f9c38c",
+        "sha256": "fabb3bd6589509ad227a67c965c6ca7a04486dd65c167266bb280791b003542f",
+        "bytes": 4463,
+        "type": "image/svg+xml"
+      },
+      "assets/Uploads/Group 2.svg": {
+        "store": "blob",
+        "id": "b63a0d08cd9e82e9ca9c84feda09a4db",
+        "sha256": "9c3cbde13140e783f2bb20b167a83d69ff4a93539a4ced55d556315ea19f3cbb",
+        "bytes": 4456,
+        "type": "image/svg+xml"
+      },
+      "assets/Uploads/Group 3.svg": {
+        "store": "blob",
+        "id": "34bccac2f93295b52e97ee2822b18ad1",
+        "sha256": "0773d5822ee94eaac6d2ca2b73bf3f1ef8b65b474c5b938f40eb97bffe4c1cdd",
+        "bytes": 4456,
+        "type": "image/svg+xml"
+      },
+      "assets/Uploads/Group 4.svg": {
+        "store": "blob",
+        "id": "63c04e29d8757c60ad78a2bc252a9e0f",
+        "sha256": "95bd29d87f96de0b766a422034555a853a5dcf41840d4c8312d29fcf7e04d637",
+        "bytes": 3932,
+        "type": "image/svg+xml"
+      },
+      "assets/Uploads/Group 5.svg": {
+        "store": "blob",
+        "id": "46ae0c5b244977845a04707666de7f04",
+        "sha256": "25a8fd5765c06326b80f06de670b23f4c85511814011395581ecb9a807a66595",
+        "bytes": 13405,
+        "type": "image/svg+xml"
+      },
+      "assets/Uploads/Group 6.svg": {
+        "store": "blob",
+        "id": "d09438b666a74df3d0c94b86d75add19",
+        "sha256": "5d44c927d2d7bca52846f93f030eabc7f26344c3e5523bdee3a98b6df8627eb8",
+        "bytes": 13385,
+        "type": "image/svg+xml"
+      },
+      "assets/Uploads/Group 7.svg": {
+        "store": "blob",
+        "id": "71d0dc4d518ee4ad6f6acd88ec29d291",
+        "sha256": "bd7c47760983a4c4b232ff147beea401f08dc1682ab2e502dde8d18fbf2a8c8a",
+        "bytes": 12852,
+        "type": "image/svg+xml"
+      },
+      "assets/Uploads/Group 8.svg": {
+        "store": "blob",
+        "id": "d70235717d3f36e1fe631961848f35cb",
+        "sha256": "8fbccb705131a6ab23c6bc5391c36a783b614831b11d97659f97ecffac0f75c0",
+        "bytes": 13383,
+        "type": "image/svg+xml"
+      },
+      "assets/Uploads/Roboto-Black.ttf": {
+        "store": "blob",
+        "id": "1df3c863ff0f43a7e9a7f8446033b1c1",
+        "sha256": "27bccdc7ead7eb5754e950c4c4eaa9a35f2b4ae1a29164921017285bebb82a02",
+        "bytes": 160316,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-BlackItalic.ttf": {
+        "store": "blob",
+        "id": "ef13feca27d344d539b6ec770d2a011f",
+        "sha256": "c3e3432dd52e1b566c410408f7625e14b7702f5b9e05cc478936297ca488fe0e",
+        "bytes": 166780,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-Bold.ttf": {
+        "store": "blob",
+        "id": "fe1c60ce0fe7cdef3dd1593929b16830",
+        "sha256": "4aaf8c5b661a386998c2e70cf2b87e2440f5404e0b8fd81164f0413fb3435ec6",
+        "bytes": 159900,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-BoldItalic.ttf": {
+        "store": "blob",
+        "id": "07c771c7fef95a552f5c77ec117f9cad",
+        "sha256": "c6a5e7c224d3bf6698e5d3c124f0f0220cad20d5d413920447a96f033a0292ee",
+        "bytes": 166256,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-ExtraBold.ttf": {
+        "store": "blob",
+        "id": "5d97ab70a6ff84ee521aed89c948b067",
+        "sha256": "43d5ce98c58336045220fa1dac2bd22281b1aab3eca66785cb34eb3ad1dfe1a5",
+        "bytes": 160012,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-ExtraBoldItalic.ttf": {
+        "store": "blob",
+        "id": "7bb1f1763f31a7d82b07e7d7e6fd6cc4",
+        "sha256": "14cf06159e9f486267d4892fbe38ab0806d596c9a9a3c664c69bf2b863c5c7d8",
+        "bytes": 166428,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-ExtraLight.ttf": {
+        "store": "blob",
+        "id": "aa3b6d6ff16ae78c938a0834a14d8653",
+        "sha256": "f5d01fbfa656ab6f228454253dfcdf057b7e9568b6c2afe82d97e05f3b45e55e",
+        "bytes": 159200,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-ExtraLightItalic.ttf": {
+        "store": "blob",
+        "id": "6e1660ac4fffd0efe7736c7bf60c1389",
+        "sha256": "2391c44c22fbaef26b7a1184da8943a506036b41ed70af79c2036c18fdea1f1c",
+        "bytes": 164780,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-Italic-VariableFont_wdth,wght.ttf": {
+        "store": "blob",
+        "id": "8d40216b22f2a0aef2bf1c33449d2156",
+        "sha256": "38e4f7659bb00be86aef1cb1325fce85534ba3f2e73c6ee47ab897ea758b1c2d",
+        "bytes": 530052,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-Italic.ttf": {
+        "store": "blob",
+        "id": "4f45faf5c6fe1a183cfa6f609c0a70e8",
+        "sha256": "6a372c348dc20c246b92d60b9bda3c0a9ffedc129790ed3f31faf89daa99d793",
+        "bytes": 165268,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-Light.ttf": {
+        "store": "blob",
+        "id": "e1d4c10bf43f7a36734d162ac0ce7b3f",
+        "sha256": "cce4405e885544376ce20621001274e2ac9080a171ad4d2e097bf04d790157ea",
+        "bytes": 159200,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-LightItalic.ttf": {
+        "store": "blob",
+        "id": "27d1a1eb5a1df581ecfc9ac865850851",
+        "sha256": "8711097e1a718e29d5cfde77c529b168fe96a0de38bb3c9d8d484f5bbc36bb01",
+        "bytes": 165052,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-Medium.ttf": {
+        "store": "blob",
+        "id": "aa2ef73f07a59f70d340aa9ac78bd6ed",
+        "sha256": "79343dc641a2e8d48a703a4667b71fc8dc6565cc8ce47dfc34fc52c12aadbf38",
+        "bytes": 159296,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-MediumItalic.ttf": {
+        "store": "blob",
+        "id": "68df1226ff4f02d102da8e7bc75efbf4",
+        "sha256": "1bdb6f190ea0b5a41f333e276a5fcf26244dbc621a5d2077144dbf5a39f0ef83",
+        "bytes": 165580,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-Regular.ttf": {
+        "store": "blob",
+        "id": "0b414e09debc58271a38d8aa6bf1741d",
+        "sha256": "15256405ecb0d880678833a582760efad538ab2932318b52c8105b267d159459",
+        "bytes": 159108,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-SemiBold.ttf": {
+        "store": "blob",
+        "id": "85e3071f1c5cc4a206d45eeaba1b30d5",
+        "sha256": "32fe2086b0e54eca85a68eb74e3d89bb16a7ffe59085d6dc7d079f5b3c26d6ab",
+        "bytes": 159876,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-SemiBoldItalic.ttf": {
+        "store": "blob",
+        "id": "9b67c8165b9ab7059ab53ba75c223793",
+        "sha256": "d39ce04ed4833809795c4d83d8e66e91aaa687db9023b86e80c92e48395cd7d4",
+        "bytes": 166148,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-Thin.ttf": {
+        "store": "blob",
+        "id": "ecc8363c0184ba9135d3a1d163037649",
+        "sha256": "97610d693caecc007e532da2ba4703b693667819badc2e88a724236402094c65",
+        "bytes": 158840,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-ThinItalic.ttf": {
+        "store": "blob",
+        "id": "1a47b57168fa88b98260a493b0e04614",
+        "sha256": "5b9d03fc55047e379893dfcf3ac85dcfaf39a88e5027f149f4caa39c0773ad81",
+        "bytes": 164132,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto-VariableFont_wdth,wght.ttf": {
+        "store": "blob",
+        "id": "8ef92e22f83a61bc9bd26422400fe6ec",
+        "sha256": "0fe599aba604c33d7ac9bb5f642dd15198bf7fbf037b0bbb78b4dcb89d340fc5",
+        "bytes": 487768,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_Condensed-Medium.ttf": {
+        "store": "blob",
+        "id": "ac68d68f28d4e962baa222d558c57946",
+        "sha256": "2a3a4ba8f16701b263c79482d8fb440a7e2ae06bb0ec14d3244776fb6acb741e",
+        "bytes": 159080,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_Condensed-MediumItalic.ttf": {
+        "store": "blob",
+        "id": "793584a2e9ef91e7b1888b0c50edaf36",
+        "sha256": "c1a9dd1d10cbe4263e67e8cd77a7ecba80798bdfc7cbcde8985f3f3bfa86e4a6",
+        "bytes": 165584,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_Condensed-Regular.ttf": {
+        "store": "blob",
+        "id": "806b5ac40b3b53cd6318bb0d2679ed2b",
+        "sha256": "421572e7beae914b9e400ae1e7f9690a749357a94e1a6c3a3fb1d502c54f0b7d",
+        "bytes": 158972,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_Condensed-SemiBold.ttf": {
+        "store": "blob",
+        "id": "05cf70f1c2a6279cb1012dd26f170e60",
+        "sha256": "dd9178d15b5e84f849ed158d336ae7184289488b114b891fb3a83fe11728d6d3",
+        "bytes": 159600,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_Condensed-SemiBoldItalic.ttf": {
+        "store": "blob",
+        "id": "bbaee67f32e9392a6373349981da3c79",
+        "sha256": "1aeef4a48867ad807d056dacdc42f96f2dff51683ad6898cbbb0c9225dd0510c",
+        "bytes": 165788,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_Condensed-Thin.ttf": {
+        "store": "blob",
+        "id": "5eea11d4057e600b3ec2a9debe0242b1",
+        "sha256": "3888682f3aabd9978c8fcb2bd0094220279df271da22b34b6ca6ac3392a16fa4",
+        "bytes": 159400,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_Condensed-ThinItalic.ttf": {
+        "store": "blob",
+        "id": "24d182c911028668f161f210417ed172",
+        "sha256": "1d85eba48a76adfdf81420c1e6b37e0c621868be4a5e04b0e92a1904e1c10d37",
+        "bytes": 165084,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-Black.ttf": {
+        "store": "blob",
+        "id": "ffd7a32c03c04a3e7946787155971c7c",
+        "sha256": "2e4fceff03fe0c042f97a23a74c93bed015cfb4fe72477d44503a832f37f2485",
+        "bytes": 160388,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-BlackItalic.ttf": {
+        "store": "blob",
+        "id": "661a1cc81e5fef32d662847601f52765",
+        "sha256": "1a082a4c1b72aef3ba636e9fa0df4e8d394bf95266686eeefb4fbe85d7548b05",
+        "bytes": 166896,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-Bold.ttf": {
+        "store": "blob",
+        "id": "f86e83c048b52cb2cc72389f915f3596",
+        "sha256": "9546beff853a4463ca5580b94c08417c4ad93b764178fa693a57dd9724c62cc4",
+        "bytes": 159828,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-BoldItalic.ttf": {
+        "store": "blob",
+        "id": "a98872fe04eb5c872d7849a8bc4a76c7",
+        "sha256": "68e1b1ae4370a3204b6b9ba1def8a06791768319a3674d609bdd025b1d3db78a",
+        "bytes": 166256,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-ExtraBold.ttf": {
+        "store": "blob",
+        "id": "8dc8b42d3197e0f1dee7156679b4cae2",
+        "sha256": "251dbd0da24caedca11f1269c9ed49e9925209024cc25e38841e4571cf0a5872",
+        "bytes": 159988,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-ExtraBoldItalic.ttf": {
+        "store": "blob",
+        "id": "3b60a6319e5060064cac2a073aa13ae8",
+        "sha256": "a56b33bc47223a226ca61608cdcd38e047237062d2a7c3bdcf5e3f43f8df0461",
+        "bytes": 166524,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-ExtraLight.ttf": {
+        "store": "blob",
+        "id": "1cece4eee08cba938d7cd37a587d7244",
+        "sha256": "c6dbf0fc3eb9ebd2eb03700ae175bbf6ea65742de2e34e56660e57b33c5f3720",
+        "bytes": 159320,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-ExtraLightItalic.ttf": {
+        "store": "blob",
+        "id": "f0c1c4053174a25ff4371a8d447c5408",
+        "sha256": "10139185aa9eaac57ee20e1cfc41dfdd208bf6f04b8f1a71c2e77a8caeaf6ac6",
+        "bytes": 165260,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-Italic.ttf": {
+        "store": "blob",
+        "id": "88ccc7e20a00cf63e4a8f79696e1971f",
+        "sha256": "a0be8c6896ca6a3cc80826ef4f1bb6bf1b76f70ac96e175ba14380e91b1d484d",
+        "bytes": 165332,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-Light.ttf": {
+        "store": "blob",
+        "id": "77375136d9305ebfc1bf8b59befea637",
+        "sha256": "e66b579b05c6369013e6f1709403517d41b0c54126d1d7bbd000ad64b11602cd",
+        "bytes": 159264,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-LightItalic.ttf": {
+        "store": "blob",
+        "id": "6e5f8d59cc22a439ebcaa0caec791f6d",
+        "sha256": "04fcd6882d0b7d3cc5ed3b106d4e32dc787887c869e71dcd12bc8416641e1fa7",
+        "bytes": 165484,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-Medium.ttf": {
+        "store": "blob",
+        "id": "ea0a92246dc1b6c97a29563722e9ae25",
+        "sha256": "6f0c9010d6aed1510d4b3dc7f4abd4780afccb8fcc6319ccc9b6ba5d412718f7",
+        "bytes": 159260,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-MediumItalic.ttf": {
+        "store": "blob",
+        "id": "50e336f3e708ae62181cee6a9f8a43e5",
+        "sha256": "63f6d7f696c15f76d074086dd092a8957515bdf403136f856ffdcc7056d947fa",
+        "bytes": 165604,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-Regular.ttf": {
+        "store": "blob",
+        "id": "ec4091808e8dc3494f866a8ca7515017",
+        "sha256": "59a71a1b097ac011567ab34d8ae5e19c5ddd69eeadfdbf29c0a575ceb2cf70f3",
+        "bytes": 159088,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-SemiBold.ttf": {
+        "store": "blob",
+        "id": "ed40c900c92d073302d566633ec367de",
+        "sha256": "d740e8a2271f0a1612772f20d72b158ad4aab0a91527397474a2e102c1e28cfc",
+        "bytes": 159812,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-SemiBoldItalic.ttf": {
+        "store": "blob",
+        "id": "e3e8faef3290c4d38be66286faa01f35",
+        "sha256": "ec1f840143d6faf846e66c6a8b43e00810371af4ed8d544113a18597932d7033",
+        "bytes": 165968,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-Thin.ttf": {
+        "store": "blob",
+        "id": "d66c598b7b13570c3a2d2ff4d5ad8b31",
+        "sha256": "e9db45e401e693949b1c351cc19a7ad0ffa9053c33a4385f5e24dafbcbada2c9",
+        "bytes": 159328,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/Roboto_SemiCondensed-ThinItalic.ttf": {
+        "store": "blob",
+        "id": "38a0cfd9ec678e3a91891656e6d3b70c",
+        "sha256": "14e03ab3c34d165995df3d55d769f8e2a56ca0c587395a9c86cfe176b38c1052",
+        "bytes": 164788,
+        "type": "font/ttf"
+      },
+      "assets/Uploads/pasted-1782402139091-0.png": {
+        "store": "blob",
+        "id": "aa6cded3e50b17f04a3b55237aba28cb",
+        "sha256": "e411e38deeab311bd308f3ff24df7a20bb809b22f9beacb6c69c92c0e3aa1d7e",
+        "bytes": 752804,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782402146912-0.png": {
+        "store": "blob",
+        "id": "b1da2645be918e7c8b008641b4379337",
+        "sha256": "0dab57accf259ca220439898095454ad0effc94c067f27376cd48de4472c0fcc",
+        "bytes": 758843,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782402154564-0.png": {
+        "store": "blob",
+        "id": "8a854ede1cf755409863721a59fa8419",
+        "sha256": "4e8c711d7570a29cb4b0bf2938e2f5ceaa2f34cb98837a44ff5b425acc6b32b8",
+        "bytes": 776602,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782402161062-0.png": {
+        "store": "blob",
+        "id": "f245e059fe0c0374ba51c57ee1649129",
+        "sha256": "8aa7ce48dff8728effdfee8696b0522ead2943f7c86eb4d53fe0100356f85ef8",
+        "bytes": 782842,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782402167539-0.png": {
+        "store": "blob",
+        "id": "c806ac2a78041c7289f4140b4fb5775f",
+        "sha256": "d84f6a261d930113832aef97de76ea4345efced2881d68e1079cf34d9b56a6ec",
+        "bytes": 762973,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782402173542-0.png": {
+        "store": "blob",
+        "id": "e7b37e3405407f7909104a78df0474a8",
+        "sha256": "f21220e1663a56a04abdaeb5e9630d60fe9ec965a427c2f3a77a5725ee94018a",
+        "bytes": 778324,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782402179761-0.png": {
+        "store": "blob",
+        "id": "be94abff02c036d249225e3579b61c8e",
+        "sha256": "c618b5018d983b6b4d06b92e5a2ff034665d4a2571d0ed1a2115b82de4f7e4aa",
+        "bytes": 735585,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782402186399-0.png": {
+        "store": "blob",
+        "id": "f630ec6385fe909000b22e5256034f4e",
+        "sha256": "8bdd8e0190cf0fe7cb4d43c57abe34690b7af1bc0e14859849051e7fb7322303",
+        "bytes": 193318,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782402886542-0.png": {
+        "store": "blob",
+        "id": "c07c4080b1c82d000e187410d664140b",
+        "sha256": "156ac04f258b5f6597f3d430775cbe83e58cf163b23f15dfe7a5343245c29ef6",
+        "bytes": 156947,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782403031465-0.png": {
+        "store": "blob",
+        "id": "d4c166d12e54f1495a17be09c3eb1100",
+        "sha256": "2fc1d9b787b3b1845b101df2baf273bd9411e03f3169f3f85c5d878dd178c9f7",
+        "bytes": 58239,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782403044920-0.png": {
+        "store": "blob",
+        "id": "c10f589deee59a59330804927c0ae530",
+        "sha256": "6368729563ebfff8ff7422abdd2b30c21790c48c284317339e07d09191693f8a",
+        "bytes": 60815,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782403050583-0.png": {
+        "store": "blob",
+        "id": "8dc09087a18b09a3648f93fffd99aedf",
+        "sha256": "268cfe2248bc7809e72fcf74d49992222305f2700fba168475a7e3bd2f4e684b",
+        "bytes": 77112,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782403055545-0.png": {
+        "store": "blob",
+        "id": "8939c1b2cfb089a43902748d43f78557",
+        "sha256": "963581656cf2a2d5ac29b68d7116e18f01e0f5a2cdacc660b25690b479cb5a91",
+        "bytes": 75568,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782403062081-0.png": {
+        "store": "blob",
+        "id": "9ea36d730f75184b2ccc18505a74662a",
+        "sha256": "2bd07cfa0aadcb3d9ef760696e22ee16fba10ba9646c2f07b46699f3d2e3592e",
+        "bytes": 51171,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782407072099-0.png": {
+        "store": "blob",
+        "id": "c10783698e89c8301c5eb1261620b344",
+        "sha256": "4a2971a875d703f4f087aa40bf6f49e33279773c5b1041dbea3e57dca08d8dc4",
+        "bytes": 3269673,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782407101112-0.png": {
+        "store": "blob",
+        "id": "93c4dbb1d9967954fc6a6776351caac8",
+        "sha256": "f2a288e91bb7db10c24ead006e623d050d2dda06ab450bb9e19866b4b9ed3459",
+        "bytes": 262711,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782416071061-0.png": {
+        "store": "blob",
+        "id": "3cba178c63a15a27678d59a6c8f61ba1",
+        "sha256": "acb3939c82047861ea0b60e725b7be898cfcf7bae2db5f3facbca4e375da4796",
+        "bytes": 207126,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782416080520-0.png": {
+        "store": "blob",
+        "id": "26566b13c23c18265e0d02a2399ab921",
+        "sha256": "38384f163b99ebda1c91a7eb8dcebc855aba43add4668044a1296505848517c8",
+        "bytes": 374735,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1782416090605-0.png": {
+        "store": "blob",
+        "id": "d02bb7f0d4240d11518fc05d2dfdc9e5",
+        "sha256": "14581647f3c9d09583d0e2fa67eb3ad1689698f3c49d7fe99f7ed54ec99297bb",
+        "bytes": 375268,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1787931445537-0.png": {
+        "store": "blob",
+        "id": "282ffa39b746e735efbb3a7f592ff08e",
+        "sha256": "1398ac57f6882c6c2f91d13e9bd05a927cf315160a9b4bf7c6429c6a69bb098c",
+        "bytes": 29886,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1788969583769-0.png": {
+        "store": "blob",
+        "id": "8edefc72453e218af1a39dd6da451d6e",
+        "sha256": "74c745818663de7ada08e9f402eb6e6793452efcd911cbfa15dea7622593eed6",
+        "bytes": 33787,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1788969602627-0.png": {
+        "store": "blob",
+        "id": "6dffec00ea4d6e17792201ca25fa9555",
+        "sha256": "7d4ec7dd2e08f4f290f4e0a74632884ece554206e6fe0120e55c0aa72258cfb5",
+        "bytes": 628101,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1789046186653-0.png": {
+        "store": "blob",
+        "id": "7e651a0d994487d10b827cd476d11df7",
+        "sha256": "4da7b6f1104919a8892fa6532f8ce8517d804792153308e1f4fb9fc6251722ef",
+        "bytes": 26788,
+        "type": "image/png"
+      },
+      "assets/Uploads/pasted-1789046628787-0.png": {
+        "store": "blob",
+        "id": "50e80bf20c746341000e0b2655d102ef",
+        "sha256": "14b84a582d9f5085e7f780f921ab4d11b54d81873e9c5292a67468b38d359e11",
+        "bytes": 251085,
+        "type": "image/png"
+      },
+      "assets/avatar-08a3b476.jpg": {
+        "store": "blob",
+        "id": "68b449e9b7e89d78796935ded3951da0",
+        "sha256": "2aa8bff3e8002f5e0e286fa6fe71ea584eb749202bab5095ec7b0399ea41265e",
+        "bytes": 25754,
+        "type": "image/jpeg"
+      },
+      "assets/flags/us.png": {
+        "store": "blob",
+        "id": "69425285b648bcd86a3e56e00ce59456",
+        "sha256": "3844d83775655566df83fdc8263772c89cbf440ec01820da2dc262ff8a332e0a",
+        "bytes": 12326,
+        "type": "image/png"
+      },
+      "assets/logos/ax-gov-color.svg": {
+        "store": "blob",
+        "id": "973dbbf2b2df5ce2385583d922f9c38c",
+        "sha256": "fabb3bd6589509ad227a67c965c6ca7a04486dd65c167266bb280791b003542f",
+        "bytes": 4463,
+        "type": "image/svg+xml"
+      },
+      "assets/logos/ax-gov-dark.svg": {
+        "store": "blob",
+        "id": "b63a0d08cd9e82e9ca9c84feda09a4db",
+        "sha256": "9c3cbde13140e783f2bb20b167a83d69ff4a93539a4ced55d556315ea19f3cbb",
+        "bytes": 4456,
+        "type": "image/svg+xml"
+      },
+      "assets/logos/ax-gov-light.svg": {
+        "store": "blob",
+        "id": "34bccac2f93295b52e97ee2822b18ad1",
+        "sha256": "0773d5822ee94eaac6d2ca2b73bf3f1ef8b65b474c5b938f40eb97bffe4c1cdd",
+        "bytes": 4456,
+        "type": "image/svg+xml"
+      },
+      "assets/logos/ax-gov-white.svg": {
+        "store": "blob",
+        "id": "63c04e29d8757c60ad78a2bc252a9e0f",
+        "sha256": "95bd29d87f96de0b766a422034555a853a5dcf41840d4c8312d29fcf7e04d637",
+        "bytes": 3932,
+        "type": "image/svg+xml"
+      },
+      "assets/logos/ax-mark-color.svg": {
+        "store": "blob",
+        "id": "13ff4899a0e9f7eb3f33406b857f78bb",
+        "sha256": "1f79795cd24e4a03a8daa1ee6becbf268aff43c2b3f203dfabb2edd90ba68d60",
+        "bytes": 2037,
+        "type": "image/svg+xml"
+      },
+      "assets/logos/ax-mark-dark.svg": {
+        "store": "blob",
+        "id": "8269259457ba183bb897961baaac9f94",
+        "sha256": "f199f760121ea0ba0b10440c982b8eea9559ce2df158fcf3c9480b692f4d549b",
+        "bytes": 2037,
+        "type": "image/svg+xml"
+      },
+      "assets/logos/ax-mark-light.svg": {
+        "store": "blob",
+        "id": "305d905b95f660ce58085ae54125d10e",
+        "sha256": "466044954e0299b31156d573e02758ca980fe1223797b79b60f590c44f5b30c1",
+        "bytes": 2034,
+        "type": "image/svg+xml"
+      },
+      "assets/logos/ax-mark-white.svg": {
+        "store": "blob",
+        "id": "5d266ae28d8d294c7aa32efbc0449459",
+        "sha256": "92d38c2fd3c24b12994fb7bf79ec0ddb463a27a667f85762c8380b2487e3c14d",
+        "bytes": 1278,
+        "type": "image/svg+xml"
+      },
+      "assets/logos/ax-wordmark-color.svg": {
+        "store": "blob",
+        "id": "46ae0c5b244977845a04707666de7f04",
+        "sha256": "25a8fd5765c06326b80f06de670b23f4c85511814011395581ecb9a807a66595",
+        "bytes": 13405,
+        "type": "image/svg+xml"
+      },
+      "assets/logos/ax-wordmark-dark.svg": {
+        "store": "blob",
+        "id": "d09438b666a74df3d0c94b86d75add19",
+        "sha256": "5d44c927d2d7bca52846f93f030eabc7f26344c3e5523bdee3a98b6df8627eb8",
+        "bytes": 13385,
+        "type": "image/svg+xml"
+      },
+      "assets/logos/ax-wordmark-light.svg": {
+        "store": "blob",
+        "id": "d70235717d3f36e1fe631961848f35cb",
+        "sha256": "8fbccb705131a6ab23c6bc5391c36a783b614831b11d97659f97ecffac0f75c0",
+        "bytes": 13383,
+        "type": "image/svg+xml"
+      },
+      "assets/logos/ax-wordmark-white.svg": {
+        "store": "blob",
+        "id": "71d0dc4d518ee4ad6f6acd88ec29d291",
+        "sha256": "bd7c47760983a4c4b232ff147beea401f08dc1682ab2e502dde8d18fbf2a8c8a",
+        "bytes": 12852,
+        "type": "image/svg+xml"
+      },
+      "assets/logos/orx-mark-color-tm.svg": {
+        "store": "blob",
+        "id": "0b21aa4b3efa961bcd59e13887820dc3",
+        "sha256": "7f70a39e061741734409ca89199abfe8dea03e488f4850bb50da99b3cdb1cc4f",
+        "bytes": 12140,
+        "type": "image/svg+xml"
+      },
+      "assets/logos/orx-mark-color.svg": {
+        "store": "blob",
+        "id": "fa5b2e6353d6ff16af5c38d5862c1ac1",
+        "sha256": "1ea0aa87be19b67446ab7b8c0f89a70c0885d49d0f77bffb125c9c6f377205a5",
+        "bytes": 11352,
+        "type": "image/svg+xml"
+      },
+      "assets/logos/orx-mark-white-tm.svg": {
+        "store": "blob",
+        "id": "0ca90f1058fa3232013604f40e20d867",
+        "sha256": "a68040cf61c94c7c7e04f4dd17aa91252fddba04ee434fb7b837fd097d211212",
+        "bytes": 9944,
+        "type": "image/svg+xml"
+      },
+      "assets/logos/orx-wordmark-color-tm.svg": {
+        "store": "blob",
+        "id": "e6431ebe594d68deb5d39490e5ed1061",
+        "sha256": "3e67883ec8a613b652356d6ec3b4e9b0264ca604625803db3b57b3dd5bccfef5",
+        "bytes": 20734,
+        "type": "image/svg+xml"
+      },
+      "assets/logos/orx-wordmark-color.svg": {
+        "store": "blob",
+        "id": "099c5be5f2106182c33c82f2d07306e9",
+        "sha256": "cc9c489a9c8782ea7941256bfcf8be49c21e8500f02df5fec08110aa4545238a",
+        "bytes": 19929,
+        "type": "image/svg+xml"
+      },
+      "assets/logos/orx-wordmark-white-tm.svg": {
+        "store": "blob",
+        "id": "3b6af3e7bc8e0cb3395a9598e6c275a9",
+        "sha256": "033e331ad1a5aeefa76109b9bcf073d75bb161120e4dbc62648d14bc4bd23c1e",
+        "bytes": 16854,
+        "type": "image/svg+xml"
+      }
+    },
+    "blobBytesUsed": 19692942
+  }
+}

@@ -1,0 +1,48 @@
+<!-- @dsCard height=336 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  html, body { margin: 0; }
+  body { background: var(--ax-surface-page); }
+  .cover { position: relative; width: 960px; height: 336px; overflow: hidden; background: var(--ax-surface-page); }
+  .cover svg { position: absolute; left: 0; top: 0; display: block; }
+  .sea { fill: var(--ax-sea-depths); }
+  .aqua { fill: var(--ax-aqua); }
+  .ink { fill: var(--ax-midnight-blue); }
+  .blue { fill: var(--ax-freedom-blue); }
+  .red { fill: var(--ax-patriot-red); }
+  .r-xl { rx: var(--ax-radius-xl); }
+  .r-md { rx: var(--ax-radius-md); }
+  .text { position: absolute; left: 24px; top: 160px; max-width: 880px; }
+  .name { margin: 0; font-family: var(--ax-font-heading, "Roboto", system-ui, sans-serif); font-weight: 600; font-size: 64px; line-height: .95; letter-spacing: -0.01em; color: var(--ax-text-primary); }
+  .tag { margin: 16px 0 0; font-family: var(--ax-font-base, "Roboto", system-ui, sans-serif); font-size: 14px; line-height: 20px; color: var(--ax-text-secondary); }
+</style>
+</head>
+<body>
+<div class="cover">
+  <svg width="960" height="336" viewBox="0 0 960 336" aria-hidden="true">
+    <!--
+      blocks: ax-sea-depths 384×112, ax-aqua 192×112, ax-midnight-blue 112×48 (two-wide), ax-freedom-blue 48×48 ×2, ax-patriot-red 48×48 (one, small)
+      arrangement: top-band skeleton (the name is too wide for its 440px zone) — a strip of unequal blocks left to right, then a modular tile grid
+      pattern: geometric/modular tiles cut by the radius tokens, some merged two-wide — "a Bootstrap-5 structural foundation", 4px base scale, cards and controls the README names
+      scales: band 112 = space-12 + space-4 + space-12; tiles space-12 (48); gaps space-2 (8) and space-4 (16); insets space-6 (24); corners radius-xl (12) blocks, radius-md (8) tiles
+    -->
+    <rect class="sea r-xl" x="24" y="24" width="384" height="112" />
+    <rect class="aqua r-xl" x="416" y="24" width="192" height="112" />
+    <rect class="ink r-md" x="624" y="24" width="112" height="48" />
+    <rect class="aqua r-md" x="752" y="24" width="48" height="48" />
+    <rect class="sea r-md" x="816" y="24" width="112" height="48" />
+    <rect class="blue r-md" x="624" y="88" width="48" height="48" />
+    <rect class="sea r-md" x="688" y="88" width="112" height="48" />
+    <rect class="red r-md" x="816" y="88" width="48" height="48" />
+    <rect class="blue r-md" x="880" y="88" width="48" height="48" />
+  </svg>
+  <div class="text">
+    <h1 class="name">ApostilleXpress<br />Design System</h1>
+    <p class="tag">Clean government-services SaaS for apostilles.</p>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!-- @dsCard group="Colors" viewport="700x210" name="Semantic status" subtitle="Success, warning, danger, info — solid + subtle fill" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css?v=rem1" />
+<style>
+  body { margin: 0; padding: var(--ax-space-5); background: var(--ax-surface-card); font-family: var(--ax-font-base); }
+  .grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 0.875rem; }
+  .col .solid { height: 3rem; border-radius: var(--ax-radius-md) var(--ax-radius-md) 0 0; display:flex; align-items:center; justify-content:center; color:#fff; font-weight:600; font-size:0.8125rem; }
+  .col .subtle { height: 1.875rem; border-radius: 0 0 var(--ax-radius-md) var(--ax-radius-md); border:1px solid; border-top:none; }
+  .name { font-size: var(--ax-text-xs); font-weight:600; margin-top:var(--ax-space-2); color:var(--ax-text-primary); }
+  .hex { font-size: 0.6875rem; color: var(--ax-text-tertiary); font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="col">
+      <div class="solid" style="background:var(--ax-success-600)">Success</div>
+      <div class="subtle" style="background:var(--ax-success-50);border-color:var(--ax-success-200)"></div>
+      <div class="name">Success</div><div class="hex">#1F945C / #E9F8F1</div>
+    </div>
+    <div class="col">
+      <div class="solid" style="background:var(--ax-warning-500)">Warning</div>
+      <div class="subtle" style="background:var(--ax-warning-50);border-color:var(--ax-warning-200)"></div>
+      <div class="name">Warning</div><div class="hex">#EFA22F / #FDF6EA</div>
+    </div>
+    <div class="col">
+      <div class="solid" style="background:var(--ax-danger-600)">Danger</div>
+      <div class="subtle" style="background:var(--ax-danger-50);border-color:var(--ax-danger-200)"></div>
+      <div class="name">Danger</div><div class="hex">#E33B32 / #FFEFEE</div>
+    </div>
+    <div class="col">
+      <div class="solid" style="background:var(--ax-info-600)">Info</div>
+      <div class="subtle" style="background:var(--ax-info-50);border-color:var(--ax-info-200)"></div>
+      <div class="name">Info</div><div class="hex">#0074C2 / #ECF4FC</div>
+    </div>
+  </div>
+</body>
+</html>

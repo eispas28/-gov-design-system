@@ -1,0 +1,379 @@
+/* ApostilleXpress Design System — generated from tokens.json */
+:root, [data-theme="default"] {
+  --ax-sea-depths: #0d5257;
+  --ax-aqua: #00b6bd;
+  --ax-aqua-bright: #00b0be;
+  --ax-teal-700: #094b50;
+  --ax-teal-600: #0d5257;
+  --ax-teal-500: #117e85;
+  --ax-teal-400: #2a9aa1;
+  --ax-teal-300: #63adb3;
+  --ax-teal-200: #a6e9d5;
+  --ax-teal-100: #d2f4ea;
+  --ax-teal-50: #ebfbfc;
+  --ax-brand-light: #00b6bd;
+  --ax-brand-theme: #0d5257;
+  --ax-hitbox: rgba(255, 255, 255, 0);
+  --ax-primary: #0d6efd;
+  --ax-secondary: #495057;
+  --ax-success: #198754;
+  --ax-danger: #dc3545;
+  --ax-warning: #ffc107;
+  --ax-info: #0dcaf0;
+  --ax-light: #f8f9fa;
+  --ax-dark: #212529;
+  --ax-border-color: #dee2e6;
+  --ax-body-color: #212529;
+  --ax-freedom-blue: #0074c2;
+  --ax-integrity-blue: #0086c4;
+  --ax-patriot-red: #f36f6f;
+  --ax-midnight-blue: #09101d;
+  --ax-white: #ffffff;
+  --ax-gray-25: #fefefe;
+  --ax-gray-50: #fefefe;
+  --ax-gray-100: #f8f9fa;
+  --ax-gray-200: #e9ecef;
+  --ax-gray-300: #dee2e6;
+  --ax-gray-400: #ced4da;
+  --ax-gray-500: #adb5bd;
+  --ax-gray-600: #6c757d;
+  --ax-gray-700: #495057;
+  --ax-gray-800: #343a40;
+  --ax-gray-900: #212529;
+  --ax-gray-950: #181818;
+  --ax-black: #000000;
+  --ax-blue-100: #e7f1ff;
+  --ax-blue-200: #9ec5fe;
+  --ax-blue-300: #6ea8fe;
+  --ax-blue-400: #3d8bfd;
+  --ax-blue-500: #0d6efd;
+  --ax-blue-600: #0a58ca;
+  --ax-blue-700: #084298;
+  --ax-blue-800: #052c65;
+  --ax-blue-900: #031633;
+  --ax-indigo-100: #e0cffc;
+  --ax-indigo-200: #c29ffa;
+  --ax-indigo-300: #a370f7;
+  --ax-indigo-400: #8540f5;
+  --ax-indigo-500: #6610f2;
+  --ax-indigo-600: #520dc2;
+  --ax-indigo-700: #3d0a91;
+  --ax-indigo-800: #290661;
+  --ax-indigo-900: #140330;
+  --ax-purple-100: #e2d9f3;
+  --ax-purple-200: #c5b3e6;
+  --ax-purple-300: #a98eda;
+  --ax-purple-400: #8c68cd;
+  --ax-purple-500: #6f42c1;
+  --ax-purple-600: #59359a;
+  --ax-purple-700: #432874;
+  --ax-purple-800: #2c1a4d;
+  --ax-purple-900: #160d27;
+  --ax-pink-100: #f7d6e6;
+  --ax-pink-200: #efadce;
+  --ax-pink-300: #e685b5;
+  --ax-pink-400: #de5c9d;
+  --ax-pink-500: #d63384;
+  --ax-pink-600: #ab296a;
+  --ax-pink-700: #801f4f;
+  --ax-pink-800: #561435;
+  --ax-pink-900: #2b0a1a;
+  --ax-red-100: #f8d7da;
+  --ax-red-200: #f1aeb5;
+  --ax-red-300: #ea868f;
+  --ax-red-400: #e35d6a;
+  --ax-red-500: #d92d20;
+  --ax-red-600: #b42318;
+  --ax-red-700: #990a00;
+  --ax-red-800: #58151c;
+  --ax-red-900: #2c0b0e;
+  --ax-orange-100: #ffe5d0;
+  --ax-orange-200: #fecba1;
+  --ax-orange-300: #feb272;
+  --ax-orange-400: #fd9843;
+  --ax-orange-500: #fd7e14;
+  --ax-orange-600: #ca6510;
+  --ax-orange-700: #984c0c;
+  --ax-orange-800: #653208;
+  --ax-orange-900: #331904;
+  --ax-yellow-100: #fff3cd;
+  --ax-yellow-200: #ffe69c;
+  --ax-yellow-300: #ffda6a;
+  --ax-yellow-400: #ffcd39;
+  --ax-yellow-500: #ffc107;
+  --ax-yellow-600: #cc9a06;
+  --ax-yellow-700: #997404;
+  --ax-yellow-800: #664d03;
+  --ax-yellow-900: #332701;
+  --ax-green-100: #d1e7dd;
+  --ax-green-200: #a3cfbb;
+  --ax-green-300: #75b798;
+  --ax-green-400: #479f76;
+  --ax-green-500: #198754;
+  --ax-green-600: #146c43;
+  --ax-green-700: #0f5132;
+  --ax-green-800: #0a3622;
+  --ax-green-900: #051b11;
+  --ax-mint-100: #d2f4ea;
+  --ax-mint-200: #a6e9d5;
+  --ax-mint-300: #79dfc1;
+  --ax-mint-400: #4dd4ac;
+  --ax-mint-500: #20c997;
+  --ax-mint-600: #1aa179;
+  --ax-mint-700: #13795b;
+  --ax-mint-800: #0d503c;
+  --ax-mint-900: #06281e;
+  --ax-cyan-100: #cff4fc;
+  --ax-cyan-200: #9eeaf9;
+  --ax-cyan-300: #6edff6;
+  --ax-cyan-400: #3dd5f3;
+  --ax-cyan-500: #0dcaf0;
+  --ax-cyan-600: #0aa2c0;
+  --ax-cyan-700: #087990;
+  --ax-cyan-800: #0d5257;
+  --ax-cyan-900: #032830;
+  --ax-success-700: #146c43;
+  --ax-success-600: #198754;
+  --ax-success-500: #198754;
+  --ax-success-200: #a3cfbb;
+  --ax-success-50: #d1e7dd;
+  --ax-warning-700: #997404;
+  --ax-warning-600: #cc9a06;
+  --ax-warning-500: #ffc107;
+  --ax-warning-200: #ffe69c;
+  --ax-warning-50: #fff3cd;
+  --ax-danger-700: #b02a37;
+  --ax-danger-600: #dc3545;
+  --ax-danger-500: #dc3545;
+  --ax-danger-200: #f1aeb5;
+  --ax-danger-50: #f8d7da;
+  --ax-info-700: #055160;
+  --ax-info-600: #087990;
+  --ax-info-500: #0dcaf0;
+  --ax-info-200: #9eeaf9;
+  --ax-info-50: #cff4fc;
+  --ax-text-primary: var(--ax-gray-900);
+  --ax-text-secondary: var(--ax-gray-700);
+  --ax-text-tertiary: var(--ax-gray-600);
+  --ax-text-disabled: var(--ax-gray-500);
+  --ax-text-placeholder: var(--ax-gray-600);
+  --ax-text-brand: var(--ax-sea-depths);
+  --ax-text-on-brand: var(--ax-white);
+  --ax-text-error: var(--ax-danger-700);
+  --ax-text-success: var(--ax-success-600);
+  --ax-text-link: var(--ax-sea-depths);
+  --ax-surface-page: var(--ax-gray-100);
+  --ax-surface-card: var(--ax-white);
+  --ax-surface-sunken: var(--ax-gray-200);
+  --ax-surface-hover: var(--ax-gray-100);
+  --ax-surface-disabled: var(--ax-gray-200);
+  --ax-surface-brand: var(--ax-sea-depths);
+  --ax-surface-brand-hover: var(--ax-teal-700);
+  --ax-surface-brand-subtle: var(--ax-teal-50);
+  --ax-surface-inverse: var(--ax-midnight-blue);
+  --ax-border: var(--ax-gray-300);
+  --ax-border-subtle: var(--ax-gray-200);
+  --ax-border-strong: var(--ax-gray-400);
+  --ax-border-input: #8d949b;
+  --ax-border-button: #848b92;
+  --ax-icon-close: #848b92;
+  --ax-border-brand: var(--ax-sea-depths);
+  --ax-border-focus: var(--ax-aqua);
+  --ax-border-error: var(--ax-danger-500);
+  --ax-fill-success: var(--ax-success-50);
+  --ax-fill-warning: var(--ax-warning-50);
+  --ax-fill-danger: var(--ax-danger-50);
+  --ax-fill-info: var(--ax-info-50);
+  --ax-focus-control: var(--ax-blue-400);
+  --ax-focus-ring: 0 0 0 2px #ffffff, 0 0 0 4px #3d8bfd;
+  --ax-focus-ring-control: 0 0 0 2px #ffffff, 0 0 0 4px #3d8bfd;
+  --ax-shadow-xs: 0 1px 2px rgba(10, 13, 18, 0.05);
+  --ax-shadow-sm: 0 1px 3px rgba(10, 13, 18, 0.1), 0 1px 2px rgba(10, 13, 18, 0.06);
+  --ax-shadow-md: 0 4px 8px -2px rgba(10, 13, 18, 0.1), 0 2px 4px -2px rgba(10, 13, 18, 0.06);
+  --ax-shadow-lg: 0 12px 16px -4px rgba(10, 13, 18, 0.08), 0 4px 6px -2px rgba(10, 13, 18, 0.03);
+  --ax-shadow-xl: 0 20px 24px -4px rgba(10, 13, 18, 0.08), 0 8px 8px -4px rgba(10, 13, 18, 0.03);
+  --ax-shadow-2xl: 0 24px 48px -12px rgba(10, 13, 18, 0.18);
+  --ax-shadow-inset: inset 0 0 0 1px rgba(10, 13, 18, 0.05);
+  --ax-ring: 0 0 0 4px rgba(0, 182, 189, 0.35);
+  --ax-ring-error: 0 0 0 2px #ffffff, 0 0 0 4px #d92d20;
+}
+:root {
+  --ax-display-1: 5rem; /* 80px. */
+  --ax-display-2: 4.5rem; /* 72px. */
+  --ax-display-3: 4rem; /* 64px. */
+  --ax-display-4: 3.5rem; /* 56px. */
+  --ax-display-5: 3rem; /* 48px. */
+  --ax-display-6: 2.5rem; /* 40px. */
+  --ax-h1: 2.5rem; /* 40px. */
+  --ax-h2: 2rem; /* 32px. */
+  --ax-h3: 1.75rem; /* 28px. */
+  --ax-h4: 1.5rem; /* 24px. */
+  --ax-h5: 1.25rem; /* 20px. */
+  --ax-h6: 1rem; /* 16px. */
+  --ax-space-0: 0;
+  --ax-space-0-5: 0.125rem; /* 2px. */
+  --ax-space-1: 0.25rem; /* 4px. */
+  --ax-space-1-5: 0.375rem; /* 6px. */
+  --ax-space-2: 0.5rem; /* 8px. */
+  --ax-space-3: 0.75rem; /* 12px. */
+  --ax-space-4: 1rem; /* 16px. */
+  --ax-space-5: 1.25rem; /* 20px. */
+  --ax-space-6: 1.5rem; /* 24px. */
+  --ax-space-8: 2rem; /* 32px. */
+  --ax-space-10: 2.5rem; /* 40px. */
+  --ax-space-12: 3rem; /* 48px. */
+  --ax-space-16: 4rem; /* 64px. */
+  --ax-space-20: 5rem; /* 80px. */
+  --ax-space-24: 6rem; /* 96px. */
+  --ax-space-32: 8rem; /* 128px. */
+  --ax-sp-0: 0px;
+  --ax-sp-1: 0.25rem; /* 4px. */
+  --ax-sp-2: 0.5rem; /* 8px. */
+  --ax-sp-3: 1rem; /* 16px. */
+  --ax-sp-4: 1.5rem; /* 24px. */
+  --ax-sp-5: 3rem; /* 48px. */
+  --ax-gap-xs: 0.25rem; /* 4px. Same as --ax-space-1. */
+  --ax-gap-sm: 0.5rem; /* 8px. Same as --ax-space-2. */
+  --ax-gap-md: 1rem; /* 16px. Same as --ax-space-4. */
+  --ax-gap-lg: 1.5rem; /* 24px. Same as --ax-space-6. */
+  --ax-gap-xl: 2rem; /* 32px. Same as --ax-space-8. */
+  --ax-border-width: 1px;
+  --ax-border-width-thick: 2px;
+  --ax-bp-sm: 576px;
+  --ax-bp-md: 768px;
+  --ax-bp-lg: 992px;
+  --ax-bp-xl: 1200px;
+  --ax-bp-xxl: 1400px;
+  --ax-container-sm: 33.75rem; /* 540px. */
+  --ax-container-md: 45rem; /* 720px. */
+  --ax-container-lg: 60rem; /* 960px. */
+  --ax-container-xl: 71.25rem; /* 1140px. */
+  --ax-container-xxl: 82.5rem; /* 1320px. */
+  --ax-radius-none: 0;
+  --ax-radius-xs: 0.25rem; /* 4px. */
+  --ax-radius-sm: 0.375rem; /* 6px. */
+  --ax-radius-md: 0.5rem; /* 8px. */
+  --ax-radius-lg: 0.625rem; /* 10px. */
+  --ax-radius-xl: 0.75rem; /* 12px. */
+  --ax-radius-2xl: 1rem; /* 16px. */
+  --ax-radius-3xl: 1.25rem; /* 20px. */
+  --ax-radius-full: 624.9375rem; /* 9999px. */
+  --ax-fw-light: 300; /* 300 – light. */
+  --ax-fw-regular: 400; /* 400 – body text. */
+  --ax-fw-medium: 500; /* 500 – labels. */
+  --ax-fw-semibold: 600; /* 600 – titles, buttons, headings. */
+  --ax-fw-bold: 700; /* 700 – page titles, stats. */
+  --ax-lh-display: 1.2;
+  --ax-lh-heading: 1.2;
+  --ax-lh-tight: 1.2; /* 1.2 × size – headings. */
+  --ax-lh-snug: 1.35; /* 1.35 × size – choice descriptions. */
+  --ax-lh-base: 1.5; /* 1.5 × size – body text. */
+  --ax-lh-relaxed: 1.65; /* 1.65 × size – long-form. */
+  --ax-tracking-tight: -0.01em; /* -0.01em – display text. */
+  --ax-tracking-normal: 0; /* 0 – default. */
+  --ax-tracking-wide: 0.04em; /* 0.04em – overlines, captions. */
+  --ax-z-dropdown: 1000;
+  --ax-z-sticky: 1020;
+  --ax-z-fixed: 1030;
+  --ax-z-offcanvas: 1045;
+  --ax-z-modal-backdrop: 1050;
+  --ax-z-modal: 1055;
+  --ax-z-popover: 1070;
+  --ax-z-tooltip: 1080;
+  --ax-z-toast: 1090;
+  --ax-lead: 1.25rem; /* 20px. */
+  --ax-p: 1rem; /* 16px. */
+  --ax-small: 0.875rem; /* 14px. */
+  --ax-text-xl: 1.25rem; /* 20px – large icons. */
+  --ax-text-lg: 1.125rem; /* 18px – dialog & drawer titles. */
+  --ax-text-md: 1rem; /* 16px – body, inputs, large buttons. */
+  --ax-text-sm: 0.875rem; /* 14px – body small, UI labels, buttons. */
+  --ax-text-xs: 0.75rem; /* 12px – caption, badge, tooltip. */
+  --font-ax-font-base: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-ax-font-heading: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --font-ax-font-condensed: "Roboto Condensed", "Roboto", sans-serif;
+  --text-body: 400 16px/1.5 var(--font-ax-font-base); /* From `body` in tokens/base.css. */
+  --text-h1: 600 40px/1.2 var(--font-ax-font-heading); /* From `h1, h2, h3, h4, h5, h6` · `h1` in tokens/base.css. */
+  --text-h2: 600 32px/1.2 var(--font-ax-font-heading); /* From `h1, h2, h3, h4, h5, h6` · `h2` in tokens/base.css. */
+  --text-h3: 600 28px/1.2 var(--font-ax-font-heading); /* From `h1, h2, h3, h4, h5, h6` · `h3` in tokens/base.css. */
+  --text-h4: 600 24px/1.2 var(--font-ax-font-heading); /* From `h1, h2, h3, h4, h5, h6` · `h4` in tokens/base.css. */
+  --text-h5: 600 20px/1.2 var(--font-ax-font-heading); /* From `h1, h2, h3, h4, h5, h6` · `h5` in tokens/base.css. */
+  --text-h6: 600 16px/1.2 var(--font-ax-font-heading); /* From `h1, h2, h3, h4, h5, h6` · `h6` in tokens/base.css. */
+}
+.body {
+  font-family: var(--font-ax-font-base);
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.h1 {
+  font-family: var(--font-ax-font-heading);
+  font-size: 40px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.h2 {
+  font-family: var(--font-ax-font-heading);
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.h3 {
+  font-family: var(--font-ax-font-heading);
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.h4 {
+  font-family: var(--font-ax-font-heading);
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.h5 {
+  font-family: var(--font-ax-font-heading);
+  font-size: 20px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.h6 {
+  font-family: var(--font-ax-font-heading);
+  font-size: 16px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url("fonts/Roboto-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url("fonts/Roboto-Italic-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto Condensed";
+  src: url("fonts/RobotoCondensed-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto Condensed";
+  src: url("fonts/RobotoCondensed-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}

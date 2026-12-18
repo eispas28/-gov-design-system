@@ -1,0 +1,30 @@
+<!-- @dsCard group="Components" height=340 subtitle="Centered dialog with header, body and footer actions" page -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  html,body { margin: 0; height: 100%; }
+  body { background: var(--ax-surface-page); }
+  /* Render the modal inline (not fixed) so it shows inside the card frame */
+  .ax-modal-backdrop { position: absolute !important; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://cdn.jsdelivr.net/npm/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel">
+  const NS = window.ApostilleXpressDesignSystem_141fbe;
+  const { Modal, Button } = NS;
+  function Demo() {
+    return (
+      <Modal open onClose={()=>{}} title="Cancel this order?"
+        footer={<><Button variant="secondary">Keep order</Button><Button variant="danger">Cancel order</Button></>}>
+        This will stop processing of order <strong style={{color:"var(--ax-text-primary)"}}>#AX-10293</strong> (Birth certificate · California). Any fees already paid are non-refundable. This action can&rsquo;t be undone.
+      </Modal>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById("root")).render(<Demo />);
+</script>
+</body>
+</html>

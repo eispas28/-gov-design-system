@@ -1,0 +1,31 @@
+<!-- @dsCard group="Data display" height=220 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+<style>
+  body { margin: 0; padding: 24px; background: var(--ax-surface-card); color: var(--ax-text-primary); font-family: var(--ax-font-base); font-size: 14px; }
+  .row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .col { display: flex; flex-direction: column; gap: 12px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://cdn.jsdelivr.net/npm/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel">
+  const { Badge, Table } = window.ApostilleXpressDesignSystem_141fbe;
+  const I = (n) => <i className={"bi bi-" + n} />;
+  function Demo() {
+    
+    return (
+      <Table columns={[
+        {key:"id",header:"Order"},{key:"doc",header:"Document"},{key:"country",header:"Destination Country"},
+        {key:"status",header:"Status",render:(v)=><Badge color={v==="Issued"?"success":v==="Flagged"?"danger":"warning"} dot>{v}</Badge>}]}
+        rows={[{id:"#307-600",doc:"Birth certificate",country:"Spain",status:"In Review"},{id:"#307-601",doc:"Diploma",country:"Italy",status:"Issued"},{id:"#307-602",doc:"Power of attorney",country:"Mexico",status:"Flagged"}]} />
+    );
+  }
+  ReactDOM.createRoot(document.getElementById("root")).render(<Demo />);
+</script>
+</body>
+</html>

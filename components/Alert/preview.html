@@ -1,0 +1,91 @@
+<!-- @dsCard group="Feedback" height=7600 subtitle="Light/Dark · Primary/Secondary · Info/Warning/Error/Success · Desktop/Mobile" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  body { margin: 0; padding: 24px; background: var(--ax-surface-card); color: var(--ax-text-primary); font-family: var(--ax-font-base); font-size: 14px; }
+  .col { display: flex; flex-direction: column; gap: 12px; }
+  .sec { display: flex; flex-direction: column; gap: 12px; padding: 20px; border-radius: 12px; }
+  .sec.dark { background: var(--ax-gray-900); color: var(--ax-gray-100); }
+  .sec.light { background: var(--ax-gray-100); }
+  h3 { margin: 8px 0 0; font: 600 14px/1.4 var(--ax-font-heading); }
+  .grid { display: flex; flex-direction: column; gap: 12px; }
+  .mobile { width: 343px; max-width: 100%; }
+  .tag { font-size: 12px; font-weight: 600; opacity: .75; margin-top: 4px; }
+  .label { font-size: 12px; opacity: .8; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://cdn.jsdelivr.net/npm/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel">
+  const { Alert } = window.ApostilleXpressDesignSystem_141fbe;
+  // Sample content from the Figma Alert component set.
+  const SAMPLE = {
+    info:    { title: "Scheduled maintenance", description: "Some features may be temporarily unavailable during maintenance. Check the schedule to plan ahead.", actionLabel: "View schedule" },
+    warning: { title: "Session expiring soon", description: "Save your work before your session ends, or stay signed in to keep working.", actionLabel: "Stay signed in" },
+    error:   { title: "Changes couldn't be saved", description: "Your changes haven't been saved. Try again.", actionLabel: "Try again" },
+    success: { title: "Changes saved", description: "Your changes are saved and ready to review.", actionLabel: "Review changes" },
+  };
+  const VARIANTS = ["info", "warning", "error", "success"];
+  function Set({ theme, hierarchy }) {
+    return (
+      <div className={"sec " + theme}>
+        <h3>{theme === "dark" ? "Dark" : "Light"} · {hierarchy === "primary" ? "Primary" : "Secondary"}</h3>
+        {VARIANTS.map((v) => (
+          <div className="grid" key={v}>
+            <div className="tag">{v[0].toUpperCase() + v.slice(1)} · Desktop</div>
+            <Alert theme={theme} hierarchy={hierarchy} variant={v} breakpoint="desktop" {...SAMPLE[v]} onDismiss={() => {}} />
+            <div className="tag">{v[0].toUpperCase() + v.slice(1)} · Mobile</div>
+            <div className="mobile"><Alert theme={theme} hierarchy={hierarchy} variant={v} breakpoint="mobile" {...SAMPLE[v]} onDismiss={() => {}} /></div>
+          </div>
+        ))}
+      </div>
+    );
+  }
+  function Demo() {
+    return (
+      <div className="col">
+        <Set theme="light" hierarchy="primary" />
+        <Set theme="light" hierarchy="secondary" />
+        <Set theme="dark" hierarchy="primary" />
+        <Set theme="dark" hierarchy="secondary" />
+
+        <div className="sec light">
+          <h3>Icon and text alignment</h3>
+          {VARIANTS.map((v) => (
+            <div className="grid" key={"al-" + v}>
+              <div className="tag">{v[0].toUpperCase() + v.slice(1)} · title + description · action · close</div>
+              <Alert variant={v} breakpoint="desktop" {...SAMPLE[v]} onDismiss={() => {}} />
+              <div className="tag">{v[0].toUpperCase() + v.slice(1)} · title only · close</div>
+              <Alert variant={v} breakpoint="desktop" title={SAMPLE[v].title} onDismiss={() => {}} />
+              <div className="tag">{v[0].toUpperCase() + v.slice(1)} · no title · one line · action · close</div>
+              <Alert variant={v} breakpoint="desktop" description={SAMPLE[v].description} actionLabel={SAMPLE[v].actionLabel} onDismiss={() => {}} />
+              <div className="tag">{v[0].toUpperCase() + v.slice(1)} · Mobile · no title · wrapped · action · close</div>
+              <div className="mobile"><Alert variant={v} breakpoint="mobile" description={SAMPLE[v].description} actionLabel={SAMPLE[v].actionLabel} onDismiss={() => {}} /></div>
+              <div className="tag">{v[0].toUpperCase() + v.slice(1)} · Mobile · title + wrapped description · action · close</div>
+              <div className="mobile"><Alert variant={v} breakpoint="mobile" {...SAMPLE[v]} onDismiss={() => {}} /></div>
+            </div>
+          ))}
+        </div>
+        <div className="sec light">
+          <h3>Inline notice (heading and action off, description only)</h3>
+          <Alert variant="info" showHeading={false} showAction={false}
+            description={<><strong>Scheduled maintenance:</strong> Some features may be temporarily unavailable during maintenance. <a href="#">View schedule</a></>} />
+          <h3>Additional content slot</h3>
+          <Alert variant="warning" {...SAMPLE.warning} showAdditionalContent onDismiss={() => {}}>
+            <ul><li>Unsaved form fields</li><li>Uploaded files waiting to submit</li></ul>
+          </Alert>
+          <h3>Toggles off: icon and close button</h3>
+          <Alert variant="success" {...SAMPLE.success} showInfoIcon={false} showCloseButton={false} />
+          <h3>Legacy usage (kind="danger" maps to Error)</h3>
+          <Alert kind="danger" title="Rejected">The document type is not eligible.</Alert>
+        </div>
+      </div>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById("root")).render(<Demo />);
+</script>
+</body>
+</html>

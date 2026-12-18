@@ -1,0 +1,21 @@
+Toast — transient notification card (place in a fixed stack container).
+
+**You provide:** nothing required; every prop is optional.
+
+| Prop | Type | Notes |
+| --- | --- | --- |
+| `kind` | `"info" \| "success" \| "warning" \| "danger"` |  |
+| `title` | `React.ReactNode` |  |
+| `children` | `React.ReactNode` |  |
+| `action` | `React.ReactNode` |  |
+| `onClose` | `() => void` |  |
+
+```jsx
+<div className="col" style={{maxWidth:400}}>
+  <Toast kind="success" title="Order submitted" onClose={()=>{}}>We emailed your receipt.</Toast>
+  <Toast kind="danger" title="Upload failed" action={<Button size="sm" variant="link">Retry</Button>} onClose={()=>{}}>Diploma.pdf exceeds 25MB.</Toast>
+</div>
+```
+
+Family guidelines and related components: `components/Badge/README.md`.
+Types: `components/Toast/Toast.d.ts`. Source: `components/src/components/feedback/Toast.jsx`.

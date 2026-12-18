@@ -1,0 +1,184 @@
+/* ── styles.css ── */
+/* ApostilleXpress Design System — global entry point.
+   This is the single file consumers link. Imports only. */
+
+/* ── tokens/fonts.css ── */
+/* ApostilleXpress — Webfonts
+   Roboto is the single brand typeface (variable font, weights 100–900).
+   Roboto Condensed is used sparingly for dense table headers / labels. */
+
+/* @font-face Roboto 100 900 normal: declared by tokens.json (fonts/Roboto-Variable.ttf) */
+/* @font-face Roboto 100 900 italic: declared by tokens.json (fonts/Roboto-Italic-Variable.ttf) */
+/* @font-face Roboto Condensed 500 normal: declared by tokens.json (fonts/RobotoCondensed-Medium.ttf) */
+/* @font-face Roboto Condensed 600 normal: declared by tokens.json (fonts/RobotoCondensed-SemiBold.ttf) */
+
+/* ── styles.css ── */
+
+/* ── tokens/colors.css ── */
+/* ApostilleXpress — Color tokens
+   Extracted from "Design System 2.0" Figma Variables.
+   Three layers: (1) primitive palettes, (2) brand + patriot accents,
+   (3) semantic aliases that components consume. Always prefer the
+   semantic aliases (--ax-text-*, --ax-surface-*, --ax-border-*) in UI. */
+
+:root {
+}
+
+/* ── styles.css ── */
+
+/* ── tokens/typography.css ── */
+/* ApostilleXpress — Typography tokens
+   Brand typeface: Roboto. Heading scale follows Bootstrap (h1 40 → h6 16);
+   display scale 40→80. Body default 16px / Regular. */
+
+:root {
+  /* Families */
+  --ax-font-base: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --ax-font-heading: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --ax-font-condensed: "Roboto Condensed", "Roboto", sans-serif; /* @kind other */
+}
+
+/* ── styles.css ── */
+
+/* ── tokens/spacing.css ── */
+/* ApostilleXpress — Spacing, radius, layout tokens
+   Spacing on a 4px base scale. Radius and breakpoints from Figma. */
+
+:root { /* @kind other */
+}
+
+/* ── styles.css ── */
+
+/* ── tokens/shadows.css ── */
+/* ApostilleXpress — Elevation / shadow tokens
+   Soft, low-contrast shadows (Untitled-UI style, rgba(10,13,18,*)) used on
+   cards, dropdowns, modals and popovers. Plus a teal focus glow. */
+
+:root {
+}
+
+/* ── styles.css ── */
+
+/* ── tokens/base.css ── */
+/* ApostilleXpress — Base layer
+   Document defaults so any consuming page inherits the brand type + color.
+   Components are self-contained; this just sets sensible page-level defaults. */
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: var(--ax-font-base);
+  font-size: var(--ax-text-md);
+  line-height: var(--ax-lh-base);
+  color: var(--ax-text-primary);
+  background: var(--ax-surface-page);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Heading defaults */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--ax-font-heading);
+  font-weight: var(--ax-fw-semibold);
+  line-height: var(--ax-lh-tight);
+  color: var(--ax-text-primary);
+  margin: 0 0 0.5em;
+}
+h1 { font-size: var(--ax-h1); }
+h2 { font-size: var(--ax-h2); }
+h3 { font-size: var(--ax-h3); }
+h4 { font-size: var(--ax-h4); }
+h5 { font-size: var(--ax-h5); }
+h6 { font-size: var(--ax-h6); }
+
+a {
+  color: var(--ax-text-link);
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+
+*, *::before, *::after { box-sizing: border-box; }
+
+::selection {
+  background: var(--ax-teal-100);
+  color: var(--ax-sea-depths);
+}
+
+/* ── styles.css ── */
+
+/* ── components.css ── */
+/* ApostilleXpress — component interaction states.
+   Components render their base look via inline styles (so they work even
+   without this file); this layer adds hover/active/focus polish keyed to
+   the .ax-* class names. */
+
+/* ---- Buttons ----------------------------------------------------- */
+.ax-btn { -webkit-tap-highlight-color: transparent; }
+.ax-btn:active { transform: translateY(0.5px); }
+.ax-btn:focus-visible { outline: none; box-shadow: var(--ax-focus-ring) !important; }
+
+.ax-btn--primary:hover:not(:disabled) { background: var(--ax-teal-700) !important; border-color: var(--ax-teal-700) !important; }
+.ax-btn--danger:hover:not(:disabled) { background: var(--ax-danger-700) !important; border-color: var(--ax-danger-700) !important; }
+.ax-btn--secondary:hover:not(:disabled) { background: var(--ax-gray-50) !important; border-color: var(--ax-border-button) !important; }
+.ax-btn--outline:hover:not(:disabled) { background: var(--ax-teal-50) !important; }
+.ax-btn--tertiary:hover:not(:disabled) { background: var(--ax-gray-100) !important; color: var(--ax-text-primary) !important; }
+.ax-btn--link:hover:not(:disabled) { color: var(--ax-teal-700) !important; }
+
+/* ---- Inputs ------------------------------------------------------ */
+.ax-input:focus, .ax-textarea:focus, .ax-select:focus,
+.ax-input-wrap:focus-within {
+  outline: none;
+  border-color: var(--ax-focus-control) !important;
+  box-shadow: var(--ax-focus-ring-control) !important;
+}
+/* invalid: --ax-border-error (#DC3545) border at rest and on focus, + red focus ring */
+.ax-input.ax-invalid:focus, .ax-textarea.ax-invalid:focus, .ax-select.ax-invalid:focus,
+.ax-input-wrap.ax-invalid:focus-within {
+  border-color: var(--ax-border-error) !important;
+  box-shadow: var(--ax-ring-error) !important;
+}
+/* the inner <input> of an adorned field is borderless — the wrapper owns the ring */
+.ax-input-wrap .ax-input:focus, .ax-input-wrap .ax-input.ax-invalid:focus {
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+.ax-input, .ax-textarea, .ax-select, .ax-input-wrap { transition: border-color .12s ease, box-shadow .12s ease; }
+.ax-input::placeholder, .ax-textarea::placeholder { color: var(--ax-text-placeholder); opacity: 1; }
+.ax-select:has(> option[value=""]:checked) { color: var(--ax-text-placeholder) !important; }
+
+/* ---- Interactive rows / list items ------------------------------ */
+.ax-row--hover:hover { background: var(--ax-gray-50); }
+.ax-tab:hover:not(.ax-tab--active) { color: var(--ax-text-primary); }
+.ax-page-item:hover:not(:disabled):not(.ax-page-num--active):not(.ax-page-item--ellipsis) { background: var(--ax-gray-100) !important; }
+.ax-page-group > :first-child { border-radius: var(--ax-radius-sm) 0 0 var(--ax-radius-sm); }
+.ax-page-group > :last-child { border-radius: 0 var(--ax-radius-sm) var(--ax-radius-sm) 0; }
+.ax-page-item:focus-visible, .ax-page-size:focus-visible { position: relative; z-index: 1; outline: none; box-shadow: var(--ax-focus-ring-control); }
+.ax-dropdown-item:hover { background: var(--ax-gray-50); }
+
+/* ---- Switch / checkbox focus ------------------------------------ */
+.ax-switch:focus-visible, .ax-check:focus-visible { outline: none; box-shadow: var(--ax-focus-ring-control); }
+
+/* ---- Links in tables/cards -------------------------------------- */
+.ax-link { color: var(--ax-text-link); cursor: pointer; }
+.ax-link:hover { color: var(--ax-teal-700); text-decoration: underline; }
+
+/* ── styles.css ── */
+
+
+/* ── tokens/fonts.css ── */
+
+/* ── tokens/colors.css ── */
+
+/* ── tokens/typography.css ── */
+
+/* ── tokens/spacing.css ── */
+
+/* ── tokens/shadows.css ── */
+
+/* ── tokens/base.css ── */
+
+/* ── components.css ── */
+
