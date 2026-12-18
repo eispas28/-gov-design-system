@@ -9,4 +9,6 @@ Action buttons for ApostilleXpress — teal primary plus secondary, outline, ter
 <ButtonGroup items={[{label:"List"},{label:"Grid"}]} value="List" onChange={fn} />
 ```
 
-Variants: `primary` (sea-depths teal), `secondary` (white + border), `outline`, `tertiary` (ghost), `link`, `danger`. Sizes `sm | md | lg`. Use `iconOnly` or `<IconButton>` for square icon buttons; `fullWidth` to stretch.
+Variants (Buttons.fig): `primary` (sea-depths teal), `secondary` (white, `#848B92` border), `tertiary` (ghost), `link`, `link-gray`; add `destructive` for the red set. States: default, hover, focused (2px white gap + 2px `#087990` ring), disabled, loading. Legacy, kept for existing screens and not in Buttons.fig: `outline` and the solid `danger` variant; use `secondary` and `destructive` for new work. Sizes `sm | md | lg`. Use `iconOnly` or `<IconButton>` for square icon buttons; `fullWidth` to stretch.
+
+This card is the single place for buttons: the preview shows every hierarchy × state, sizes, icon-only, the danger set, legacy variants, and the related UtilityButton, CloseButton, ButtonGroup and Dropdown.

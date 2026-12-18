@@ -776,8 +776,8 @@
   "title": "ApostilleXpress Design System",
   "lastChange": {
     "by": "Elena",
-    "at": "2026-12-18T14:26:08Z",
+    "at": "2026-12-18T14:35:54Z",
     "via": "Claude (chat)",
-    "note": "v6 — Button focus matches Buttons.fig: inner + xs shadows with a 2px white gap + 2px #087990 ring (was overridden by the shared blue ring, which also dropped the button shadows)."
+    "note": "Buttons in one place: the Button card now shows every hierarchy × state, sizes, icon-only, danger set, legacy outline/solid danger, utility, close X, button group and dropdown. The separate Buttons showcase page was removed."
   }
 }

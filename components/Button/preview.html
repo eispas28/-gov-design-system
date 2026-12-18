@@ -1,31 +1,100 @@
-<!-- @dsCard group="Buttons" height=150 subtitle="6 variants · 3 sizes" -->
+<!-- @dsCard group="Buttons" height=1150 subtitle="Every hierarchy × state · sizes · danger · legacy · utility · close X · button group · dropdown (Buttons.fig)" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
 <style>
-  body { margin: 0; padding: 24px; background: var(--ax-surface-card); color: var(--ax-text-primary); font-family: var(--ax-font-base); font-size: 14px; }
-  .row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
-  .col { display: flex; flex-direction: column; gap: 12px; }
+body{margin:0;padding:var(--ax-space-6);background:var(--ax-surface-card);font-family:var(--ax-font-base)}
+.grid{display:flex;flex-direction:column;gap:0.875rem}
+.row{display:flex;align-items:center;gap:var(--ax-space-3);flex-wrap:wrap}
+.label{width:6rem;flex-shrink:0;font:500 0.6875rem/1.3 var(--ax-font-base);color:var(--ax-text-tertiary);text-transform:uppercase;letter-spacing:.04em}
+.sec{font:600 0.75rem/1 var(--ax-font-base);color:var(--ax-text-secondary);margin-top:var(--ax-space-2);padding-top:var(--ax-space-3);border-top:1px solid var(--ax-border-subtle)}
+.sec:first-child{margin-top:0;padding-top:0;border-top:none}
+.dark{background:var(--ax-sea-depths);border-radius:var(--ax-radius-md);padding:var(--ax-space-1-5);display:inline-flex;gap:var(--ax-space-1-5)}
 </style>
 </head>
 <body>
 <div id="root"></div>
 <script src="https://cdn.jsdelivr.net/npm/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
 <script type="text/babel">
-  const { Button } = window.ApostilleXpressDesignSystem_141fbe;
-  const I = (n) => <i className={"bi bi-" + n} />;
-  function Demo() {
-    
-    return (
-      <div className="col">
-        <div className="row"><Button>Process Order</Button><Button variant="secondary">Export</Button><Button variant="outline">Save Draft</Button><Button variant="tertiary">Back</Button><Button variant="link">View receipt</Button><Button variant="danger">Cancel Order</Button></div>
-        <div className="row"><Button size="sm">Small</Button><Button size="md">Medium</Button><Button size="lg">Large</Button><Button leadingIcon={I("plus-lg")}>Create New Order</Button><Button disabled>Disabled</Button></div>
+const { Button, IconButton, UtilityButton, CloseButton, ButtonGroup, Dropdown } = window.ApostilleXpressDesignSystem_141fbe;
+const I = (n) => <i className={"bi bi-" + n} />;
+const H = ["primary", "secondary", "tertiary", "link", "link-gray"];
+const HN = { primary: "Primary", secondary: "Secondary", tertiary: "Tertiary", link: "Link color", "link-gray": "Link gray" };
+const S = ["default", "hover", "focused", "disabled", "loading"];
+function Demo() {
+  const [seg, setSeg] = React.useState("Text 1");
+  const [view, setView] = React.useState("list");
+  const [st, setSt] = React.useState("active");
+  return (
+    <div className="grid">
+      <div className="sec">Button · hierarchy × state (md)</div>
+      {H.map(h => (
+        <div className="row" key={h}><span className="label">{HN[h]}</span>
+          {S.map(s => <Button key={s} variant={h} state={s} leadingIcon={I("plus-circle")}>{s[0].toUpperCase() + s.slice(1)}</Button>)}
+        </div>
+      ))}
+      <div className="row"><span className="label">Sizes</span>
+        <Button size="sm">Small</Button><Button size="md">Medium</Button><Button size="lg">Large</Button>
+        <Button iconOnly size="sm" leadingIcon={I("plus")} aria-label="Add" />
+        <Button iconOnly size="md" variant="secondary" leadingIcon={I("plus")} aria-label="Add" />
+        <Button iconOnly size="lg" variant="tertiary" leadingIcon={I("plus")} aria-label="Add" />
       </div>
-    );
-  }
-  ReactDOM.createRoot(document.getElementById("root")).render(<Demo />);
+
+      <div className="sec">Button danger</div>
+      {["primary", "secondary", "tertiary", "link"].map(h => (
+        <div className="row" key={h}><span className="label">{HN[h] === "Link color" ? "Link" : HN[h]}</span>
+          {S.map(s => <Button key={s} destructive variant={h} state={s} leadingIcon={I("trash3")}>{s[0].toUpperCase() + s.slice(1)}</Button>)}
+        </div>
+      ))}
+
+      <div className="sec">Legacy (kept for existing screens, not in Buttons.fig)</div>
+      <div className="row"><span className="label">Outline</span>
+        {["default", "hover", "focused", "disabled"].map(s => <Button key={s} variant="outline" state={s}>{s[0].toUpperCase() + s.slice(1)}</Button>)}
+      </div>
+      <div className="row"><span className="label">Danger (solid)</span>
+        <Button variant="danger">Cancel order</Button>
+      </div>
+
+      <div className="sec">Utility · close X</div>
+      <div className="row"><span className="label">Utility</span>
+        {["default", "hover", "focused", "disabled"].map(s => <UtilityButton key={"s" + s} state={s} icon={I("copy")} label="Copy" />)}
+        {["default", "hover", "focused", "disabled"].map(s => <UtilityButton key={"t" + s} hierarchy="tertiary" state={s} icon={I("pencil")} label="Edit" />)}
+        <UtilityButton size="xs" icon={I("copy")} label="Copy" />
+        <UtilityButton size="xs" hierarchy="tertiary" icon={I("pencil")} label="Edit" />
+      </div>
+      <div className="row"><span className="label">Close X</span>
+        <CloseButton size="sm" /><CloseButton size="md" state="hover" /><CloseButton size="lg" state="focused" />
+        <span className="dark"><CloseButton darkBackground /><CloseButton darkBackground state="hover" /></span>
+      </div>
+
+      <div className="sec">Button group · dropdown</div>
+      <div className="row"><span className="label">Group</span>
+        <ButtonGroup items={[{ label: "Text 1" }, { label: "Text 2" }, { label: "Text 3", disabled: true }]} value={seg} onChange={setSeg} />
+        <ButtonGroup items={[{ value: "list", label: "List", icon: I("list-ul") }, { value: "grid", label: "Grid", icon: I("grid") }]} value={view} onChange={setView} />
+        <ButtonGroup items={[{ value: "active", label: "Active", dot: true }, { value: "archived", label: "Archived", dot: true, dotColor: "rgb(164,167,174)" }]} value={st} onChange={setSt} />
+        <ButtonGroup value="b" items={[{ value: "a", label: "Back", icon: I("arrow-left"), iconOnly: true }, { value: "b", label: "Add", icon: I("plus"), iconOnly: true }, { value: "c", label: "Next", icon: I("arrow-right"), iconOnly: true }]} />
+      </div>
+      <div className="row"><span className="label">Dropdown</span>
+        <Dropdown type="button" label="Account" icon={I("person")} header="Account menu" items={[
+          { label: "View profile", icon: I("person"), shortcut: "⌘K→P" },
+          { label: "Settings", icon: I("gear"), shortcut: "⌘S" },
+          { divider: true },
+          { label: "Log out", icon: I("box-arrow-right"), shortcut: "⌥⇧Q" },
+        ]} />
+        <Dropdown type="icon" label="Order actions" items={[
+          { label: "Download PDF", icon: I("file-earmark-pdf") },
+          { label: "Duplicate", icon: I("copy") },
+          { divider: true },
+          { label: "Cancel order", icon: I("x-circle"), danger: true },
+        ]} />
+        <Dropdown type="avatar" items={[{ label: "My Profile", icon: I("person") }, { label: "FAQ", icon: I("question-circle") }]} />
+      </div>
+    </div>
+  );
+}
+ReactDOM.createRoot(document.getElementById("root")).render(<Demo />);
 </script>
 </body>
 </html>
