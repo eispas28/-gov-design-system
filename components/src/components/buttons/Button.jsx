@@ -6,7 +6,7 @@ const rem = (n) => `${n / 16}rem`;
 const SH = "inset 0px 0px 0px 1px rgba(10,13,18,0.18), inset 0px -2px 0px 0px rgba(10,13,18,0.05), 0px 1px 2px 0px rgba(10,13,18,0.05)";
 const XS = "0px 1px 2px 0px rgba(10,13,18,0.05)";
 const ring = (c) => `0px 0px 0px 2px rgb(255,255,255), 0px 0px 0px 4px ${c}`;
-const TEAL_RING = "var(--ax-blue-400)"; // focus ring color (--ax-focus-ring)
+const TEAL_RING = "var(--ax-cyan-700)"; // Buttons.fig focus ring: 2px white gap + 2px #087990
 
 const SIZES = {
   sm: { pad: "0.5rem 0.75rem", icoPad: "0.5rem", fs: "var(--ax-text-sm)", lh: "1.25rem", gap: "var(--ax-space-1)" },

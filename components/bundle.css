@@ -118,7 +118,9 @@ a:hover { text-decoration: underline; }
 /* ---- Buttons ----------------------------------------------------- */
 .ax-btn { -webkit-tap-highlight-color: transparent; }
 .ax-btn:active { transform: translateY(0.5px); }
-.ax-btn:focus-visible { outline: none; box-shadow: var(--ax-focus-ring) !important; }
+/* Button focus (Buttons.fig): 2px white gap + 2px #087990 ring, kept on top of the button's own shadows.
+   The React Button draws it in its box-shadow; this outline covers plain .ax-btn markup. */
+.ax-btn:focus-visible { outline: 2px solid var(--ax-cyan-700); outline-offset: 2px; }
 
 .ax-btn--primary:hover:not(:disabled) { background: var(--ax-teal-700) !important; border-color: var(--ax-teal-700) !important; }
 .ax-btn--danger:hover:not(:disabled) { background: var(--ax-danger-700) !important; border-color: var(--ax-danger-700) !important; }

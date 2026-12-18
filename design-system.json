@@ -776,8 +776,8 @@
   "title": "ApostilleXpress Design System",
   "lastChange": {
     "by": "Elena",
-    "at": "2026-12-18T14:14:34Z",
+    "at": "2026-12-18T14:26:08Z",
     "via": "Claude (chat)",
-    "note": "v5 — Error states pass contrast: invalid field border #DC3545 at rest and on focus (was #F1AEB5, 1.83:1), error text and required mark #B02A37 (6.50:1)."
+    "note": "v6 — Button focus matches Buttons.fig: inner + xs shadows with a 2px white gap + 2px #087990 ring (was overridden by the shared blue ring, which also dropped the button shadows)."
   }
 }
