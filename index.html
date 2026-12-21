@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>@Gov Design System</title>
-<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="tokens.css?v=1797877326">
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
 <style>
@@ -101,7 +101,7 @@
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const md = async (path) => {
-  const r = await fetch(path);
+  const r = await fetch(path + (path.includes("?") ? "&" : "?") + "v=1797877326");
   if (!r.ok) return "";
   let t = await r.text();
   t = t.replace(/\/_blob\/[A-Za-z0-9_-]+/g, "");
@@ -110,7 +110,7 @@ const md = async (path) => {
 let NAV;
 
 function frame(src, height, cap, title) {
-  return `<div class="frame">${cap ? `<div class="cap">${cap}</div>` : ""}<iframe src="${esc(src)}" style="height:${height}px" loading="lazy" title="${esc(title || "Preview")}"></iframe></div>`;
+  return `<div class="frame">${cap ? `<div class="cap">${cap}</div>` : ""}<iframe src="${esc(src)}?v=1797877326" style="height:${height}px" loading="lazy" title="${esc(title || "Preview")}"></iframe></div>`;
 }
 
 // Make rendered docs keyboard-friendly: scrollable code blocks get focus, empty table headers get a label.
@@ -163,7 +163,7 @@ async function route() {
   } else if (hash === "#/blazor") {
     m.innerHTML = `<div class="doc">${await md("blazor.md")}</div>`;
   } else if (hash === "#/tokens") {
-    const t = await (await fetch("tokens.json")).json();
+    const t = await (await fetch("tokens.json?v=1797877326")).json();
     const all = Object.fromEntries(t.color.tokens.map(x => [x.name, x]));
     const val = (v, n = 0) => { const s = typeof v === "object" ? v.default : v; const a = /^\{(.+)\}$/.exec(s || ""); return a && all[a[1]] && n < 8 ? val(all[a[1]].value, n + 1) : s; };
     m.innerHTML = `<h1>Color tokens</h1><p class="sub">From tokens.json. Use the CSS variable, not the hex.</p><table class="tokens"><thead><tr><th><span class="sr-only">Swatch</span></th><th>Token</th><th>Value</th><th>Usage</th></tr></thead><tbody>` +
@@ -224,7 +224,7 @@ $("#qclear").addEventListener("click", () => { closeSearch(true); $("#q").focus(
 $("#results").addEventListener("click", e => { if (e.target.closest("a")) closeSearch(true); });
 document.addEventListener("click", e => { if (!e.target.closest(".search")) closeSearch(false); });
 document.addEventListener("keydown", e => { if (e.key === "/" && document.activeElement.tagName !== "INPUT" && document.activeElement.tagName !== "TEXTAREA") { e.preventDefault(); $("#q").focus(); } });
-fetch("site/nav.json").then(r => r.json()).then(n => { NAV = n; IDX = searchIndex(); renderNav(); route(); });
+fetch("site/nav.json?v=1797877326").then(r => r.json()).then(n => { NAV = n; IDX = searchIndex(); renderNav(); route(); });
 window.addEventListener("hashchange", route);
 </script>
 </body>

@@ -5,11 +5,14 @@ Run from the repo root:  python3 site/build.py
 Writes site/components/*.html, site/guidelines/*.html, site/nav.json,
 index.html and .nojekyll. Source files are not changed.
 """
-import json, os, re, glob, html
+import json, os, re, glob, html, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 OUT = "site"
+# Cache-busting: every build gets a new version so browsers load fresh pages, docs and CSS
+# (GitHub Pages lets browsers cache files for 10 minutes).
+V = str(int(time.time()))
 
 ds = json.load(open("design-system.json"))
 libs = [l["file"] for l in ds.get("libraries", [])]
@@ -38,10 +41,10 @@ def card_attrs(src):
 
 def head_inject(depth):
     up = "../" * depth
-    tags = [f'<link rel="stylesheet" href="{up}tokens.css">',
-            f'<link rel="stylesheet" href="{up}components/bundle.css">']
-    tags += [f'<script src="{up}{f}"></script>' for f in libs]
-    tags.append(f'<script src="{up}components/bundle.js"></script>')
+    tags = [f'<link rel="stylesheet" href="{up}tokens.css?v={V}">',
+            f'<link rel="stylesheet" href="{up}components/bundle.css?v={V}">']
+    tags += [f'<script src="{up}{f}?v={V}"></script>' for f in libs]
+    tags.append(f'<script src="{up}components/bundle.js?v={V}"></script>')
     return "\n".join(tags)
 
 def fix_blobs(src, depth):
@@ -107,5 +110,14 @@ for p in sorted(glob.glob("guidelines/*.card.html")):
 
 json.dump(nav, open(f"{OUT}/nav.json", "w"), indent=1)
 open(".nojekyll", "w").write("")
-open("index.html", "w").write(open(f"{OUT}/index.template.html").read())
+idx = open(f"{OUT}/index.template.html").read()
+for a, b in [('href="tokens.css"', f'href="tokens.css?v={V}"'),
+             ('const r = await fetch(path);', f'const r = await fetch(path + (path.includes("?") ? "&" : "?") + "v={V}");'),
+             ('<iframe src="${esc(src)}"', f'<iframe src="${{esc(src)}}?v={V}"'),
+             ('fetch("site/nav.json")', f'fetch("site/nav.json?v={V}")'),
+             ('fetch("tokens.json")', f'fetch("tokens.json?v={V}")')]:
+    if a not in idx:
+        raise SystemExit(f"build.py: could not find {a!r} in the template")
+    idx = idx.replace(a, b)
+open("index.html", "w").write(idx)
 print(f"Built {len(nav['components'])} components, {len(nav['guidelines'])} guideline cards, {len(blob)} assets mapped.")
