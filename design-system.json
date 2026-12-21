@@ -776,8 +776,8 @@
   "title": "ApostilleXpress Design System",
   "lastChange": {
     "by": "Elena",
-    "at": "2026-12-21T16:00:00Z",
+    "at": "2026-12-21T16:28:00Z",
     "via": "Claude (chat)",
-    "note": "Lighter Tabs and ButtonGroup: selected state is now a 2px #087990 bottom bar (5.06:1) instead of a gray outline; ButtonGroup border and dividers back to Figma #D5D7DA (decorative)."
+    "note": "ButtonGroup is now action buttons only, like Primer (no selected state, optional role=toolbar with arrow keys). Picking one option uses Tabs button-border (segmented examples with counts added); Table filter bar switched to it."
   }
 }

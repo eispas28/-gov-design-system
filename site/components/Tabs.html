@@ -40,11 +40,19 @@
         </div>
       );
     }
+    const [seg, setSeg] = React.useState("w");
+    const [flt, setFlt] = React.useState("all");
     const [f1, setF1] = React.useState("o");
     const [f2, setF2] = React.useState("o");
     return (
       <div className="stack">
         {TYPES.map((t) => <Row key={t} type={t} />)}
+        <div><div className="lbl">Segmented control (button-border) · pick one option, with counts</div>
+          <div className="wrap" style={{ gap: 32 }}>
+            <Tabs type="button-border" size="sm" value={seg} onChange={setSeg} tabs={[{ label: "Day", value: "d" }, { label: "Week", value: "w" }, { label: "Month", value: "m" }]} />
+            <Tabs type="button-border" size="sm" value={flt} onChange={setFlt} tabs={[{ label: "All", value: "all", badge: 48 }, { label: "Pending", value: "p", badge: 12 }, { label: "Issued", value: "i", badge: 36 }]} />
+          </div>
+        </div>
         <div><div className="lbl">Full width</div>
           <div className="stack" style={{ gap: 12 }}>
             <Tabs type="underline" size="md" fullWidth value={f1} onChange={setF1} tabs={items} />

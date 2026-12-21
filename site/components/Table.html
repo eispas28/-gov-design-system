@@ -22,7 +22,7 @@
 <script src="https://cdn.jsdelivr.net/npm/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
 <script type="text/babel">
   const NS = window.ApostilleXpressDesignSystem_141fbe;
-  const { Table, TableLead, TableActions, TableSelectionBar, TablePagination, Pagination, Badge, Avatar, Button, ButtonGroup, SearchBox, EmptyState } = NS;
+  const { Table, TableLead, TableActions, TableSelectionBar, TablePagination, Pagination, Badge, Avatar, Button, Tabs, SearchBox, EmptyState } = NS;
   const I = (n) => <i className={"bi bi-" + n} aria-hidden="true" />;
 
   const STATUS = { Issued: "success", Rejected: "danger", Revoked: "danger" };
@@ -103,7 +103,7 @@
         description="Keep track of vendors and their security ratings."
         headerActions={<><Button variant="secondary" size="sm" leadingIcon={I("cloud-upload")}>Import</Button><Button size="sm" leadingIcon={I("plus-lg")}>Add vendor</Button></>}
         toolbar={<div className="row">
-          <ButtonGroup value={view} onChange={setView} items={[{ value: "all", label: "View all" }, { value: "mon", label: "Monitored" }, { value: "un", label: "Unmonitored" }]} />
+          <Tabs type="button-border" size="sm" value={view} onChange={setView} tabs={[{ value: "all", label: "View all" }, { value: "mon", label: "Monitored" }, { value: "un", label: "Unmonitored" }]} />
           <div className="row grow"><SearchBox value={q} onChange={setQ} label="Search vendors" width={320} /><Button variant="secondary" size="sm" leadingIcon={I("filter")}>Filters</Button></div>
         </div>}
         columns={[{ key: "v", header: "Vendor" }, { key: "r", header: "Rating" }]} rows={[]}

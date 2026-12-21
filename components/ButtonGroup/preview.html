@@ -1,4 +1,4 @@
-<!-- @dsCard group="Buttons" height=200 -->
+<!-- @dsCard group="Buttons" height=180 subtitle="Action buttons · no selected state (use Tabs button-border to pick one option)" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -17,16 +17,17 @@
   const { ButtonGroup } = window.ApostilleXpressDesignSystem_141fbe;
   const I = (n) => <i className={"bi bi-" + n} />;
   function Demo() {
-    const [v,setV]=React.useState("List");
-    const [f,setF]=React.useState("all");
     return (
-      <div className="row">
-        <ButtonGroup items={[{label:"List",icon:I("list-ul")},{label:"Grid",icon:I("grid")}]} value={v} onChange={setV} />
-        <ButtonGroup size="sm" items={[{label:"Day"},{label:"Week"},{label:"Month"}]} value="Week" />
-        <div style={{flexBasis:"100%"}} />
-        <ButtonGroup items={[{value:"all",label:"All",badge:48},{value:"pending",label:"Pending",badge:12,badgeLabel:"12 pending"},{value:"issued",label:"Issued",badge:36}]} value={f} onChange={setF} />
-        <ButtonGroup size="sm" items={[{label:"Open",badge:5},{label:"Closed",badge:120}]} value="Open" />
-        <ButtonGroup size="lg" items={[{label:"Inbox",badge:3},{label:"Archive"}]} value="Inbox" />
+      <div className="col">
+        <div className="row">
+          <ButtonGroup label="Order actions" items={[{label:"Edit",icon:I("pencil")},{label:"Duplicate",icon:I("copy")},{label:"Delete",icon:I("trash")}]} />
+          <ButtonGroup size="sm" items={[{label:"Text 1"},{label:"Text 2"},{label:"Text 3",disabled:true}]} />
+        </div>
+        <div className="row">
+          <ButtonGroup label="Order activity" items={[{label:"Comments",badge:12,badgeLabel:"12 comments"},{label:"Files",badge:3,badgeLabel:"3 files"},{label:"History"}]} />
+          <ButtonGroup toolbar label="Pages" items={[{label:"Back",icon:I("arrow-left"),iconOnly:true},{label:"Add",icon:I("plus"),iconOnly:true},{label:"Next",icon:I("arrow-right"),iconOnly:true}]} />
+          <ButtonGroup size="lg" items={[{label:"Online",dot:true},{label:"Offline",dot:true,dotColor:"rgb(164,167,174)"}]} />
+        </div>
       </div>
     );
   }

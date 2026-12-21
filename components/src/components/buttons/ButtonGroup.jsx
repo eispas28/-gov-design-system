@@ -1,28 +1,49 @@
 import React from "react";
 
 /**
- * ButtonGroup — Buttons.fig "_Button group base" (Current × Icon False|Leading|Only|Dot × State).
- * Segments: min-height 40, 1px rgb(213,215,218) dividers, Roboto 14/20 semibold, gap 6 (dot: 8),
- * padding 8/16 (leading icon 8/16/8/14, icon-only 8/12). Current & hover: bg #FAFAFA, text #252B37.
- * Shell: radius 8, 1px #D5D7DA border and dividers (Figma), shadow-xs. The border is decorative (each segment has a
- * text label), so it is exempt from 3:1. The selected segment gets a 2px #087990 bottom bar (5.06:1), like Tabs.
+ * ButtonGroup — a row of connected action buttons (Buttons.fig "_Button group base"), like Primer's ButtonGroup.
+ * It is NOT a selectable control: there is no selected state. To pick one option, use Tabs type="button-border".
+ * Segments: min-height 40 (sm 36, lg 44), Roboto 14/20 semibold, gap 6 (dot: 8), padding 8/16
+ * (leading icon 8/16/8/14, icon-only 8/12). Hover: bg #FAFAFA, text #252B37.
+ * Shell: radius 8, 1px #D5D7DA border and dividers (Figma), shadow-xs. The border is decorative (each
+ * button has a text label or aria-label), so it is exempt from 3:1.
+ * role="toolbar" (pass `label`) makes it one Tab stop with ArrowLeft/ArrowRight/Home/End between buttons.
+ * `onChange(value)` still fires on click for older code; prefer `item.onClick`.
  */
-export function ButtonGroup({ items = [], value, onChange, size = "md", className = "", style = {} }) {
+export function ButtonGroup({ items = [], onChange, size = "md", toolbar = false, label, className = "", style = {} }) {
   const h = size === "sm" ? 36 : size === "lg" ? 44 : 40;
   const fs = size === "lg" ? 16 : 14;
   const lh = size === "lg" ? "1.5rem" : "1.25rem";
+  const [cur, setCur] = React.useState(0);
+  const firstEnabled = items.findIndex((it) => !it.disabled);
+  const stop = items[cur] && !items[cur].disabled ? cur : firstEnabled;
+  const onKeyDown = (e) => {
+    if (!toolbar) return;
+    const btns = [...e.currentTarget.querySelectorAll("button:not(:disabled)")];
+    const i = btns.indexOf(document.activeElement);
+    const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: btns.length - 1 }[e.key];
+    if (to == null || i < 0) return;
+    e.preventDefault();
+    const next = btns[(to + btns.length) % btns.length];
+    next.focus();
+    setCur(Number(next.dataset.index));
+  };
   return (
-    <div className={`ax-btn-group ${className}`} role="group" style={{
-      display: "inline-flex", flexDirection: "row", alignItems: "stretch",
-      borderRadius: "var(--ax-radius-md)", overflow: "hidden", isolation: "isolate",
-      border: "1px solid #D5D7DA", boxShadow: "0px 1px 2px 0px rgba(10,13,18,0.05)",
-      ...style,
-    }}>
+    <div className={`ax-btn-group ${className}`} role={toolbar ? "toolbar" : "group"} aria-label={label}
+      onKeyDown={onKeyDown}
+      style={{
+        display: "inline-flex", flexDirection: "row", alignItems: "stretch",
+        borderRadius: "var(--ax-radius-md)", overflow: "hidden", isolation: "isolate",
+        border: "1px solid #D5D7DA", boxShadow: "0px 1px 2px 0px rgba(10,13,18,0.05)",
+        ...style,
+      }}>
       {items.map((item, i) => {
         const v = item.value ?? item.label;
         return (
-          <Segment key={v ?? i} item={item} active={v === value} first={i === 0} h={h} fs={fs} lh={lh} lg={size === "lg"}
-            onSelect={() => !item.disabled && onChange && onChange(v)} />
+          <Segment key={v ?? i} index={i} item={item} first={i === 0} h={h} fs={fs} lh={lh} lg={size === "lg"}
+            tabIndex={toolbar ? (i === stop ? 0 : -1) : undefined}
+            onFocusIndex={() => setCur(i)}
+            onSelect={(e) => { if (item.disabled) return; item.onClick && item.onClick(e); onChange && onChange(v); }} />
         );
       })}
     </div>
@@ -45,19 +66,19 @@ function CountBadge({ value, label, lg }) {
   );
 }
 
-function Segment({ item, active, first, h, fs, lh, lg, onSelect }) {
+function Segment({ item, index, first, h, fs, lh, lg, tabIndex, onFocusIndex, onSelect }) {
   const [hover, setHover] = React.useState(false);
   const [focus, setFocus] = React.useState(false);
   const iconOnly = item.iconOnly || (item.icon && !item.label);
   const dot = !!item.dot;
   const dis = !!item.disabled;
-  const lit = !dis && (active || hover);
+  const lit = !dis && hover;
   const pad = iconOnly ? "0.5rem 0.75rem" : item.icon ? "0.5rem 1rem 0.5rem 0.875rem" : "0.5rem 1rem";
   return (
-    <button type="button" aria-pressed={active} disabled={dis}
-      className={`ax-btn-group-item ${active ? "ax-btn-group-item--active" : ""}`}
+    <button type="button" disabled={dis} tabIndex={tabIndex} data-index={index}
+      className="ax-btn-group-item"
       onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)}
-      onFocus={(e) => { let v = true; try { v = e.target.matches(":focus-visible"); } catch (_) {} setFocus(v); }}
+      onFocus={(e) => { onFocusIndex && onFocusIndex(); let v = true; try { v = e.target.matches(":focus-visible"); } catch (_) {} setFocus(v); }}
       onBlur={() => setFocus(false)}
       onClick={onSelect}
       title={iconOnly && item.label ? item.label : undefined}
@@ -66,14 +87,14 @@ function Segment({ item, active, first, h, fs, lh, lg, onSelect }) {
         display: "inline-flex", flexDirection: "row", gap: dot ? "var(--ax-space-2)" : "var(--ax-space-1-5)",
         alignItems: "center", justifyContent: "center", boxSizing: "border-box",
         minHeight: h, padding: pad,
-        background: active || (hover && !dis) ? "rgb(250,250,250)" : "rgb(255,255,255)",
+        background: hover && !dis ? "rgb(250,250,250)" : "rgb(255,255,255)",
         color: dis ? "rgb(113,118,128)" : lit ? "rgb(37,43,55)" : "rgb(65,70,81)",
         border: "none", borderLeft: first ? "none" : "1px solid #D5D7DA",
         fontFamily: "var(--ax-font-base)", fontSize: fs, lineHeight: lh, fontWeight: 600,
         whiteSpace: "nowrap", cursor: dis ? "not-allowed" : "pointer", appearance: "none", outline: "none",
-        position: "relative", zIndex: focus ? 2 : active ? 1 : 0,
+        position: "relative", zIndex: focus ? 2 : 0,
         // Inset ring: the shell clips with overflow hidden, so an outside ring would be cut off.
-        boxShadow: [active && !dis ? "inset 0 -2px 0 0 var(--ax-cyan-700)" : null, focus ? "inset 0 0 0 2px var(--ax-blue-400)" : null].filter(Boolean).join(", ") || "none",
+        boxShadow: focus ? "inset 0 0 0 2px var(--ax-blue-400)" : "none",
         transition: "background .12s ease, color .12s ease",
       }}>
       {dot ? (

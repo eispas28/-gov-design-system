@@ -24,9 +24,6 @@ const H = ["primary", "secondary", "tertiary", "link", "link-gray"];
 const HN = { primary: "Primary", secondary: "Secondary", tertiary: "Tertiary", link: "Link color", "link-gray": "Link gray" };
 const S = ["default", "hover", "focused", "disabled", "loading"];
 function Demo() {
-  const [seg, setSeg] = React.useState("Text 1");
-  const [view, setView] = React.useState("list");
-  const [st, setSt] = React.useState("active");
   return (
     <div className="grid">
       <div className="sec">Button · hierarchy × state (md)</div>
@@ -71,10 +68,10 @@ function Demo() {
 
       <div className="sec">Button group · dropdown</div>
       <div className="row"><span className="label">Group</span>
-        <ButtonGroup items={[{ label: "Text 1" }, { label: "Text 2" }, { label: "Text 3", disabled: true }]} value={seg} onChange={setSeg} />
-        <ButtonGroup items={[{ value: "list", label: "List", icon: I("list-ul") }, { value: "grid", label: "Grid", icon: I("grid") }]} value={view} onChange={setView} />
-        <ButtonGroup items={[{ value: "active", label: "Active", dot: true }, { value: "archived", label: "Archived", dot: true, dotColor: "rgb(164,167,174)" }]} value={st} onChange={setSt} />
-        <ButtonGroup value="b" items={[{ value: "a", label: "Back", icon: I("arrow-left"), iconOnly: true }, { value: "b", label: "Add", icon: I("plus"), iconOnly: true }, { value: "c", label: "Next", icon: I("arrow-right"), iconOnly: true }]} />
+        <ButtonGroup items={[{ label: "Text 1" }, { label: "Text 2" }, { label: "Text 3", disabled: true }]} />
+        <ButtonGroup items={[{ label: "Edit", icon: I("pencil") }, { label: "Duplicate", icon: I("copy") }]} />
+        <ButtonGroup items={[{ label: "Online", dot: true }, { label: "Offline", dot: true, dotColor: "rgb(164,167,174)" }]} />
+        <ButtonGroup toolbar label="Navigate" items={[{ value: "a", label: "Back", icon: I("arrow-left"), iconOnly: true }, { value: "b", label: "Add", icon: I("plus"), iconOnly: true }, { value: "c", label: "Next", icon: I("arrow-right"), iconOnly: true }]} />
       </div>
       <div className="row"><span className="label">Dropdown</span>
         <Dropdown type="button" label="Account" icon={I("person")} header="Account menu" items={[
