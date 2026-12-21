@@ -1,4 +1,4 @@
-Tabs — horizontal tab bar in the six Figma types (underline, button brand, button gray, button white, button minimal, button border), sm and md, optional full width. Breadcrumb and Pagination have their own cards.
+Tabs — horizontal tab bar in five types (underline, button gray, button white, button minimal, button border), sm and md, optional full width. Breadcrumb and Pagination have their own cards.
 
 ```jsx
 <Tabs variant="underline" value={tab} onChange={setTab}

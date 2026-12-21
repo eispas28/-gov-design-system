@@ -412,8 +412,8 @@
   {
    "name": "Tabs",
    "group": "Navigation",
-   "subtitle": "6 types (Figma Horizontal tabs) \u00b7 sm / md \u00b7 full width",
-   "height": 760,
+   "subtitle": "5 types (Figma Horizontal tabs) \u00b7 sm / md \u00b7 full width",
+   "height": 660,
    "page": "site/components/Tabs.html",
    "readme": "components/Tabs/README.md"
   },

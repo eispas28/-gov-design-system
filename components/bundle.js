@@ -6914,8 +6914,8 @@ try { (() => {
  * Tabs — horizontal tab bar transcribed from the Tabs Figma kit
  * ("Horizontal tabs" / "_Tab button base": Type × Size × Full width).
  *
- * type: "underline" | "button-brand" | "button-gray" | "button-white"
- *       | "button-minimal" | "button-border"   ("pill" → button-border)
+ * type: "underline" | "button-gray" | "button-white" | "button-minimal" | "button-border"
+ *       ("pill" → button-border; the removed "button-brand" → button-gray)
  * size: "sm" (2.25rem row, 14/20 type) | "md" (2.75rem row, 16/24 type)
  */
 
@@ -6947,9 +6947,6 @@ const TRACK = {
   underline: {
     gap: "var(--ax-space-3)",
     borderBottom: "1px solid #E9EAEB"
-  },
-  "button-brand": {
-    gap: "var(--ax-space-1)"
   },
   "button-gray": {
     gap: "var(--ax-space-1)"
@@ -7037,12 +7034,6 @@ function buttonSkin(type, size, active, hover) {
         borderBottom: `2px solid ${active ? T.bar : "transparent"}`,
         color: active ? T.brand : hover ? T.textActive : T.text
       };
-    case "button-brand":
-      return {
-        ...base,
-        background: active ? selFill : hover ? T.fill : "transparent",
-        color: active || hover ? T.textActive : T.text
-      };
     case "button-gray":
       return {
         ...base,
@@ -7082,7 +7073,7 @@ function Tab({
   const [hover, setHover] = React.useState(false);
   const s = SIZE[size];
   const skin = buttonSkin(type, size, active, hover);
-  const brandBadge = active && (type === "underline" || type === "button-brand");
+  const brandBadge = active && type === "underline";
   return /*#__PURE__*/React.createElement("button", {
     type: "button",
     role: "tab",
@@ -7162,7 +7153,8 @@ function Tabs({
   className = "",
   style = {}
 }) {
-  const t = type || (variant === "pill" ? "button-border" : variant);
+  const t0 = type || (variant === "pill" ? "button-border" : variant);
+  const t = t0 === "button-brand" ? "button-gray" : t0;
   const track = TRACK[t] || TRACK["button-gray"];
   return /*#__PURE__*/React.createElement("div", {
     className: `ax-tabs ax-tabs--${t} ${className}`,

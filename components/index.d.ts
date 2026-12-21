@@ -898,7 +898,7 @@ export interface TabsProps {
   value?: string;
   onChange?: (value: string) => void;
   /** Kit Type axis. */
-  type?: "underline" | "button-brand" | "button-gray" | "button-white" | "button-minimal" | "button-border";
+  type?: "underline" | "button-gray" | "button-white" | "button-minimal" | "button-border";
   /** Legacy alias: "pill" maps to "button-border". */
   variant?: "underline" | "pill";
   size?: "sm" | "md";

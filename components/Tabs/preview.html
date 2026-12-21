@@ -1,4 +1,4 @@
-<!-- @dsCard group="Navigation" height=760 subtitle="6 types (Figma Horizontal tabs) · sm / md · full width" -->
+<!-- @dsCard group="Navigation" height=660 subtitle="5 types (Figma Horizontal tabs) · sm / md · full width" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -23,7 +23,7 @@
   const { Tabs } = window.ApostilleXpressDesignSystem_141fbe;
   const I = (n) => <i className={"bi bi-" + n} />;
   function Demo() {
-    const TYPES = ["underline", "button-brand", "button-gray", "button-white", "button-minimal", "button-border"];
+    const TYPES = ["underline", "button-gray", "button-white", "button-minimal", "button-border"];
     const items = [{ label: "Overview", value: "o" }, { label: "Documents", value: "d", badge: 3 }, { label: "History", value: "h" }];
     function Row({ type }) {
       const [v, setV] = React.useState("o");
