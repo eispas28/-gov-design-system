@@ -23,23 +23,14 @@
   const I = (n) => <i className={"bi bi-" + n} />;
   function Demo() {
     const [st, setSt] = React.useState("pending");
-    const [per, setPer] = React.useState("w");
+    const [per, setPer] = React.useState("30d");
     const [f, setF] = React.useState("all");
     return (
       <div className="col">
+        <ButtonGroup label="Filter orders by status" value={st} onChange={setSt} items={[{value:"all",label:"All",badge:48},{value:"pending",label:"Pending",badge:12,badgeLabel:"12 orders"},{value:"issued",label:"Issued",badge:36,badgeLabel:"36 orders"},{value:"rejected",label:"Rejected",badge:2,badgeLabel:"2 orders"}]} />
         <div className="row">
-          <ButtonGroup label="Order actions" items={[{label:"Edit",icon:I("pencil")},{label:"Duplicate",icon:I("copy")},{label:"Delete",icon:I("trash")}]} />
-          <ButtonGroup size="sm" items={[{label:"Text 1"},{label:"Text 2"},{label:"Text 3",disabled:true}]} />
-        </div>
-        <div className="row">
-          <ButtonGroup label="Order activity" items={[{label:"Comments",badge:12,badgeLabel:"12 comments"},{label:"Files",badge:3,badgeLabel:"3 files"},{label:"History"}]} />
-          <ButtonGroup toolbar label="Pages" items={[{label:"Back",icon:I("arrow-left"),iconOnly:true},{label:"Add",icon:I("plus"),iconOnly:true},{label:"Next",icon:I("arrow-right"),iconOnly:true}]} />
-          <ButtonGroup size="lg" items={[{label:"Online",dot:true},{label:"Offline",dot:true,dotColor:"rgb(164,167,174)"}]} />
-        </div>
-        <div className="lbl">Select mode · one option stays active</div>
-        <div className="row">
-          <ButtonGroup label="Filter orders by status" value={st} onChange={setSt} items={[{value:"all",label:"All",badge:48},{value:"pending",label:"Pending",badge:12,badgeLabel:"12 orders"},{value:"issued",label:"Issued",badge:36,badgeLabel:"36 orders"},{value:"rejected",label:"Rejected",badge:2,badgeLabel:"2 orders"}]} />
-          <ButtonGroup size="sm" label="Period" value={per} onChange={setPer} items={[{value:"d",label:"Day"},{value:"w",label:"Week"},{value:"m",label:"Month"},{value:"y",label:"Year",disabled:true}]} />
+          <ButtonGroup label="Period" value={per} onChange={setPer} items={[{value:"12m",label:"12 months"},{value:"30d",label:"30 days"},{value:"7d",label:"7 days"},{value:"24h",label:"24 hours"}]} />
+          <ButtonGroup size="sm" label="View" value="list" items={[{value:"list",label:"List"},{value:"grid",label:"Grid"},{value:"map",label:"Map",disabled:true}]} />
         </div>
         <ButtonGroup fullWidth label="Filter orders by status (full width)" value={f} onChange={setF} items={[{value:"all",label:"All"},{value:"pending",label:"Pending"},{value:"issued",label:"Issued"},{value:"rejected",label:"Rejected"}]} />
       </div>

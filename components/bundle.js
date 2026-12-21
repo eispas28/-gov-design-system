@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"ApostilleXpressDesignSystem_141fbe","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"ButtonSpinner","sourcePath":"components/buttons/Button.jsx"},{"name":"Button","sourcePath":"components/buttons/Button.jsx"},{"name":"ButtonGroup","sourcePath":"components/buttons/ButtonGroup.jsx"},{"name":"CloseButton","sourcePath":"components/buttons/CloseButton.jsx"},{"name":"IconButton","sourcePath":"components/buttons/IconButton.jsx"},{"name":"UtilityButton","sourcePath":"components/buttons/UtilityButton.jsx"},{"name":"PaymentMethod","sourcePath":"components/commerce/PaymentMethod.jsx"},{"name":"Accordion","sourcePath":"components/data-display/Accordion.jsx"},{"name":"Avatar","sourcePath":"components/data-display/Avatar.jsx"},{"name":"AvatarGroup","sourcePath":"components/data-display/Avatar.jsx"},{"name":"Card","sourcePath":"components/data-display/Card.jsx"},{"name":"CardHeader","sourcePath":"components/data-display/Card.jsx"},{"name":"CardBody","sourcePath":"components/data-display/Card.jsx"},{"name":"CardFooter","sourcePath":"components/data-display/Card.jsx"},{"name":"Carousel","sourcePath":"components/data-display/Carousel.jsx"},{"name":"EmptyState","sourcePath":"components/data-display/EmptyState.jsx"},{"name":"ListGroup","sourcePath":"components/data-display/ListGroup.jsx"},{"name":"ListItem","sourcePath":"components/data-display/ListGroup.jsx"},{"name":"Skeleton","sourcePath":"components/data-display/Skeleton.jsx"},{"name":"Table","sourcePath":"components/data-display/Table.jsx"},{"name":"TableLead","sourcePath":"components/data-display/Table.jsx"},{"name":"TableTrend","sourcePath":"components/data-display/Table.jsx"},{"name":"TableActions","sourcePath":"components/data-display/Table.jsx"},{"name":"TableSelectionBar","sourcePath":"components/data-display/Table.jsx"},{"name":"TablePagination","sourcePath":"components/data-display/Table.jsx"},{"name":"Alert","sourcePath":"components/feedback/Alert.jsx"},{"name":"Badge","sourcePath":"components/feedback/Badge.jsx"},{"name":"BadgeGroup","sourcePath":"components/feedback/Badge.jsx"},{"name":"Tag","sourcePath":"components/feedback/Badge.jsx"},{"name":"NotificationItem","sourcePath":"components/feedback/NotificationItem.jsx"},{"name":"Spinner","sourcePath":"components/feedback/Spinner.jsx"},{"name":"ProgressBar","sourcePath":"components/feedback/Spinner.jsx"},{"name":"Stepper","sourcePath":"components/feedback/Stepper.jsx"},{"name":"Toast","sourcePath":"components/feedback/Toast.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Datepicker","sourcePath":"components/forms/Datepicker.jsx"},{"name":"FileUpload","sourcePath":"components/forms/FileUpload.jsx"},{"name":"FormField","sourcePath":"components/forms/FormField.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Textarea","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"RadioGroup","sourcePath":"components/forms/Radio.jsx"},{"name":"RadioGroupItem","sourcePath":"components/forms/RadioGroupItem.jsx"},{"name":"RadioGroupItemGroup","sourcePath":"components/forms/RadioGroupItem.jsx"},{"name":"SearchBox","sourcePath":"components/forms/SearchBox.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Divider","sourcePath":"components/layout/Divider.jsx"},{"name":"FeaturedIcon","sourcePath":"components/layout/FeaturedIcon.jsx"},{"name":"Breadcrumb","sourcePath":"components/navigation/Breadcrumb.jsx"},{"name":"Navbar","sourcePath":"components/navigation/Navbar.jsx"},{"name":"Pagination","sourcePath":"components/navigation/Pagination.jsx"},{"name":"SideNav","sourcePath":"components/navigation/SideNav.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"},{"name":"Drawer","sourcePath":"components/overlays/Drawer.jsx"},{"name":"Dropdown","sourcePath":"components/overlays/Dropdown.jsx"},{"name":"Modal","sourcePath":"components/overlays/Modal.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"00a0b647f42e","components/buttons/Button.jsx":"96d01eead081","components/buttons/ButtonGroup.jsx":"ab626b0dabf7","components/buttons/CloseButton.jsx":"6fb21764f4e9","components/buttons/IconButton.jsx":"5ae585e1d11a","components/buttons/UtilityButton.jsx":"79d42bdca766","components/commerce/PaymentMethod.jsx":"ae8193d7e520","components/data-display/Accordion.jsx":"e15845a4527f","components/data-display/Avatar.jsx":"69cde3b77b99","components/data-display/Card.jsx":"2863261690c8","components/data-display/Carousel.jsx":"b73c2634edf4","components/data-display/EmptyState.jsx":"9682b9cb361a","components/data-display/ListGroup.jsx":"40206742060d","components/data-display/Skeleton.jsx":"f005a3f722c1","components/data-display/Table.jsx":"0f67223e715a","components/feedback/Alert.jsx":"a03fde731cad","components/feedback/Badge.jsx":"adddaa54fc39","components/feedback/NotificationItem.jsx":"b0069cc354e5","components/feedback/Spinner.jsx":"9bb46a4b204c","components/feedback/Stepper.jsx":"0fc2cd4b3859","components/feedback/Toast.jsx":"61f07d174593","components/feedback/Tooltip.jsx":"659c5e08dd77","components/forms/Checkbox.jsx":"3d54479527bf","components/forms/Datepicker.jsx":"1c893bef8def","components/forms/FileUpload.jsx":"ec06acab905a","components/forms/FormField.jsx":"ddfe010846ca","components/forms/Input.jsx":"36139fef9ff0","components/forms/Radio.jsx":"ed5342af2a0b","components/forms/RadioGroupItem.jsx":"6a6c2a0f652e","components/forms/SearchBox.jsx":"b259b1ca01e3","components/forms/Select.jsx":"18740aaf87bf","components/forms/Switch.jsx":"2adc3a0371e0","components/layout/Divider.jsx":"00cf0ad2e023","components/layout/FeaturedIcon.jsx":"fb1af16eebb7","components/navigation/Breadcrumb.jsx":"6ce1efc1e15c","components/navigation/Navbar.jsx":"8f42236ed6e2","components/navigation/Pagination.jsx":"e9239029b7c7","components/navigation/SideNav.jsx":"c56185c68f5b","components/navigation/Tabs.jsx":"a2527ac2080c","components/overlays/Drawer.jsx":"87db0c7be836","components/overlays/Dropdown.jsx":"226548756417","components/overlays/Modal.jsx":"214ac916a141","ui_kits/competent-authority-portal/InfoCard.jsx":"9dd8c6d27735","ui_kits/competent-authority-portal/OrderDetail.jsx":"3a1d1923e4e1","ui_kits/competent-authority-portal/OrderList.jsx":"614cba855536","ui_kits/competent-authority-portal/PortalSidebar.jsx":"a2c8c8e63768","ui_kits/competent-authority-portal/PortalTopBar.jsx":"ffb8cc606fe9"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"ApostilleXpressDesignSystem_141fbe","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"ButtonSpinner","sourcePath":"components/buttons/Button.jsx"},{"name":"Button","sourcePath":"components/buttons/Button.jsx"},{"name":"ButtonGroup","sourcePath":"components/buttons/ButtonGroup.jsx"},{"name":"CloseButton","sourcePath":"components/buttons/CloseButton.jsx"},{"name":"IconButton","sourcePath":"components/buttons/IconButton.jsx"},{"name":"UtilityButton","sourcePath":"components/buttons/UtilityButton.jsx"},{"name":"PaymentMethod","sourcePath":"components/commerce/PaymentMethod.jsx"},{"name":"Accordion","sourcePath":"components/data-display/Accordion.jsx"},{"name":"Avatar","sourcePath":"components/data-display/Avatar.jsx"},{"name":"AvatarGroup","sourcePath":"components/data-display/Avatar.jsx"},{"name":"Card","sourcePath":"components/data-display/Card.jsx"},{"name":"CardHeader","sourcePath":"components/data-display/Card.jsx"},{"name":"CardBody","sourcePath":"components/data-display/Card.jsx"},{"name":"CardFooter","sourcePath":"components/data-display/Card.jsx"},{"name":"Carousel","sourcePath":"components/data-display/Carousel.jsx"},{"name":"EmptyState","sourcePath":"components/data-display/EmptyState.jsx"},{"name":"ListGroup","sourcePath":"components/data-display/ListGroup.jsx"},{"name":"ListItem","sourcePath":"components/data-display/ListGroup.jsx"},{"name":"Skeleton","sourcePath":"components/data-display/Skeleton.jsx"},{"name":"Table","sourcePath":"components/data-display/Table.jsx"},{"name":"TableLead","sourcePath":"components/data-display/Table.jsx"},{"name":"TableTrend","sourcePath":"components/data-display/Table.jsx"},{"name":"TableActions","sourcePath":"components/data-display/Table.jsx"},{"name":"TableSelectionBar","sourcePath":"components/data-display/Table.jsx"},{"name":"TablePagination","sourcePath":"components/data-display/Table.jsx"},{"name":"Alert","sourcePath":"components/feedback/Alert.jsx"},{"name":"Badge","sourcePath":"components/feedback/Badge.jsx"},{"name":"BadgeGroup","sourcePath":"components/feedback/Badge.jsx"},{"name":"Tag","sourcePath":"components/feedback/Badge.jsx"},{"name":"NotificationItem","sourcePath":"components/feedback/NotificationItem.jsx"},{"name":"Spinner","sourcePath":"components/feedback/Spinner.jsx"},{"name":"ProgressBar","sourcePath":"components/feedback/Spinner.jsx"},{"name":"Stepper","sourcePath":"components/feedback/Stepper.jsx"},{"name":"Toast","sourcePath":"components/feedback/Toast.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Datepicker","sourcePath":"components/forms/Datepicker.jsx"},{"name":"FileUpload","sourcePath":"components/forms/FileUpload.jsx"},{"name":"FormField","sourcePath":"components/forms/FormField.jsx"},{"name":"NumberStepper","sourcePath":"components/forms/NumberStepper.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Textarea","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"RadioGroup","sourcePath":"components/forms/Radio.jsx"},{"name":"RadioGroupItem","sourcePath":"components/forms/RadioGroupItem.jsx"},{"name":"RadioGroupItemGroup","sourcePath":"components/forms/RadioGroupItem.jsx"},{"name":"SearchBox","sourcePath":"components/forms/SearchBox.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Divider","sourcePath":"components/layout/Divider.jsx"},{"name":"FeaturedIcon","sourcePath":"components/layout/FeaturedIcon.jsx"},{"name":"Breadcrumb","sourcePath":"components/navigation/Breadcrumb.jsx"},{"name":"Navbar","sourcePath":"components/navigation/Navbar.jsx"},{"name":"Pagination","sourcePath":"components/navigation/Pagination.jsx"},{"name":"SideNav","sourcePath":"components/navigation/SideNav.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"},{"name":"Drawer","sourcePath":"components/overlays/Drawer.jsx"},{"name":"Dropdown","sourcePath":"components/overlays/Dropdown.jsx"},{"name":"Modal","sourcePath":"components/overlays/Modal.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"00a0b647f42e","components/buttons/Button.jsx":"96d01eead081","components/buttons/ButtonGroup.jsx":"ab626b0dabf7","components/buttons/CloseButton.jsx":"6fb21764f4e9","components/buttons/IconButton.jsx":"5ae585e1d11a","components/buttons/UtilityButton.jsx":"79d42bdca766","components/commerce/PaymentMethod.jsx":"ae8193d7e520","components/data-display/Accordion.jsx":"e15845a4527f","components/data-display/Avatar.jsx":"69cde3b77b99","components/data-display/Card.jsx":"2863261690c8","components/data-display/Carousel.jsx":"b73c2634edf4","components/data-display/EmptyState.jsx":"9682b9cb361a","components/data-display/ListGroup.jsx":"40206742060d","components/data-display/Skeleton.jsx":"f005a3f722c1","components/data-display/Table.jsx":"0f67223e715a","components/feedback/Alert.jsx":"a03fde731cad","components/feedback/Badge.jsx":"adddaa54fc39","components/feedback/NotificationItem.jsx":"b0069cc354e5","components/feedback/Spinner.jsx":"9bb46a4b204c","components/feedback/Stepper.jsx":"0fc2cd4b3859","components/feedback/Toast.jsx":"61f07d174593","components/feedback/Tooltip.jsx":"659c5e08dd77","components/forms/Checkbox.jsx":"3d54479527bf","components/forms/Datepicker.jsx":"1c893bef8def","components/forms/FileUpload.jsx":"ec06acab905a","components/forms/FormField.jsx":"ddfe010846ca","components/forms/Input.jsx":"36139fef9ff0","components/forms/Radio.jsx":"ed5342af2a0b","components/forms/RadioGroupItem.jsx":"6a6c2a0f652e","components/forms/SearchBox.jsx":"b259b1ca01e3","components/forms/Select.jsx":"18740aaf87bf","components/forms/Switch.jsx":"2adc3a0371e0","components/layout/Divider.jsx":"00cf0ad2e023","components/layout/FeaturedIcon.jsx":"fb1af16eebb7","components/navigation/Breadcrumb.jsx":"6ce1efc1e15c","components/navigation/Navbar.jsx":"8f42236ed6e2","components/navigation/Pagination.jsx":"e9239029b7c7","components/navigation/SideNav.jsx":"c56185c68f5b","components/navigation/Tabs.jsx":"a2527ac2080c","components/overlays/Drawer.jsx":"87db0c7be836","components/overlays/Dropdown.jsx":"226548756417","components/overlays/Modal.jsx":"214ac916a141","ui_kits/competent-authority-portal/InfoCard.jsx":"9dd8c6d27735","ui_kits/competent-authority-portal/OrderDetail.jsx":"3a1d1923e4e1","ui_kits/competent-authority-portal/OrderList.jsx":"614cba855536","ui_kits/competent-authority-portal/PortalSidebar.jsx":"a2c8c8e63768","ui_kits/competent-authority-portal/PortalTopBar.jsx":"ffb8cc606fe9"},"inlinedExternals":[],"unexposedExports":[]} */
 
 (() => {
 
@@ -4606,6 +4606,233 @@ function FormField({
 Object.assign(__ds_scope, { FormField });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/forms/FormField.jsx", error: String((e && e.message) || e) }); }
 
+// components/forms/NumberStepper.jsx
+try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+/**
+ * NumberStepper — minus button, a number field you can type in, plus button (e.g. number of copies).
+ * Joined like ButtonGroup, but it is a form field, so the outer border is the input border
+ * (--ax-border-input #8D949B, 3.07:1) and FormField can wrap it for label / hint / error.
+ *
+ * Accessibility: the field is a native text input with inputMode="numeric" and role="spinbutton"
+ * (aria-valuenow / -valuemin / -valuemax); ArrowUp/ArrowDown step, PageUp/PageDown step x10,
+ * Home/End jump to min/max. The buttons are named "Decrease {label}" / "Increase {label}" and are
+ * disabled at min / max. Values typed out of range are clamped on blur.
+ */
+const SIZES = {
+  sm: {
+    h: 36,
+    fs: 14,
+    w: 56
+  },
+  md: {
+    h: 40,
+    fs: 16,
+    w: 64
+  },
+  lg: {
+    h: 44,
+    fs: 16,
+    w: 72
+  }
+};
+const Minus = () => /*#__PURE__*/React.createElement("svg", {
+  width: "20",
+  height: "20",
+  viewBox: "0 0 20 20",
+  fill: "none",
+  "aria-hidden": "true"
+}, /*#__PURE__*/React.createElement("path", {
+  d: "M4.167 10h11.666",
+  stroke: "currentColor",
+  strokeWidth: "1.67",
+  strokeLinecap: "round"
+}));
+const Plus = () => /*#__PURE__*/React.createElement("svg", {
+  width: "20",
+  height: "20",
+  viewBox: "0 0 20 20",
+  fill: "none",
+  "aria-hidden": "true"
+}, /*#__PURE__*/React.createElement("path", {
+  d: "M10 4.167v11.666M4.167 10h11.666",
+  stroke: "currentColor",
+  strokeWidth: "1.67",
+  strokeLinecap: "round"
+}));
+function StepButton({
+  label,
+  disabled,
+  onClick,
+  children,
+  h,
+  side
+}) {
+  const [hover, setHover] = React.useState(false);
+  const [focus, setFocus] = React.useState(false);
+  return /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    "aria-label": label,
+    title: label,
+    disabled: disabled,
+    tabIndex: -1,
+    onMouseEnter: () => setHover(true),
+    onMouseLeave: () => setHover(false),
+    onFocus: e => {
+      let v = true;
+      try {
+        v = e.target.matches(":focus-visible");
+      } catch (_) {}
+      setFocus(v);
+    },
+    onBlur: () => setFocus(false),
+    onClick: onClick,
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      justifyContent: "center",
+      width: h,
+      minHeight: h,
+      padding: 0,
+      border: "none",
+      [side === "left" ? "borderRight" : "borderLeft"]: "1px solid var(--ax-border-input)",
+      background: disabled ? "var(--ax-gray-100)" : hover ? "#F8F9FA" : "#FFFFFF",
+      color: disabled ? "#ADB5BD" : hover ? "#212529" : "#495057",
+      cursor: disabled ? "not-allowed" : "pointer",
+      appearance: "none",
+      outline: "none",
+      boxShadow: focus ? "inset 0 0 0 2px var(--ax-blue-400)" : "none"
+    }
+  }, children);
+}
+function NumberStepper({
+  value,
+  defaultValue = 1,
+  onChange,
+  min = 0,
+  max = Infinity,
+  step = 1,
+  label = "quantity",
+  size = "md",
+  disabled = false,
+  invalid = false,
+  id,
+  className = "",
+  style = {},
+  ...props
+}) {
+  const s = SIZES[size] || SIZES.md;
+  const controlled = value !== undefined;
+  const [inner, setInner] = React.useState(defaultValue);
+  const cur = controlled ? value : inner;
+  const [text, setText] = React.useState(String(cur ?? ""));
+  React.useEffect(() => {
+    setText(String(cur ?? ""));
+  }, [cur]);
+  const [focus, setFocus] = React.useState(false);
+  const clamp = n => Math.min(max, Math.max(min, n));
+  const set = n => {
+    const v = clamp(n);
+    if (!controlled) setInner(v);
+    onChange && onChange(v);
+    setText(String(v));
+  };
+  const num = Number(cur) || 0;
+  const onKeyDown = e => {
+    const k = {
+      ArrowUp: step,
+      ArrowDown: -step,
+      PageUp: step * 10,
+      PageDown: -step * 10
+    }[e.key];
+    if (k != null) {
+      e.preventDefault();
+      set(num + k);
+      return;
+    }
+    if (e.key === "Home" && Number.isFinite(min)) {
+      e.preventDefault();
+      set(min);
+    }
+    if (e.key === "End" && Number.isFinite(max)) {
+      e.preventDefault();
+      set(max);
+    }
+  };
+  return /*#__PURE__*/React.createElement("div", {
+    className: `ax-stepper ${className}`,
+    style: {
+      display: "inline-flex",
+      alignItems: "stretch",
+      alignSelf: "flex-start",
+      height: s.h,
+      boxSizing: "border-box",
+      borderRadius: "var(--ax-radius-md)",
+      overflow: "hidden",
+      background: "#FFFFFF",
+      border: `1px solid ${invalid ? "var(--ax-border-error)" : "var(--ax-border-input)"}`,
+      boxShadow: focus ? invalid ? "var(--ax-ring-error)" : "var(--ax-focus-ring)" : "0px 1px 2px 0px rgba(10,13,18,0.05)",
+      opacity: disabled ? 0.6 : 1,
+      ...style
+    }
+  }, /*#__PURE__*/React.createElement(StepButton, {
+    side: "left",
+    h: s.h - 2,
+    label: `Decrease ${label}`,
+    disabled: disabled || num <= min,
+    onClick: () => set(num - step)
+  }, /*#__PURE__*/React.createElement(Minus, null)), /*#__PURE__*/React.createElement("input", _extends({
+    id: id,
+    type: "text",
+    inputMode: "numeric",
+    role: "spinbutton",
+    disabled: disabled,
+    "aria-label": id ? undefined : label,
+    "aria-valuenow": num,
+    "aria-valuemin": Number.isFinite(min) ? min : undefined,
+    "aria-valuemax": Number.isFinite(max) ? max : undefined,
+    "aria-invalid": invalid || undefined,
+    value: text,
+    onChange: e => {
+      const t = e.target.value.replace(/[^\d-]/g, "");
+      setText(t);
+      if (t !== "" && t !== "-" && !isNaN(Number(t))) {
+        const v = Number(t);
+        if (!controlled) setInner(v);
+        onChange && onChange(v);
+      }
+    },
+    onBlur: () => {
+      setFocus(false);
+      set(text === "" || isNaN(Number(text)) ? Number.isFinite(min) ? min : 0 : Number(text));
+    },
+    onFocus: () => setFocus(true),
+    onKeyDown: onKeyDown,
+    style: {
+      width: s.w,
+      border: "none",
+      outline: "none",
+      textAlign: "center",
+      padding: 0,
+      margin: 0,
+      fontFamily: "var(--ax-font-base)",
+      fontSize: s.fs,
+      fontWeight: 500,
+      color: "var(--ax-text-primary)",
+      background: "transparent",
+      MozAppearance: "textfield"
+    }
+  }, props)), /*#__PURE__*/React.createElement(StepButton, {
+    side: "right",
+    h: s.h - 2,
+    label: `Increase ${label}`,
+    disabled: disabled || num >= max,
+    onClick: () => set(num + step)
+  }, /*#__PURE__*/React.createElement(Plus, null)));
+}
+Object.assign(__ds_scope, { NumberStepper });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/forms/NumberStepper.jsx", error: String((e && e.message) || e) }); }
+
 // components/forms/Input.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
@@ -8646,6 +8873,8 @@ __ds_ns.Datepicker = __ds_scope.Datepicker;
 __ds_ns.FileUpload = __ds_scope.FileUpload;
 
 __ds_ns.FormField = __ds_scope.FormField;
+
+__ds_ns.NumberStepper = __ds_scope.NumberStepper;
 
 __ds_ns.Input = __ds_scope.Input;
 

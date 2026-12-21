@@ -68,8 +68,8 @@
   {
    "name": "ButtonGroup",
    "group": "Buttons",
-   "subtitle": "Actions (no selected state) \u00b7 select mode with a grey, bold active item \u00b7 counts \u00b7 sizes",
-   "height": 360,
+   "subtitle": "Pick one option that stays active \u00b7 counts \u00b7 sizes \u00b7 full width",
+   "height": 240,
    "page": "site/components/ButtonGroup.html",
    "readme": "components/ButtonGroup/README.md"
   },
@@ -272,6 +272,14 @@
    "height": 200,
    "page": "site/components/NotificationItem.html",
    "readme": "components/NotificationItem/README.md"
+  },
+  {
+   "name": "NumberStepper",
+   "group": "Forms",
+   "subtitle": "Minus \u00b7 typed number \u00b7 plus \u00b7 min / max \u00b7 sizes \u00b7 with FormField",
+   "height": 200,
+   "page": "site/components/NumberStepper.html",
+   "readme": "components/NumberStepper/README.md"
   },
   {
    "name": "OrxBrand",

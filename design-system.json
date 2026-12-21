@@ -776,8 +776,8 @@
   "title": "ApostilleXpress Design System",
   "lastChange": {
     "by": "Elena",
-    "at": "2026-12-21T16:40:00Z",
+    "at": "2026-12-21T16:46:00Z",
     "via": "Claude (chat)",
-    "note": "ButtonGroup has two modes: actions (no value) and select (value + onChange) for filters like order status. Active item: light grey #E9ECEF fill + bold #212529 text. SegmentedControl merged into ButtonGroup and removed; Table filter bar uses ButtonGroup select mode."
+    "note": "ButtonGroup page trimmed to the filter (select) examples. New NumberStepper (minus, typed number, plus; min/max; spinbutton keyboard) under Forms."
   }
 }

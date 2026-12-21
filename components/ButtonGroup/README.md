@@ -19,13 +19,6 @@ ButtonGroup — connected buttons (Buttons.fig "_Button group base") in two mode
 `badge` adds a count after the label, in the Tabs badge style (#FAFAFA, #E9EAEB ring, #414651 text, 9.9:1).
 
 ```jsx
-<ButtonGroup label="Order actions" items={[
-  {label:"Edit", icon:I("pencil"), onClick:edit},
-  {label:"Duplicate", icon:I("copy"), onClick:dup},
-  {label:"Comments", badge:12, badgeLabel:"12 comments", onClick:openComments}]} />
-<ButtonGroup toolbar label="Pages" items={[{label:"Back",icon:I("arrow-left"),iconOnly:true},{label:"Next",icon:I("arrow-right"),iconOnly:true}]} />
-
-// Select mode: order-status filter
 <ButtonGroup label="Filter orders by status" value={status} onChange={setStatus} items={[
   {value:"all", label:"All", badge:48},
   {value:"pending", label:"Pending", badge:12, badgeLabel:"12 orders"},
