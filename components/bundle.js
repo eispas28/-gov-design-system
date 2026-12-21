@@ -486,7 +486,7 @@ try { (() => {
  * ButtonGroup — Buttons.fig "_Button group base" (Current × Icon False|Leading|Only|Dot × State).
  * Segments: min-height 40, 1px rgb(213,215,218) dividers, Roboto 14/20 semibold, gap 6 (dot: 8),
  * padding 8/16 (leading icon 8/16/8/14, icon-only 8/12). Current & hover: bg #FAFAFA, text #252B37.
- * Shell: radius 8, 1px --ax-border-button (#848B92, 3:1 like the secondary button; Figma's #D5D7DA is 1.4:1)
+ * Shell: radius 8, 1px --ax-border-input (#8D949B, 3.07:1 on white; Figma #D5D7DA is 1.4:1)
  * outer border and dividers, shadow-xs.
  */
 function ButtonGroup({
@@ -510,7 +510,7 @@ function ButtonGroup({
       borderRadius: "var(--ax-radius-md)",
       overflow: "hidden",
       isolation: "isolate",
-      border: "1px solid var(--ax-border-button)",
+      border: "1px solid var(--ax-border-input)",
       boxShadow: "0px 1px 2px 0px rgba(10,13,18,0.05)",
       ...style
     }
@@ -574,7 +574,7 @@ function Segment({
       background: active || hover && !dis ? "rgb(250,250,250)" : "rgb(255,255,255)",
       color: dis ? "rgb(113,118,128)" : lit ? "rgb(37,43,55)" : "rgb(65,70,81)",
       border: "none",
-      borderLeft: first ? "none" : "1px solid var(--ax-border-button)",
+      borderLeft: first ? "none" : "1px solid var(--ax-border-input)",
       fontFamily: "var(--ax-font-base)",
       fontSize: fs,
       lineHeight: lh,

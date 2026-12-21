@@ -4,7 +4,7 @@ import React from "react";
  * ButtonGroup — Buttons.fig "_Button group base" (Current × Icon False|Leading|Only|Dot × State).
  * Segments: min-height 40, 1px rgb(213,215,218) dividers, Roboto 14/20 semibold, gap 6 (dot: 8),
  * padding 8/16 (leading icon 8/16/8/14, icon-only 8/12). Current & hover: bg #FAFAFA, text #252B37.
- * Shell: radius 8, 1px --ax-border-button (#848B92, 3:1 like the secondary button; Figma's #D5D7DA is 1.4:1)
+ * Shell: radius 8, 1px --ax-border-input (#8D949B, 3.07:1 on white; Figma #D5D7DA is 1.4:1)
  * outer border and dividers, shadow-xs.
  */
 export function ButtonGroup({ items = [], value, onChange, size = "md", className = "", style = {} }) {
@@ -15,7 +15,7 @@ export function ButtonGroup({ items = [], value, onChange, size = "md", classNam
     <div className={`ax-btn-group ${className}`} role="group" style={{
       display: "inline-flex", flexDirection: "row", alignItems: "stretch",
       borderRadius: "var(--ax-radius-md)", overflow: "hidden", isolation: "isolate",
-      border: "1px solid var(--ax-border-button)", boxShadow: "0px 1px 2px 0px rgba(10,13,18,0.05)",
+      border: "1px solid var(--ax-border-input)", boxShadow: "0px 1px 2px 0px rgba(10,13,18,0.05)",
       ...style,
     }}>
       {items.map((item, i) => {
@@ -52,7 +52,7 @@ function Segment({ item, active, first, h, fs, lh, onSelect }) {
         minHeight: h, padding: pad,
         background: active || (hover && !dis) ? "rgb(250,250,250)" : "rgb(255,255,255)",
         color: dis ? "rgb(113,118,128)" : lit ? "rgb(37,43,55)" : "rgb(65,70,81)",
-        border: "none", borderLeft: first ? "none" : "1px solid var(--ax-border-button)",
+        border: "none", borderLeft: first ? "none" : "1px solid var(--ax-border-input)",
         fontFamily: "var(--ax-font-base)", fontSize: fs, lineHeight: lh, fontWeight: 600,
         whiteSpace: "nowrap", cursor: dis ? "not-allowed" : "pointer", appearance: "none", outline: "none",
         position: "relative", zIndex: focus ? 2 : active ? 1 : 0,

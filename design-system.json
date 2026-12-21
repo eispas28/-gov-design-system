@@ -776,8 +776,8 @@
   "title": "ApostilleXpress Design System",
   "lastChange": {
     "by": "Elena",
-    "at": "2026-12-21T15:33:00Z",
+    "at": "2026-12-21T15:34:00Z",
     "via": "Claude (chat)",
-    "note": "ButtonGroup: visible 1px border and dividers in --ax-border-button (#848B92, 3:1); focus ring drawn inside the segment so the group's rounded edge no longer clips it."
+    "note": "ButtonGroup border and dividers lightened to --ax-border-input (#8D949B, 3.07:1 on white)."
   }
 }
