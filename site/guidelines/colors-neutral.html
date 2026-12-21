@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../../components/bundle.css">
+<script src="../../components/lib/react.production.min.js"></script>
+<script src="../../components/lib/react-dom.production.min.js"></script>
+<script src="../../components/bundle.js"></script>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css?v=rem1" />
+<style>
+  body { margin: 0; padding: var(--ax-space-5); background: var(--ax-surface-card); font-family: var(--ax-font-base); }
+  .ramp { display: flex; border-radius: var(--ax-radius-md); overflow: hidden; border: 1px solid var(--ax-border-subtle); }
+  .step { flex: 1; height: 4rem; display: flex; align-items: flex-end; justify-content: center; padding-bottom: var(--ax-space-1-5); font-size: 0.625rem; font-weight: 600; }
+  .labels { display: flex; margin-top: var(--ax-space-1-5); }
+  .labels span { flex: 1; text-align: center; font-size: 0.625rem; color: var(--ax-text-tertiary); font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+  <div class="ramp">
+    <div class="step" style="background:var(--ax-white);color:var(--ax-gray-500);border-right:1px solid var(--ax-border-subtle)">0</div>
+    <div class="step" style="background:var(--ax-gray-50);color:var(--ax-gray-600)">50</div>
+    <div class="step" style="background:var(--ax-gray-100);color:var(--ax-gray-600)">100</div>
+    <div class="step" style="background:var(--ax-gray-200);color:var(--ax-gray-700)">200</div>
+    <div class="step" style="background:var(--ax-gray-300);color:var(--ax-gray-700)">300</div>
+    <div class="step" style="background:var(--ax-gray-400);color:var(--ax-gray-800)">400</div>
+    <div class="step" style="background:var(--ax-gray-500);color:#fff">500</div>
+    <div class="step" style="background:var(--ax-gray-600);color:#fff">600</div>
+    <div class="step" style="background:var(--ax-gray-700);color:#fff">700</div>
+    <div class="step" style="background:var(--ax-gray-800);color:#fff">800</div>
+    <div class="step" style="background:var(--ax-gray-900);color:#fff">900</div>
+  </div>
+  <div class="labels">
+    <span>#fff</span><span>fefefe</span><span>f8f9fa</span><span>e9ecef</span><span>dee2e6</span><span>ced4da</span><span>adb5bd</span><span>6c757d</span><span>495057</span><span>343a40</span><span>212529</span>
+  </div>
+</body>
+</html>

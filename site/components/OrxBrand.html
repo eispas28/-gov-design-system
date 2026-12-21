@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../../components/bundle.css">
+<script src="../../components/lib/react.production.min.js"></script>
+<script src="../../components/lib/react-dom.production.min.js"></script>
+<script src="../../components/bundle.js"></script>
+<meta charset="utf-8" />
+<style>
+body{margin:0;padding:var(--ax-space-6);background:var(--ax-surface-card);font-family:var(--ax-font-base)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--ax-space-4)}
+.tile{border:1px solid var(--ax-border-subtle);border-radius:var(--ax-radius-lg);padding:1.375rem;display:flex;align-items:center;justify-content:center;min-height:5.5rem}
+.tile.dark{background:var(--ax-midnight-blue);border-color:transparent}
+.tile.teal{background:var(--ax-sea-depths);border-color:transparent}
+.cap{font-size:0.6875rem;color:var(--ax-text-tertiary);text-transform:uppercase;letter-spacing:.04em;margin:0.875rem 0 var(--ax-space-1-5)}
+.cap:first-child{margin-top:0}
+img{display:block;height:auto;max-width:100%}
+</style>
+</head>
+<body>
+<div class="cap">Wordmark · standard &amp; ™</div>
+<div class="grid">
+<div class="tile"><img src="../../assets/logos/orx-wordmark-color.svg" style="height:1.375rem" alt="ORX wordmark" /></div>
+<div class="tile"><img src="../../assets/logos/orx-wordmark-color-tm.svg" style="height:1.375rem" alt="ORX wordmark TM" /></div>
+</div>
+<div class="cap">Mark · standard &amp; ™</div>
+<div class="grid">
+<div class="tile"><img src="../../assets/logos/orx-mark-color.svg" style="height:3.5rem" alt="ORX mark" /></div>
+<div class="tile"><img src="../../assets/logos/orx-mark-color-tm.svg" style="height:3.5rem" alt="ORX mark TM" /></div>
+</div>
+<div class="cap">Reversed</div>
+<div class="grid">
+<div class="tile dark"><img src="../../assets/logos/orx-wordmark-white-tm.svg" style="height:1.375rem" alt="ORX wordmark white" /></div>
+<div class="tile teal"><img src="../../assets/logos/orx-mark-white-tm.svg" style="height:3.5rem" alt="ORX mark white" /></div>
+</div>
+</body>
+</html>

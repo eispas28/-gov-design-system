@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../../components/bundle.css">
+<script src="../../components/lib/react.production.min.js"></script>
+<script src="../../components/lib/react-dom.production.min.js"></script>
+<script src="../../components/bundle.js"></script>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+<style>
+  body { margin: 0; padding: 24px; background: var(--ax-surface-card); color: var(--ax-text-primary); font-family: var(--ax-font-base); font-size: 14px; }
+  .row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .col { display: flex; flex-direction: column; gap: 12px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://cdn.jsdelivr.net/npm/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel">
+  const { Skeleton } = window.ApostilleXpressDesignSystem_141fbe;
+  const I = (n) => <i className={"bi bi-" + n} />;
+  function Demo() {
+    
+    return (
+      <div className="row" style={{alignItems:"flex-start"}}>
+        <Skeleton variant="circle" width={40} height={40} />
+        <div className="col" style={{gap:8,flex:1,maxWidth:320}}><Skeleton width="60%" /><Skeleton width="90%" /><Skeleton variant="rect" height={48} /></div>
+      </div>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById("root")).render(<Demo />);
+</script>
+</body>
+</html>

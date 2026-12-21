@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../../components/bundle.css">
+<script src="../../components/lib/react.production.min.js"></script>
+<script src="../../components/lib/react-dom.production.min.js"></script>
+<script src="../../components/bundle.js"></script>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css?v=rem1" />
+<style>
+  body { margin: 0; padding: 1.75rem; background: var(--ax-gray-50); font-family: var(--ax-font-base); }
+  .row { display: flex; gap: 1.375rem; flex-wrap: wrap; }
+  .item { text-align: center; }
+  .box { width: 6rem; height: 4rem; background: var(--ax-surface-card); border-radius: var(--ax-radius-lg); }
+  .name { font-size: var(--ax-text-xs); font-weight: 600; color: var(--ax-text-primary); margin-top: var(--ax-space-3); }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="item"><div class="box" style="box-shadow:var(--ax-shadow-xs)"></div><div class="name">xs</div></div>
+    <div class="item"><div class="box" style="box-shadow:var(--ax-shadow-sm)"></div><div class="name">sm</div></div>
+    <div class="item"><div class="box" style="box-shadow:var(--ax-shadow-md)"></div><div class="name">md</div></div>
+    <div class="item"><div class="box" style="box-shadow:var(--ax-shadow-lg)"></div><div class="name">lg</div></div>
+    <div class="item"><div class="box" style="box-shadow:var(--ax-shadow-xl)"></div><div class="name">xl</div></div>
+    <div class="item"><div class="box" style="box-shadow:var(--ax-shadow-2xl)"></div><div class="name">2xl</div></div>
+  </div>
+</body>
+</html>

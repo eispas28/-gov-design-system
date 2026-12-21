@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../../components/bundle.css">
+<script src="../../components/lib/react.production.min.js"></script>
+<script src="../../components/lib/react-dom.production.min.js"></script>
+<script src="../../components/bundle.js"></script>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+<style>
+  body { margin: 0; padding: var(--ax-space-6); background: var(--ax-surface-page); }
+  .grid { display: grid; grid-template-columns: 18.75rem 1fr; gap: var(--ax-space-5); align-items: start; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://cdn.jsdelivr.net/npm/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel">
+  const NS = window.ApostilleXpressDesignSystem_141fbe;
+  const { Card, CardHeader, CardBody, CardFooter, Avatar, AvatarGroup, Table, Badge, Button } = NS;
+  const STATUS = { Apostilled:"success", "In review":"warning", Submitted:"info", Rejected:"danger" };
+  function Demo() {
+    const cols = [
+      { key:"id", header:"Order", width:"6.875rem", render:(v)=><span style={{fontWeight:600,color:"var(--ax-sea-depths)"}}>{v}</span> },
+      { key:"doc", header:"Document" },
+      { key:"applicant", header:"Applicant", render:(v)=><span style={{display:"inline-flex",alignItems:"center",gap:8}}><Avatar name={v} size="xs" />{v}</span> },
+      { key:"status", header:"Status", render:(v)=><Badge color={STATUS[v]} dot>{v}</Badge> },
+    ];
+    const rows = [
+      { id:"AX-10293", doc:"Birth certificate", applicant:"Jane Doe", status:"Apostilled" },
+      { id:"AX-10294", doc:"Diploma", applicant:"Marc Lee", status:"In review" },
+      { id:"AX-10295", doc:"Power of attorney", applicant:"Priya N", status:"Submitted" },
+      { id:"AX-10296", doc:"Marriage cert.", applicant:"Sam Cruz", status:"Rejected" },
+    ];
+    return (
+      <div className="grid">
+        <Card padding="">
+          <CardHeader title="Order #AX-10293" subtitle="Birth certificate · California" action={<Badge color="warning" dot>In review</Badge>} />
+          <CardBody>
+            <div style={{display:"flex",alignItems:"center",gap:10,marginBottom:12}}>
+              <Avatar name="Jane Doe" status="online" />
+              <div><div style={{fontWeight:600,fontSize:14}}>Jane Doe</div><div style={{fontSize:13,color:"var(--ax-text-tertiary)"}}>Applicant</div></div>
+            </div>
+            <div style={{fontSize:13,color:"var(--ax-text-tertiary)",marginBottom:6}}>Assigned team</div>
+            <AvatarGroup avatars={[{name:"A B"},{name:"C D"},{name:"E F"},{name:"G H"},{name:"I J"}]} max={3} size="sm" />
+          </CardBody>
+          <CardFooter><Button variant="secondary" size="sm">View</Button><Button size="sm">Approve</Button></CardFooter>
+        </Card>
+        <Table columns={cols} rows={rows} onRowClick={()=>{}} />
+      </div>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById("root")).render(<Demo />);
+</script>
+</body>
+</html>
