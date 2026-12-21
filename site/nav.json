@@ -69,7 +69,7 @@
    "name": "ButtonGroup",
    "group": "Buttons",
    "subtitle": "",
-   "height": 100,
+   "height": 200,
    "page": "site/components/ButtonGroup.html",
    "readme": "components/ButtonGroup/README.md"
   },

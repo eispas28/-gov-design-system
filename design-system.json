@@ -776,8 +776,8 @@
   "title": "ApostilleXpress Design System",
   "lastChange": {
     "by": "Elena",
-    "at": "2026-12-21T15:34:00Z",
+    "at": "2026-12-21T15:37:00Z",
     "via": "Claude (chat)",
-    "note": "ButtonGroup border and dividers lightened to --ax-border-input (#8D949B, 3.07:1 on white)."
+    "note": "ButtonGroup: count badges on segments (badge, badgeLabel), Tabs badge style."
   }
 }

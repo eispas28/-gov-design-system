@@ -21,7 +21,7 @@ export function ButtonGroup({ items = [], value, onChange, size = "md", classNam
       {items.map((item, i) => {
         const v = item.value ?? item.label;
         return (
-          <Segment key={v ?? i} item={item} active={v === value} first={i === 0} h={h} fs={fs} lh={lh}
+          <Segment key={v ?? i} item={item} active={v === value} first={i === 0} h={h} fs={fs} lh={lh} lg={size === "lg"}
             onSelect={() => !item.disabled && onChange && onChange(v)} />
         );
       })}
@@ -29,7 +29,23 @@ export function ButtonGroup({ items = [], value, onChange, size = "md", classNam
   );
 }
 
-function Segment({ item, active, first, h, fs, lh, onSelect }) {
+// Count badge — same look as the Tabs badge (Figma): #FAFAFA fill, #E9EAEB ring, #414651 text (9.9:1).
+function CountBadge({ value, label, lg }) {
+  return (
+    <span style={{
+      display: "inline-flex", alignItems: "center", justifyContent: "center", flexShrink: 0,
+      height: lg ? "1.5rem" : "1.375rem", padding: lg ? "0.125rem 0.625rem" : "0.125rem 0.5rem", boxSizing: "border-box",
+      borderRadius: "var(--ax-radius-full)", background: "#FAFAFA", boxShadow: "inset 0 0 0 1px #E9EAEB", color: "#414651",
+      fontFamily: "var(--ax-font-base)", fontSize: lg ? "var(--ax-text-sm)" : "var(--ax-text-xs)", lineHeight: lg ? "1.25rem" : "1.125rem",
+      fontWeight: "var(--ax-fw-medium)", whiteSpace: "nowrap",
+    }}>
+      <span aria-hidden={label ? "true" : undefined}>{value}</span>
+      {label ? <span style={{ position: "absolute", width: 1, height: 1, padding: 0, margin: -1, overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: 0 }}>{label}</span> : null}
+    </span>
+  );
+}
+
+function Segment({ item, active, first, h, fs, lh, lg, onSelect }) {
   const [hover, setHover] = React.useState(false);
   const [focus, setFocus] = React.useState(false);
   const iconOnly = item.iconOnly || (item.icon && !item.label);
@@ -45,7 +61,7 @@ function Segment({ item, active, first, h, fs, lh, onSelect }) {
       onBlur={() => setFocus(false)}
       onClick={onSelect}
       title={iconOnly && item.label ? item.label : undefined}
-      aria-label={iconOnly ? item.label : undefined}
+      aria-label={iconOnly ? (item.badge != null ? `${item.label}, ${item.badgeLabel || item.badge}` : item.label) : undefined}
       style={{
         display: "inline-flex", flexDirection: "row", gap: dot ? "var(--ax-space-2)" : "var(--ax-space-1-5)",
         alignItems: "center", justifyContent: "center", boxSizing: "border-box",
@@ -68,6 +84,7 @@ function Segment({ item, active, first, h, fs, lh, onSelect }) {
         <span aria-hidden="true" style={{ width: "1.25rem", height: "1.25rem", flexShrink: 0, display: "inline-flex", alignItems: "center", justifyContent: "center", fontSize: "var(--ax-text-lg)", lineHeight: 1 }}>{item.icon}</span>
       ) : null}
       {iconOnly ? null : item.label}
+      {item.badge != null ? <CountBadge value={item.badge} label={item.badgeLabel} lg={lg} /> : null}
     </button>
   );
 }

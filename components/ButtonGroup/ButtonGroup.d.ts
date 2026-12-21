@@ -12,6 +12,10 @@ export interface ButtonGroupItem {
   /** Dot colour. @default "rgb(23,178,106)" */
   dotColor?: string;
   disabled?: boolean;
+  /** Count badge after the label, e.g. 12. */
+  badge?: number | string;
+  /** What the count means for screen readers, e.g. "12 new orders". Default: the number. */
+  badgeLabel?: string;
 }
 
 /**

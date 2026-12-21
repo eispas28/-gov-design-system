@@ -524,9 +524,52 @@ function ButtonGroup({
       h: h,
       fs: fs,
       lh: lh,
+      lg: size === "lg",
       onSelect: () => !item.disabled && onChange && onChange(v)
     });
   }));
+}
+
+// Count badge — same look as the Tabs badge (Figma): #FAFAFA fill, #E9EAEB ring, #414651 text (9.9:1).
+function CountBadge({
+  value,
+  label,
+  lg
+}) {
+  return /*#__PURE__*/React.createElement("span", {
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      justifyContent: "center",
+      flexShrink: 0,
+      height: lg ? "1.5rem" : "1.375rem",
+      padding: lg ? "0.125rem 0.625rem" : "0.125rem 0.5rem",
+      boxSizing: "border-box",
+      borderRadius: "var(--ax-radius-full)",
+      background: "#FAFAFA",
+      boxShadow: "inset 0 0 0 1px #E9EAEB",
+      color: "#414651",
+      fontFamily: "var(--ax-font-base)",
+      fontSize: lg ? "var(--ax-text-sm)" : "var(--ax-text-xs)",
+      lineHeight: lg ? "1.25rem" : "1.125rem",
+      fontWeight: "var(--ax-fw-medium)",
+      whiteSpace: "nowrap"
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": label ? "true" : undefined
+  }, value), label ? /*#__PURE__*/React.createElement("span", {
+    style: {
+      position: "absolute",
+      width: 1,
+      height: 1,
+      padding: 0,
+      margin: -1,
+      overflow: "hidden",
+      clip: "rect(0,0,0,0)",
+      whiteSpace: "nowrap",
+      border: 0
+    }
+  }, label) : null);
 }
 function Segment({
   item,
@@ -535,6 +578,7 @@ function Segment({
   h,
   fs,
   lh,
+  lg,
   onSelect
 }) {
   const [hover, setHover] = React.useState(false);
@@ -561,7 +605,7 @@ function Segment({
     onBlur: () => setFocus(false),
     onClick: onSelect,
     title: iconOnly && item.label ? item.label : undefined,
-    "aria-label": iconOnly ? item.label : undefined,
+    "aria-label": iconOnly ? item.badge != null ? `${item.label}, ${item.badgeLabel || item.badge}` : item.label : undefined,
     style: {
       display: "inline-flex",
       flexDirection: "row",
@@ -618,7 +662,11 @@ function Segment({
       fontSize: "var(--ax-text-lg)",
       lineHeight: 1
     }
-  }, item.icon) : null, iconOnly ? null : item.label);
+  }, item.icon) : null, iconOnly ? null : item.label, item.badge != null ? /*#__PURE__*/React.createElement(CountBadge, {
+    value: item.badge,
+    label: item.badgeLabel,
+    lg: lg
+  }) : null);
 }
 Object.assign(__ds_scope, { ButtonGroup });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/buttons/ButtonGroup.jsx", error: String((e && e.message) || e) }); }

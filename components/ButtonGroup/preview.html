@@ -1,4 +1,4 @@
-<!-- @dsCard group="Buttons" height=100 -->
+<!-- @dsCard group="Buttons" height=200 -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -18,10 +18,15 @@
   const I = (n) => <i className={"bi bi-" + n} />;
   function Demo() {
     const [v,setV]=React.useState("List");
+    const [f,setF]=React.useState("all");
     return (
       <div className="row">
         <ButtonGroup items={[{label:"List",icon:I("list-ul")},{label:"Grid",icon:I("grid")}]} value={v} onChange={setV} />
         <ButtonGroup size="sm" items={[{label:"Day"},{label:"Week"},{label:"Month"}]} value="Week" />
+        <div style={{flexBasis:"100%"}} />
+        <ButtonGroup items={[{value:"all",label:"All",badge:48},{value:"pending",label:"Pending",badge:12,badgeLabel:"12 pending"},{value:"issued",label:"Issued",badge:36}]} value={f} onChange={setF} />
+        <ButtonGroup size="sm" items={[{label:"Open",badge:5},{label:"Closed",badge:120}]} value="Open" />
+        <ButtonGroup size="lg" items={[{label:"Inbox",badge:3},{label:"Archive"}]} value="Inbox" />
       </div>
     );
   }

@@ -9,10 +9,14 @@ ButtonGroup — segmented control of connected buttons (Buttons.fig "_Button gro
 | `onChange` | `(value: string) => void` |  |
 | `size` | `"sm" \| "md" \| "lg"` | @default "md" (40px) |
 
+**Item options:** `label`, `value`, `icon`, `iconOnly`, `dot`, `dotColor`, `disabled`, `badge`, `badgeLabel`.
+`badge` adds a count after the label, in the Tabs badge style (#FAFAFA, #E9EAEB ring, #414651 text, 9.9:1).
+
 ```jsx
 <div className="row">
   <ButtonGroup items={[{label:"List",icon:I("list-ul")},{label:"Grid",icon:I("grid")}]} value={v} onChange={setV} />
   <ButtonGroup size="sm" items={[{label:"Day"},{label:"Week"},{label:"Month"}]} value="Week" />
+  <ButtonGroup items={[{label:"All",badge:48},{label:"Pending",badge:12,badgeLabel:"12 pending"},{label:"Issued",badge:36}]} value="All" />
 </div>
 ```
 
@@ -22,7 +26,8 @@ ButtonGroup — segmented control of connected buttons (Buttons.fig "_Button gro
 **Built in**
 
 - `<button>` per item with `aria-pressed` for the selected one.
-- Icon-only items take their `label` as `aria-label`.
+- Icon-only items take their `label` as `aria-label` (with the count when there is a badge).
+- Badge numbers are read with the label, e.g. "Pending 12". Use `badgeLabel` to say what the number means.
 
 **You provide**
 
