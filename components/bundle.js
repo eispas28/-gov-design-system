@@ -6999,7 +6999,7 @@ function Badge({
 
 /* Per-type button appearance for the three Current/State combinations. */
 /* Per-type tab appearance. Colors from the Figma "Horizontal tabs" set (node 2196:44701):
-   inactive text #495057 (8.18:1), selected text #212529, underline bar #087990.
+   inactive text #495057 (8.18:1), selected underline tab #064B50 (10.2:1), selected button tabs #212529, underline bar #087990.
    Selected button-style tabs match ButtonGroup: #E9ECEF fill + bold (700) text, so the selected state is not
    shown by colour alone (WCAG 1.4.1). The underline type keeps its 2px #087990 bar and also turns bold. */
 const T = {
@@ -7035,7 +7035,7 @@ function buttonSkin(type, size, active, hover) {
         boxShadow: "none",
         alignItems: "center",
         borderBottom: `2px solid ${active ? T.bar : "transparent"}`,
-        color: active || hover ? T.textActive : T.text
+        color: active ? T.brand : hover ? T.textActive : T.text
       };
     case "button-brand":
       return {
