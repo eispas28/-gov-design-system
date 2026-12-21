@@ -19,5 +19,20 @@ Avatar — circular image with initials fallback + status dot.
 </div>
 ```
 
+
+## Accessibility
+
+**Built in**
+
+- Image avatars render `<img>` with `alt`.
+
+**You provide**
+
+- `alt` with the person's name, or `alt=""` when the name is already shown next to the avatar.
+
+**Keyboard**
+
+- Not focusable.
+
 Family guidelines and related components: `components/Card/README.md`.
 Types: `components/Avatar/Avatar.d.ts`. Source: `components/src/components/data-display/Avatar.jsx`.

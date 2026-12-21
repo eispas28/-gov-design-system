@@ -50,14 +50,16 @@ function Media({ type, size, icon, avatarSrc, paymentIcon }) {
 export function RadioGroupItem({
   type = "radio", size = "sm", selected = false, disabled = false, focused = false,
   title = "Basic plan", subtext, supportingText, icon, avatarSrc, paymentIcon, badge,
-  price, period, actions, name, value, onSelect, className = "", style = {}, ...props
+  price, period, actions, name, value, onSelect, tabIndex, className = "", style = {}, ...props
 }) {
   const [hover, setHover] = React.useState(false);
+  const [kbFocus, setKbFocus] = React.useState(false);
+  const titleId = React.useRef(`ax-rgi-${Math.random().toString(36).slice(2, 9)}`).current;
   const s = SZ[size];
   const isCard = type === "card";
   const trailing = type === "radio" ? "radio" : "checkbox";
   const textColor = disabled ? "var(--ax-text-disabled)" : "var(--ax-text-secondary)";
-  const ring = focused ? ", var(--ax-focus-ring-control)" : "";
+  const ring = focused || kbFocus ? ", var(--ax-focus-ring-control)" : "";
   const container = {
     position: "relative", boxSizing: "border-box", width: "100%", textAlign: "left",
     fontFamily: "var(--ax-font-base)", border: "none", appearance: "none",
@@ -74,17 +76,36 @@ export function RadioGroupItem({
     onMouseEnter: () => setHover(true),
     onMouseLeave: () => setHover(false),
     onClick: disabled ? undefined : () => onSelect && onSelect(value),
+    // Keyboard: Space/Enter select; arrow keys move to the next/previous option and select it (radio pattern).
+    onFocus: (e) => { let v = true; try { v = e.target.matches(":focus-visible"); } catch (_) {} setKbFocus(v); },
+    onBlur: () => setKbFocus(false),
+    onKeyDown: (e) => {
+      if (disabled) return;
+      if (e.key === " " || e.key === "Enter") { e.preventDefault(); onSelect && onSelect(value); return; }
+      const dir = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+      if (!dir) return;
+      const group = e.currentTarget.closest('[role="radiogroup"]');
+      if (!group) return;
+      e.preventDefault();
+      const radios = [...group.querySelectorAll('[role="radio"]:not([aria-disabled="true"])')];
+      const cur = radios.indexOf(e.target.closest('[role="radio"]'));
+      const next = radios[(cur + dir + radios.length) % radios.length];
+      if (next) { next.focus(); next.click(); }
+    },
   };
+  // The element that carries role="radio". With actions (buttons) inside, the radio moves to the
+  // check indicator so interactive controls are not nested inside it.
+  const radioProps = { role: "radio", "aria-checked": selected, "aria-disabled": disabled || undefined, tabIndex: disabled ? -1 : (tabIndex ?? 0) };
   const titleStyle = { fontSize: s.title, fontWeight: "var(--ax-fw-semibold, 600)", lineHeight: 1, color: disabled ? "var(--ax-text-disabled)" : "var(--ax-text-secondary)", whiteSpace: "nowrap" };
   const bodyStyle = { fontSize: s.body, lineHeight: 1.35, color: textColor };
 
   if (isCard) {
     return (
-      <div role="radio" aria-checked={selected} aria-disabled={disabled || undefined} className={`ax-radio-item ${className}`} style={container} {...handlers} {...props}>
+      <div {...radioProps} aria-labelledby={titleId} className={`ax-radio-item ${className}`} style={{ ...container, outline: "none" }} {...handlers} {...props}>
         <div style={{ display: "flex", alignItems: "center", gap: "var(--ax-space-1)", padding: "var(--ax-space-3) var(--ax-space-5) var(--ax-space-3) var(--ax-space-3)", borderRadius: "var(--ax-radius-xl) var(--ax-radius-xl) 0 0", boxShadow: "inset 0 0 0 1px var(--ax-border-subtle)" }}>
           <div style={{ display: "flex", alignItems: "center", gap: "var(--ax-space-3)", flexGrow: 1, minWidth: 0 }}>
             <Media type="icon" size="md" icon={icon} />
-            <span style={{ fontSize: "var(--ax-text-md)", fontWeight: 600, lineHeight: 1, color: disabled ? "var(--ax-text-disabled)" : "var(--ax-text-primary)" }}>{title}</span>
+            <span id={titleId} style={{ fontSize: "var(--ax-text-md)", fontWeight: 600, lineHeight: 1, color: disabled ? "var(--ax-text-disabled)" : "var(--ax-text-primary)" }}>{title}</span>
           </div>
           <Control kind="checkboxBase" size="md" selected={selected} disabled={disabled} />
         </div>
@@ -105,14 +126,14 @@ export function RadioGroupItem({
   const showMedia = type === "icon" || type === "avatar" || type === "payment";
   const leadingControl = type === "radio" || type === "checkbox";
   return (
-    <div role="radio" aria-checked={selected} aria-disabled={disabled || undefined} className={`ax-radio-item ${className}`} style={container} {...handlers} {...props}>
+    <div {...(actions ? {} : { ...radioProps, "aria-labelledby": titleId })} className={`ax-radio-item ${className}`} style={{ ...container, outline: "none" }} {...handlers} {...props}>
       <div style={{ display: "flex", flexDirection: "row", gap: type === "payment" ? "var(--ax-space-4)" : leadingControl ? (size === "md" ? "var(--ax-space-3)" : "var(--ax-space-2)") : s.contentGap, alignItems: "flex-start", flexGrow: 1, minWidth: 0 }}>
-        {leadingControl ? <span style={{ display: "inline-flex", padding: "0.0625rem 0", flexShrink: 0 }}><Control kind={type} size={size} selected={selected} disabled={disabled} /></span> : null}
+        {leadingControl ? <span {...(actions ? { ...radioProps, "aria-labelledby": titleId } : {})} style={{ display: "inline-flex", padding: "0.0625rem 0", flexShrink: 0, outline: "none" }}><Control kind={type} size={size} selected={selected} disabled={disabled} /></span> : null}
         {showMedia ? <Media type={type} size={size} icon={icon} avatarSrc={avatarSrc} paymentIcon={paymentIcon} /> : null}
         <div style={{ display: "flex", flexDirection: "column", gap: type === "payment" ? "var(--ax-space-3)" : s.textGap, flexGrow: 1, minWidth: 0 }}>
           <div style={{ display: "flex", flexDirection: "column", gap: type === "payment" ? "var(--ax-space-0-5)" : s.textGap }}>
             <div style={{ display: "flex", alignItems: "flex-start", gap: s.subGap, flexWrap: "wrap" }}>
-              <span style={type === "payment" ? { fontSize: "var(--ax-text-md)", fontWeight: 500, lineHeight: "1.5rem", color: disabled ? "var(--ax-text-disabled)" : "var(--ax-gray-700)" } : titleStyle}>{title}</span>
+              <span id={titleId} style={type === "payment" ? { fontSize: "var(--ax-text-md)", fontWeight: 500, lineHeight: "1.5rem", color: disabled ? "var(--ax-text-disabled)" : "var(--ax-gray-700)" } : titleStyle}>{title}</span>
               {subtext ? <span style={type === "payment" ? { fontSize: "var(--ax-text-md)", lineHeight: "1.5rem", color: textColor } : { ...bodyStyle, lineHeight: 1, whiteSpace: "nowrap" }}>{subtext}</span> : null}
             </div>
             {supportingText ? <span style={type === "payment" ? { fontSize: "var(--ax-text-md)", lineHeight: "1.5rem", color: textColor } : bodyStyle}>{supportingText}</span> : null}
@@ -120,7 +141,7 @@ export function RadioGroupItem({
           {actions ? <div style={{ display: "flex", gap: "var(--ax-space-3)", alignItems: "center" }}>{actions}</div> : null}
         </div>
       </div>
-      {!leadingControl ? <Control kind="checkboxBase" size={size} selected={selected} disabled={disabled} /> : null}
+      {!leadingControl ? <span {...(actions ? { ...radioProps, "aria-labelledby": titleId } : {})} style={{ display: "inline-flex", flexShrink: 0, outline: "none" }}><Control kind="checkboxBase" size={size} selected={selected} disabled={disabled} /></span> : null}
     </div>
   );
 }
@@ -130,7 +151,8 @@ export function RadioGroupItemGroup({ options = [], value, onChange, type = "rad
   return (
     <div role="radiogroup" className={`ax-radio-item-group ${className}`} style={{ display: "flex", flexDirection: "column", gap, ...style }}>
       {options.map((o) => (
-        <RadioGroupItem key={o.value} {...o} type={o.type || type} size={o.size || size} value={o.value} selected={value === o.value} onSelect={onChange} />
+        <RadioGroupItem key={o.value} {...o} type={o.type || type} size={o.size || size} value={o.value} selected={value === o.value} onSelect={onChange}
+          tabIndex={value === o.value || (value == null && o === options.find((x) => !x.disabled)) ? 0 : -1} />
       ))}
     </div>
   );

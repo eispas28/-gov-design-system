@@ -19,5 +19,21 @@ NotificationItem — a notification row for a bell/inbox panel.
 </div>
 ```
 
+
+## Accessibility
+
+**Built in**
+
+- With `onClick`: `role="button"`, focusable, Enter/Space activate, visible focus.
+- Type icon is decorative; unread uses a tint and should also be stated in text.
+
+**You provide**
+
+- Say "Unread" in text or with a badge, not only the tint.
+
+**Keyboard**
+
+- Tab to a clickable item; Enter or Space opens it.
+
 Family guidelines and related components: `components/Badge/README.md`.
 Types: `components/NotificationItem/NotificationItem.d.ts`. Source: `components/src/components/feedback/NotificationItem.jsx`.

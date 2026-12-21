@@ -30,5 +30,22 @@ RadioGroupItem — selectable card row: radio/checkbox/icon/card/payment/avatar.
 </div>
 ```
 
+
+## Accessibility
+
+**Built in**
+
+- `role="radio"` with `aria-checked`, named by its title; disabled items use `aria-disabled`.
+- Focusable with a visible ring; Space/Enter select, arrow keys move within the group.
+- With `actions`, the radio role moves to the check indicator so the action buttons are not nested inside it.
+
+**You provide**
+
+- A clear `title`; use RadioGroupItemGroup (or your own `role="radiogroup"` with a label).
+
+**Keyboard**
+
+- Tab into the group; arrow keys move and select; Space selects.
+
 Family guidelines and related components: `components/Input/README.md`.
 Types: `components/RadioGroupItem/RadioGroupItem.d.ts`. Source: `components/src/components/forms/RadioGroupItem.jsx`.

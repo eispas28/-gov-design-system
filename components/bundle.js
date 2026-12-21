@@ -399,7 +399,7 @@ function Button({
   const s = SIZES[size] || SIZES.md;
   const isLink = variant === "link" || variant === "link-gray";
   const pal = resolve(variant, destructive);
-  const st = state || (disabled ? "disabled" : loading ? "loading" : hover ? "hover" : focus ? "focused" : "default");
+  const st = focus && !disabled ? "focused" : state || (disabled ? "disabled" : loading ? "loading" : hover ? "hover" : "default");
   const look = st === "disabled" ? pal.disabled : st === "loading" ? pal.loading || pal.default : st === "hover" ? pal.hover : st === "focused" ? pal.focus || pal.default : pal.default;
   const focused = st === "focused";
   const shadow = [look.sh !== "none" ? look.sh : null, focused ? ring(pal.ring) : null].filter(Boolean).join(", ") || "none";
@@ -644,7 +644,7 @@ function CloseButton({
 }) {
   const [hover, setHover] = React.useState(false);
   const [focus, setFocus] = React.useState(false);
-  const st = state || (hover ? "hover" : focus ? "focused" : "default");
+  const st = focus ? "focused" : state || (hover ? "hover" : "default");
   const [box, ico] = DIM[size] || DIM.sm;
   const bg = st === "default" ? "transparent" : darkBackground ? "rgba(255,255,255,0.2)" : st === "hover" ? "rgb(250,250,250)" : "rgb(255,255,255)";
   const color = darkBackground ? "rgb(255,255,255)" : st === "default" ? "var(--ax-icon-close)" : "rgb(113,118,128)";
@@ -857,7 +857,7 @@ function UtilityButton({
 }) {
   const [hover, setHover] = React.useState(false);
   const [focus, setFocus] = React.useState(false);
-  const st = state || (disabled ? "disabled" : hover ? "hover" : focus ? "focused" : "default");
+  const st = focus && !disabled ? "focused" : state || (disabled ? "disabled" : hover ? "hover" : "default");
   const L = look(hierarchy, st);
   const ico = size === "xs" ? 16 : 20;
   return /*#__PURE__*/React.createElement("button", _extends({
@@ -1431,28 +1431,47 @@ function Carousel({
   }, s))), n > 1 ? navBtn("prev") : null, n > 1 ? navBtn("next") : null, n > 1 ? /*#__PURE__*/React.createElement("div", {
     style: {
       position: "absolute",
-      bottom: "0.875rem",
+      bottom: "0.375rem",
       left: 0,
       right: 0,
       display: "flex",
       justifyContent: "center",
-      gap: "0.4375rem",
+      gap: 0,
       zIndex: 2
     }
-  }, slides.map((_, idx) => /*#__PURE__*/React.createElement("button", {
+  }, slides.map((_, idx) =>
+  /*#__PURE__*/
+  /* 24×24 hit area (WCAG 2.5.8) around the same 8px dot */
+  React.createElement("button", {
     key: idx,
+    type: "button",
+    className: "ax-carousel-dot",
     onClick: () => setI(idx),
     "aria-label": `Go to slide ${idx + 1}`,
+    "aria-current": idx === i ? "true" : undefined,
     style: {
+      minWidth: "1.5rem",
+      height: "1.5rem",
+      padding: "0 0.21875rem",
+      border: "none",
+      background: "transparent",
+      cursor: "pointer",
+      display: "inline-flex",
+      alignItems: "center",
+      justifyContent: "center",
+      borderRadius: "var(--ax-radius-full)"
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
+    style: {
+      display: "block",
       width: idx === i ? "1.375rem" : "0.5rem",
       height: "0.5rem",
       borderRadius: "var(--ax-radius-full)",
-      border: "none",
-      cursor: "pointer",
       background: idx === i ? "var(--ax-sea-depths)" : dark ? "rgba(255,255,255,.6)" : "var(--ax-gray-300)",
       transition: "width .25s ease, background .25s ease"
     }
-  }))) : null);
+  })))) : null);
 }
 Object.assign(__ds_scope, { Carousel });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/data-display/Carousel.jsx", error: String((e && e.message) || e) }); }
@@ -1522,6 +1541,7 @@ Object.assign(__ds_scope, { EmptyState });
 
 // components/data-display/ListGroup.jsx
 try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 /**
  * ListGroup — bordered vertical list of rows. Compose with ListItem.
  */
@@ -1559,8 +1579,19 @@ function ListItem({
   className = "",
   style = {}
 }) {
-  return /*#__PURE__*/React.createElement("div", {
-    onClick: onClick,
+  return /*#__PURE__*/React.createElement("div", _extends({
+    onClick: onClick
+  }, onClick ? {
+    role: "button",
+    "aria-current": active || undefined,
+    tabIndex: 0,
+    onKeyDown: e => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        onClick(e);
+      }
+    }
+  } : {}, {
     className: `ax-list-item ${onClick ? "ax-row--hover" : ""} ${className}`,
     style: {
       display: "flex",
@@ -1572,7 +1603,7 @@ function ListItem({
       cursor: onClick ? "pointer" : "default",
       ...style
     }
-  }, leading ? /*#__PURE__*/React.createElement("span", {
+  }), leading ? /*#__PURE__*/React.createElement("span", {
     style: {
       display: "inline-flex",
       flexShrink: 0
@@ -2448,6 +2479,7 @@ Object.assign(__ds_scope, { Badge, BadgeGroup, Tag });
 
 // components/feedback/NotificationItem.jsx
 try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 const TYPES = {
   info: {
     icon: "info-circle-fill",
@@ -2484,8 +2516,18 @@ function NotificationItem({
   style = {}
 }) {
   const t = TYPES[type] || TYPES.order;
-  return /*#__PURE__*/React.createElement("div", {
-    onClick: onClick,
+  return /*#__PURE__*/React.createElement("div", _extends({
+    onClick: onClick
+  }, onClick ? {
+    role: "button",
+    tabIndex: 0,
+    onKeyDown: e => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        onClick(e);
+      }
+    }
+  } : {}, {
     className: `ax-notification ${onClick ? "ax-row--hover" : ""} ${className}`,
     style: {
       display: "flex",
@@ -2496,7 +2538,7 @@ function NotificationItem({
       fontFamily: "var(--ax-font-base)",
       ...style
     }
-  }, avatar ? /*#__PURE__*/React.createElement("span", {
+  }), avatar ? /*#__PURE__*/React.createElement("span", {
     style: {
       flexShrink: 0
     }
@@ -2607,12 +2649,18 @@ function ProgressBar({
   height = 8,
   color = "var(--ax-sea-depths)",
   showLabel = false,
+  label = "Progress",
   className = "",
   style = {}
 }) {
   const pct = Math.max(0, Math.min(100, value));
   return /*#__PURE__*/React.createElement("div", {
     className: `ax-progress ${className}`,
+    role: "progressbar",
+    "aria-label": label,
+    "aria-valuenow": pct,
+    "aria-valuemin": 0,
+    "aria-valuemax": 100,
     style: {
       display: "flex",
       alignItems: "center",
@@ -2679,6 +2727,7 @@ function Stepper({
     const circleFg = status === "complete" ? "#fff" : status === "current" ? "var(--ax-sea-depths)" : "var(--ax-text-tertiary)";
     return /*#__PURE__*/React.createElement("li", {
       key: i,
+      "aria-current": status === "current" ? "step" : undefined,
       style: {
         flex: last ? "0 0 auto" : 1,
         display: "flex",
@@ -2761,6 +2810,89 @@ Object.assign(__ds_scope, { Stepper });
 
 // components/feedback/Toast.jsx
 try { (() => {
+// Featured icons (38×38, from the Figma Notification component) for success, error and warning.
+const FEATURED = {
+  success: /*#__PURE__*/React.createElement("svg", {
+    width: "38",
+    height: "38",
+    viewBox: "0 0 38 38",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("g", {
+    opacity: "0.3"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M19 6C26.1797 6 32 11.8203 32 19C32 26.1797 26.1797 32 19 32C11.8203 32 6 26.1797 6 19C6 11.8203 11.8203 6 19 6Z",
+    stroke: "#198754",
+    strokeWidth: "2"
+  })), /*#__PURE__*/React.createElement("g", {
+    opacity: "0.1"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M19 1C28.9411 1 37 9.05887 37 19C37 28.9411 28.9411 37 19 37C9.05887 37 1 28.9411 1 19C1 9.05887 9.05887 1 19 1Z",
+    stroke: "#198754",
+    strokeWidth: "2"
+  })), /*#__PURE__*/React.createElement("path", {
+    d: "M15.25 19L17.75 21.5L22.75 16.5M27.3333 19C27.3333 23.6023 23.6023 27.3333 19 27.3333C14.3976 27.3333 10.6666 23.6023 10.6666 19C10.6666 14.3976 14.3976 10.6666 19 10.6666C23.6023 10.6666 27.3333 14.3976 27.3333 19Z",
+    strokeWidth: "1.66667",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    stroke: "#198754"
+  })),
+  danger: /*#__PURE__*/React.createElement("svg", {
+    width: "38",
+    height: "38",
+    viewBox: "0 0 38 38",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("g", {
+    opacity: "0.3"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M19 6C26.1797 6 32 11.8203 32 19C32 26.1797 26.1797 32 19 32C11.8203 32 6 26.1797 6 19C6 11.8203 11.8203 6 19 6Z",
+    stroke: "#DC3545",
+    strokeWidth: "2"
+  })), /*#__PURE__*/React.createElement("g", {
+    opacity: "0.1"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M19 1C28.9411 1 37 9.05887 37 19C37 28.9411 28.9411 37 19 37C9.05887 37 1 28.9411 1 19C1 9.05887 9.05887 1 19 1Z",
+    stroke: "#DC3545",
+    strokeWidth: "2"
+  })), /*#__PURE__*/React.createElement("path", {
+    d: "M19 15.6667V19M19 22.3334H19.0083M27.3333 19C27.3333 23.6024 23.6023 27.3334 19 27.3334C14.3976 27.3334 10.6666 23.6024 10.6666 19C10.6666 14.3976 14.3976 10.6667 19 10.6667C23.6023 10.6667 27.3333 14.3976 27.3333 19Z",
+    strokeWidth: "1.66667",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    stroke: "#DC3545"
+  })),
+  warning: /*#__PURE__*/React.createElement("svg", {
+    width: "38",
+    height: "38",
+    viewBox: "0 0 38 38",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("g", {
+    opacity: "0.3"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M19 6C26.1797 6 32 11.8203 32 19C32 26.1797 26.1797 32 19 32C11.8203 32 6 26.1797 6 19C6 11.8203 11.8203 6 19 6Z",
+    stroke: "#DC6803",
+    strokeWidth: "2"
+  })), /*#__PURE__*/React.createElement("g", {
+    opacity: "0.1"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M19 1C28.9411 1 37 9.05887 37 19C37 28.9411 28.9411 37 19 37C9.05887 37 1 28.9411 1 19C1 9.05887 9.05887 1 19 1Z",
+    stroke: "#DC6803",
+    strokeWidth: "2"
+  })), /*#__PURE__*/React.createElement("path", {
+    d: "M19 15.6666V19M19 22.3333H19.0083M27.3333 19C27.3333 23.6023 23.6023 27.3333 19 27.3333C14.3976 27.3333 10.6666 23.6023 10.6666 19C10.6666 14.3976 14.3976 10.6666 19 10.6666C23.6023 10.6666 27.3333 14.3976 27.3333 19Z",
+    strokeWidth: "1.66667",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    stroke: "#FD7E14"
+  }))
+};
+FEATURED.error = FEATURED.danger;
+function dsPart(name) {
+  const ns = typeof window !== "undefined" ? window.ApostilleXpressDesignSystem_141fbe : null;
+  return ns && ns[name];
+}
 const KINDS = {
   info: {
     fg: "var(--ax-info-600)",
@@ -2779,6 +2911,7 @@ const KINDS = {
     icon: "x-circle-fill"
   }
 };
+KINDS.error = KINDS.danger;
 
 /**
  * Toast — transient notification card. Render inside a fixed container
@@ -2794,8 +2927,11 @@ function Toast({
   style = {}
 }) {
   const k = KINDS[kind] || KINDS.info;
+  const featured = FEATURED[kind];
+  const CloseButton = dsPart("CloseButton");
+  const urgent = kind === "danger" || kind === "error" || kind === "warning";
   return /*#__PURE__*/React.createElement("div", {
-    role: "status",
+    role: urgent ? "alert" : "status",
     className: `ax-toast ${className}`,
     style: {
       display: "flex",
@@ -2811,7 +2947,14 @@ function Toast({
       fontFamily: "var(--ax-font-base)",
       ...style
     }
-  }, /*#__PURE__*/React.createElement("span", {
+  }, featured ? /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
+    style: {
+      display: "inline-flex",
+      flexShrink: 0,
+      margin: "-0.5625rem 0 -0.5625rem -0.5625rem"
+    }
+  }, featured) : /*#__PURE__*/React.createElement("span", {
     "aria-hidden": "true",
     style: {
       color: k.fg,
@@ -2842,7 +2985,16 @@ function Toast({
     style: {
       marginTop: "0.625rem"
     }
-  }, action) : null), onClose ? /*#__PURE__*/React.createElement("button", {
+  }, action) : null), onClose ? CloseButton ? /*#__PURE__*/React.createElement(CloseButton, {
+    size: "sm",
+    label: "Close",
+    onClick: onClose,
+    style: {
+      margin: "-0.5rem -0.5rem -0.5rem 0",
+      flexShrink: 0
+    }
+  }) : /*#__PURE__*/React.createElement("button", {
+    type: "button",
     onClick: onClose,
     "aria-label": "Close",
     style: {
@@ -2850,17 +3002,25 @@ function Toast({
       background: "transparent",
       color: "var(--ax-icon-close)",
       cursor: "pointer",
-      padding: "var(--ax-space-0-5)"
+      width: "2.25rem",
+      height: "2.25rem",
+      margin: "-0.5rem -0.5rem -0.5rem 0",
+      display: "inline-flex",
+      alignItems: "center",
+      justifyContent: "center",
+      borderRadius: "var(--ax-radius-md)",
+      flexShrink: 0
     }
   }, /*#__PURE__*/React.createElement("svg", {
-    width: "14",
-    height: "14",
-    viewBox: "0 0 16 16",
-    fill: "none"
+    width: "20",
+    height: "20",
+    viewBox: "0 0 20 20",
+    fill: "none",
+    "aria-hidden": "true"
   }, /*#__PURE__*/React.createElement("path", {
-    d: "M4 4l8 8M12 4l-8 8",
+    d: "M15 5L5 15M5 5L15 15",
     stroke: "currentColor",
-    strokeWidth: "1.8",
+    strokeWidth: "1.67",
     strokeLinecap: "round"
   }))) : null);
 }
@@ -2905,6 +3065,11 @@ function Tooltip({
       marginLeft: "0.5rem"
     }
   }[placement];
+  // The bubble is the trigger's description (aria-describedby) and shows on hover and keyboard focus.
+  const id = React.useRef(`ax-tip-${Math.random().toString(36).slice(2, 9)}`).current;
+  const child = React.isValidElement(children) ? React.cloneElement(children, {
+    "aria-describedby": [children.props["aria-describedby"], id].filter(Boolean).join(" ")
+  }) : children;
   return /*#__PURE__*/React.createElement("span", {
     className: `ax-tooltip-wrap ${className}`,
     style: {
@@ -2912,8 +3077,10 @@ function Tooltip({
       display: "inline-flex",
       ...style
     }
-  }, children, /*#__PURE__*/React.createElement("span", {
+  }, child, /*#__PURE__*/React.createElement("span", {
     className: "ax-tooltip-bubble",
+    id: id,
+    role: "tooltip",
     style: {
       position: "absolute",
       ...pos,
@@ -3227,6 +3394,8 @@ function FileUpload({
   style = {}
 }) {
   const [drag, setDrag] = React.useState(false);
+  const inputRef = React.useRef(null);
+  const hintId = React.useRef(`ax-upload-${Math.random().toString(36).slice(2, 9)}`).current;
   return /*#__PURE__*/React.createElement("div", {
     className: `ax-upload ${className}`,
     style: {
@@ -3237,6 +3406,16 @@ function FileUpload({
       ...style
     }
   }, /*#__PURE__*/React.createElement("label", {
+    className: "ax-upload-zone",
+    role: "button",
+    tabIndex: 0,
+    "aria-describedby": hintId,
+    onKeyDown: e => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        inputRef.current && inputRef.current.click();
+      }
+    },
     onDragOver: e => {
       e.preventDefault();
       setDrag(true);
@@ -3261,6 +3440,7 @@ function FileUpload({
       outlineOffset: -1
     }
   }, /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
     style: {
       width: "2.75rem",
       height: "2.75rem",
@@ -3288,14 +3468,17 @@ function FileUpload({
       color: "var(--ax-text-tertiary)"
     }
   }, " or drag and drop")), /*#__PURE__*/React.createElement("div", {
+    id: hintId,
     style: {
       fontSize: "var(--ax-text-xs)",
       color: "var(--ax-text-tertiary)"
     }
   }, hint), /*#__PURE__*/React.createElement("input", {
+    ref: inputRef,
     type: "file",
     multiple: true,
     hidden: true,
+    tabIndex: -1,
     onChange: e => onSelect && onSelect(e.target.files)
   })), files.map((f, i) => {
     const err = f.status === "error";
@@ -3402,7 +3585,10 @@ try { (() => {
 /**
  * FormField — label + hint/error wrapper (Design system.fig "Input with label").
  * Label 16/400 gray-700 with red asterisk; hint 14/400 gray-600; error 14 danger.
+ * Accessibility: the label is tied to the field (htmlFor/id), the hint or error is read with it
+ * (aria-describedby), and errors set aria-invalid and are announced (role="alert").
  */
+let _ffSeq = 0;
 function FormField({
   label,
   hint,
@@ -3413,6 +3599,20 @@ function FormField({
   className = "",
   style = {}
 }) {
+  const auto = React.useRef(null);
+  if (auto.current === null) auto.current = `ax-field-${++_ffSeq}`;
+  const only = React.Children.count(children) === 1 && React.isValidElement(children) ? children : null;
+  const fieldId = htmlFor || only && only.props.id || auto.current;
+  const msgId = `${fieldId}-msg`;
+  const field = only ? React.cloneElement(only, {
+    id: fieldId,
+    "aria-describedby": [only.props["aria-describedby"], error || hint ? msgId : null].filter(Boolean).join(" ") || undefined,
+    "aria-invalid": error ? true : only.props["aria-invalid"],
+    "aria-required": required || undefined,
+    ...(error && only.props.invalid === undefined && typeof only.type !== "string" ? {
+      invalid: true
+    } : {})
+  }) : children;
   return /*#__PURE__*/React.createElement("div", {
     className: `ax-field ${className}`,
     style: {
@@ -3422,7 +3622,7 @@ function FormField({
       ...style
     }
   }, label ? /*#__PURE__*/React.createElement("label", {
-    htmlFor: htmlFor,
+    htmlFor: fieldId,
     style: {
       display: "flex",
       gap: "var(--ax-space-0-5)",
@@ -3433,12 +3633,15 @@ function FormField({
       color: "var(--ax-gray-700)"
     }
   }, label, required ? /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
     style: {
       color: "var(--ax-text-error)",
       fontWeight: 500,
       fontSize: "var(--ax-text-sm)"
     }
-  }, "*") : null) : null, children, error ? /*#__PURE__*/React.createElement("span", {
+  }, "*") : null) : null, field, error ? /*#__PURE__*/React.createElement("span", {
+    id: msgId,
+    role: "alert",
     style: {
       fontFamily: "var(--ax-font-base)",
       fontSize: "var(--ax-text-sm)",
@@ -3446,6 +3649,7 @@ function FormField({
       color: "var(--ax-text-error)"
     }
   }, error) : hint ? /*#__PURE__*/React.createElement("span", {
+    id: msgId,
     style: {
       fontFamily: "var(--ax-font-base)",
       fontSize: "var(--ax-text-sm)",
@@ -3534,7 +3738,8 @@ function Input({
     }, leadingIcon) : null, /*#__PURE__*/React.createElement("input", _extends({
       className: "ax-input",
       style: input,
-      disabled: disabled
+      disabled: disabled,
+      "aria-invalid": invalid || undefined
     }, props)), trailingIcon ? /*#__PURE__*/React.createElement("span", {
       style: iconStyle,
       "aria-hidden": "true"
@@ -3543,6 +3748,7 @@ function Input({
   return /*#__PURE__*/React.createElement("input", _extends({
     className: `ax-input ${invalid ? "ax-invalid" : ""} ${className}`,
     disabled: disabled,
+    "aria-invalid": invalid || undefined,
     style: {
       ...wrap,
       ...input,
@@ -3567,6 +3773,7 @@ function Textarea({
   return /*#__PURE__*/React.createElement("textarea", _extends({
     rows: rows,
     disabled: disabled,
+    "aria-invalid": invalid || undefined,
     className: `ax-textarea ${invalid ? "ax-invalid" : ""} ${className}`,
     style: {
       display: "block",
@@ -3856,16 +4063,19 @@ function RadioGroupItem({
   name,
   value,
   onSelect,
+  tabIndex,
   className = "",
   style = {},
   ...props
 }) {
   const [hover, setHover] = React.useState(false);
+  const [kbFocus, setKbFocus] = React.useState(false);
+  const titleId = React.useRef(`ax-rgi-${Math.random().toString(36).slice(2, 9)}`).current;
   const s = SZ[size];
   const isCard = type === "card";
   const trailing = type === "radio" ? "radio" : "checkbox";
   const textColor = disabled ? "var(--ax-text-disabled)" : "var(--ax-text-secondary)";
-  const ring = focused ? ", var(--ax-focus-ring-control)" : "";
+  const ring = focused || kbFocus ? ", var(--ax-focus-ring-control)" : "";
   const container = {
     position: "relative",
     boxSizing: "border-box",
@@ -3889,7 +4099,49 @@ function RadioGroupItem({
   const handlers = {
     onMouseEnter: () => setHover(true),
     onMouseLeave: () => setHover(false),
-    onClick: disabled ? undefined : () => onSelect && onSelect(value)
+    onClick: disabled ? undefined : () => onSelect && onSelect(value),
+    // Keyboard: Space/Enter select; arrow keys move to the next/previous option and select it (radio pattern).
+    onFocus: e => {
+      let v = true;
+      try {
+        v = e.target.matches(":focus-visible");
+      } catch (_) {}
+      setKbFocus(v);
+    },
+    onBlur: () => setKbFocus(false),
+    onKeyDown: e => {
+      if (disabled) return;
+      if (e.key === " " || e.key === "Enter") {
+        e.preventDefault();
+        onSelect && onSelect(value);
+        return;
+      }
+      const dir = {
+        ArrowDown: 1,
+        ArrowRight: 1,
+        ArrowUp: -1,
+        ArrowLeft: -1
+      }[e.key];
+      if (!dir) return;
+      const group = e.currentTarget.closest('[role="radiogroup"]');
+      if (!group) return;
+      e.preventDefault();
+      const radios = [...group.querySelectorAll('[role="radio"]:not([aria-disabled="true"])')];
+      const cur = radios.indexOf(e.target.closest('[role="radio"]'));
+      const next = radios[(cur + dir + radios.length) % radios.length];
+      if (next) {
+        next.focus();
+        next.click();
+      }
+    }
+  };
+  // The element that carries role="radio". With actions (buttons) inside, the radio moves to the
+  // check indicator so interactive controls are not nested inside it.
+  const radioProps = {
+    role: "radio",
+    "aria-checked": selected,
+    "aria-disabled": disabled || undefined,
+    tabIndex: disabled ? -1 : tabIndex ?? 0
   };
   const titleStyle = {
     fontSize: s.title,
@@ -3904,12 +4156,13 @@ function RadioGroupItem({
     color: textColor
   };
   if (isCard) {
-    return /*#__PURE__*/React.createElement("div", _extends({
-      role: "radio",
-      "aria-checked": selected,
-      "aria-disabled": disabled || undefined,
+    return /*#__PURE__*/React.createElement("div", _extends({}, radioProps, {
+      "aria-labelledby": titleId,
       className: `ax-radio-item ${className}`,
-      style: container
+      style: {
+        ...container,
+        outline: "none"
+      }
     }, handlers, props), /*#__PURE__*/React.createElement("div", {
       style: {
         display: "flex",
@@ -3932,6 +4185,7 @@ function RadioGroupItem({
       size: "md",
       icon: icon
     }), /*#__PURE__*/React.createElement("span", {
+      id: titleId,
       style: {
         fontSize: "var(--ax-text-md)",
         fontWeight: 600,
@@ -3988,12 +4242,15 @@ function RadioGroupItem({
   }
   const showMedia = type === "icon" || type === "avatar" || type === "payment";
   const leadingControl = type === "radio" || type === "checkbox";
-  return /*#__PURE__*/React.createElement("div", _extends({
-    role: "radio",
-    "aria-checked": selected,
-    "aria-disabled": disabled || undefined,
+  return /*#__PURE__*/React.createElement("div", _extends({}, actions ? {} : {
+    ...radioProps,
+    "aria-labelledby": titleId
+  }, {
     className: `ax-radio-item ${className}`,
-    style: container
+    style: {
+      ...container,
+      outline: "none"
+    }
   }, handlers, props), /*#__PURE__*/React.createElement("div", {
     style: {
       display: "flex",
@@ -4003,13 +4260,17 @@ function RadioGroupItem({
       flexGrow: 1,
       minWidth: 0
     }
-  }, leadingControl ? /*#__PURE__*/React.createElement("span", {
+  }, leadingControl ? /*#__PURE__*/React.createElement("span", _extends({}, actions ? {
+    ...radioProps,
+    "aria-labelledby": titleId
+  } : {}, {
     style: {
       display: "inline-flex",
       padding: "0.0625rem 0",
-      flexShrink: 0
+      flexShrink: 0,
+      outline: "none"
     }
-  }, /*#__PURE__*/React.createElement(Control, {
+  }), /*#__PURE__*/React.createElement(Control, {
     kind: type,
     size: size,
     selected: selected,
@@ -4042,6 +4303,7 @@ function RadioGroupItem({
       flexWrap: "wrap"
     }
   }, /*#__PURE__*/React.createElement("span", {
+    id: titleId,
     style: type === "payment" ? {
       fontSize: "var(--ax-text-md)",
       fontWeight: 500,
@@ -4070,12 +4332,21 @@ function RadioGroupItem({
       gap: "var(--ax-space-3)",
       alignItems: "center"
     }
-  }, actions) : null)), !leadingControl ? /*#__PURE__*/React.createElement(Control, {
+  }, actions) : null)), !leadingControl ? /*#__PURE__*/React.createElement("span", _extends({}, actions ? {
+    ...radioProps,
+    "aria-labelledby": titleId
+  } : {}, {
+    style: {
+      display: "inline-flex",
+      flexShrink: 0,
+      outline: "none"
+    }
+  }), /*#__PURE__*/React.createElement(Control, {
     kind: "checkboxBase",
     size: size,
     selected: selected,
     disabled: disabled
-  }) : null);
+  })) : null);
 }
 
 /* RadioGroupItemGroup — manages single-select across a list of items. */
@@ -4105,7 +4376,8 @@ function RadioGroupItemGroup({
     size: o.size || size,
     value: o.value,
     selected: value === o.value,
-    onSelect: onChange
+    onSelect: onChange,
+    tabIndex: value === o.value || value == null && o === options.find(x => !x.disabled) ? 0 : -1
   }))));
 }
 Object.assign(__ds_scope, { RadioGroupItem, RadioGroupItemGroup });
@@ -4297,6 +4569,7 @@ function Select({
   }, /*#__PURE__*/React.createElement("select", _extends({
     className: `ax-select ${invalid ? "ax-invalid" : ""}`,
     disabled: disabled,
+    "aria-invalid": invalid || undefined,
     onFocus: () => setOpen(true),
     onBlur: () => setOpen(false),
     style: {
@@ -5488,7 +5761,7 @@ const SIZE = {
 const TRACK = {
   underline: {
     gap: "var(--ax-space-3)",
-    borderBottom: "1px solid var(--ax-border-subtle)"
+    borderBottom: "1px solid #E9EAEB"
   },
   "button-brand": {
     gap: "var(--ax-space-1)"
@@ -5506,8 +5779,8 @@ const TRACK = {
     gap: "var(--ax-space-1)",
     padding: "var(--ax-space-1-5)",
     borderRadius: "var(--ax-radius-xl)",
-    background: "var(--ax-gray-50)",
-    boxShadow: "inset 0 0 0 1px var(--ax-border-subtle)"
+    background: "#FAFAFA",
+    boxShadow: "inset 0 0 0 1px #E9EAEB"
   }
 };
 function Badge({
@@ -5525,9 +5798,9 @@ function Badge({
       padding: s.badgePad,
       borderRadius: "var(--ax-radius-full)",
       boxSizing: "border-box",
-      background: brand ? "var(--ax-teal-50)" : "var(--ax-gray-50)",
-      boxShadow: `inset 0 0 0 1px ${brand ? "var(--ax-teal-100)" : "var(--ax-border-subtle)"}`,
-      color: brand ? "var(--ax-sea-depths)" : "var(--ax-text-primary)",
+      background: "#FAFAFA",
+      boxShadow: "inset 0 0 0 1px #E9EAEB",
+      color: "#414651",
       fontFamily: "var(--ax-font-base)",
       fontSize: s.badgeFont,
       lineHeight: s.badgeLine,
@@ -5540,6 +5813,21 @@ function Badge({
 }
 
 /* Per-type button appearance for the three Current/State combinations. */
+/* Per-type tab appearance. Colors from the Figma "Horizontal tabs" set (node 2196:44701):
+   inactive text #495057 (8.18:1), selected brand/underline text #064B50, underline bar #087990.
+   Accessibility addition: selected button-style tabs also get a 1px #8D949B outline (3.07:1) so the
+   selected state is not shown by a near-white fill alone (WCAG 1.4.1 / 1.4.11). */
+const T = {
+  text: "#495057",
+  textActive: "#212529",
+  brand: "#064B50",
+  bar: "#087990",
+  fill: "#F8F9FA",
+  hover: "#F8F9FA",
+  white: "#FEFEFE",
+  line: "#E9EAEB",
+  sel: "var(--ax-border-input)"
+};
 function buttonSkin(type, size, active, hover) {
   const s = SIZE[size];
   const base = {
@@ -5548,9 +5836,10 @@ function buttonSkin(type, size, active, hover) {
     borderRadius: "var(--ax-radius-sm)",
     border: "none",
     background: "transparent",
-    color: "var(--ax-text-tertiary)",
+    color: T.text,
     boxShadow: "none"
   };
+  const selRing = `inset 0 0 0 1px ${T.sel}`;
   switch (type) {
     case "underline":
       return {
@@ -5561,43 +5850,45 @@ function buttonSkin(type, size, active, hover) {
         background: "transparent",
         boxShadow: "none",
         alignItems: "center",
-        borderBottom: `2px solid ${active ? "var(--ax-sea-depths)" : "transparent"}`,
-        color: active ? "var(--ax-sea-depths)" : hover ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)"
+        borderBottom: `2px solid ${active ? T.bar : "transparent"}`,
+        color: active ? T.brand : hover ? T.textActive : T.text
       };
     case "button-brand":
       return {
         ...base,
-        background: active ? "var(--ax-teal-50)" : hover ? "var(--ax-teal-50)" : "transparent",
-        color: active || hover ? "var(--ax-sea-depths)" : "var(--ax-text-tertiary)"
+        background: active || hover ? T.fill : "transparent",
+        boxShadow: active ? selRing : "none",
+        color: active ? T.brand : hover ? T.textActive : T.text
       };
     case "button-gray":
       return {
         ...base,
-        background: active || hover ? "var(--ax-gray-50)" : "transparent",
-        color: active || hover ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)"
+        background: active || hover ? T.fill : "transparent",
+        boxShadow: active ? selRing : "none",
+        color: active || hover ? T.textActive : T.text
       };
     case "button-white":
       return {
         ...base,
-        background: active ? "var(--ax-white)" : hover ? "var(--ax-gray-50)" : "transparent",
-        boxShadow: active ? "0px 1px 3px 0px rgba(10,13,18,0.1), 0px 1px 2px -1px rgba(10,13,18,0.1)" : "none",
-        color: active || hover ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)"
+        background: active ? T.white : hover ? T.hover : "transparent",
+        boxShadow: active ? `${selRing}, 0px 1px 3px 0px rgba(10,13,18,0.1), 0px 1px 2px -1px rgba(10,13,18,0.1)` : "none",
+        color: active || hover ? T.textActive : T.text
       };
     case "button-minimal":
       return {
         ...base,
         borderRadius: "var(--ax-radius-md)",
-        background: active ? "var(--ax-white)" : hover ? "var(--ax-gray-50)" : "transparent",
-        boxShadow: active ? "inset 0 0 0 1px var(--ax-border-strong), 0px 1px 2px 0px rgba(10,13,18,0.05)" : "none",
-        color: active || hover ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)"
+        background: active || hover ? T.fill : "transparent",
+        boxShadow: active ? `${selRing}, 0px 1px 2px 0px rgba(10,13,18,0.05)` : "none",
+        color: active || hover ? T.textActive : T.text
       };
     case "button-border":
     default:
       return {
         ...base,
-        background: active ? "#FEFEFE" : hover ? "var(--ax-white)" : "transparent",
-        boxShadow: active ? "0px 1px 3px 0px rgba(10,13,18,0.1), 0px 1px 2px -1px rgba(10,13,18,0.1)" : "none",
-        color: active || hover ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)"
+        background: active ? T.white : hover ? T.hover : "transparent",
+        boxShadow: active ? `${selRing}, 0px 1px 3px 0px rgba(10,13,18,0.1), 0px 1px 2px -1px rgba(10,13,18,0.1)` : "none",
+        color: active || hover ? T.textActive : T.text
       };
   }
 }
@@ -5617,10 +5908,32 @@ function Tab({
     type: "button",
     role: "tab",
     "aria-selected": active,
+    tabIndex: active ? 0 : -1,
+    "aria-label": item.iconOnly ? item.label : undefined,
     className: `ax-tab ${active ? "ax-tab--active" : ""}`,
     onMouseEnter: () => setHover(true),
     onMouseLeave: () => setHover(false),
     onClick: () => onSelect && onSelect(),
+    onKeyDown: e => {
+      // Tabs pattern: arrow keys / Home / End move between tabs and select them.
+      const list = e.currentTarget.closest('[role="tablist"]');
+      if (!list) return;
+      const all = [...list.querySelectorAll('[role="tab"]:not(:disabled)')];
+      const i = all.indexOf(e.currentTarget);
+      const to = {
+        ArrowRight: i + 1,
+        ArrowDown: i + 1,
+        ArrowLeft: i - 1,
+        ArrowUp: i - 1,
+        Home: 0,
+        End: all.length - 1
+      }[e.key];
+      if (to == null) return;
+      e.preventDefault();
+      const next = all[(to + all.length) % all.length];
+      next.focus();
+      next.click();
+    },
     style: {
       display: "inline-flex",
       flexDirection: "row",
@@ -5706,6 +6019,45 @@ Object.assign(__ds_scope, { Tabs });
 
 // components/overlays/Drawer.jsx
 try { (() => {
+// Dialog behaviour: focus moves into the dialog on open, Tab stays inside it,
+// Escape closes it, and focus returns to the element that opened it.
+function useDialogFocus(open, onClose, ref) {
+  React.useEffect(() => {
+    if (!open || !ref.current) return;
+    const prev = document.activeElement;
+    const sel = 'a[href],button:not(:disabled),input:not(:disabled),select:not(:disabled),textarea:not(:disabled),[tabindex]:not([tabindex="-1"])';
+    const first = ref.current.querySelector(sel);
+    (first || ref.current).focus();
+    const onKey = e => {
+      if (e.key === "Escape") {
+        e.stopPropagation();
+        onClose && onClose();
+        return;
+      }
+      if (e.key !== "Tab" || !ref.current) return;
+      const f = [...ref.current.querySelectorAll(sel)];
+      if (!f.length) {
+        e.preventDefault();
+        return;
+      }
+      const a = f[0],
+        z = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === a) {
+        e.preventDefault();
+        z.focus();
+      } else if (!e.shiftKey && document.activeElement === z) {
+        e.preventDefault();
+        a.focus();
+      }
+    };
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      prev && prev.focus && prev.focus();
+    };
+  }, [open]);
+}
+
 /**
  * Drawer (Offcanvas) — side panel that slides in over a scrim.
  * Controlled via `open`. `side`: "right" | "left".
@@ -5721,6 +6073,8 @@ function Drawer({
   className = "",
   style = {}
 }) {
+  const dlg = React.useRef(null);
+  useDialogFocus(open, onClose, dlg);
   if (!open) return null;
   const edge = side === "left" ? {
     left: 0
@@ -5739,6 +6093,9 @@ function Drawer({
   }, /*#__PURE__*/React.createElement("div", {
     role: "dialog",
     "aria-modal": "true",
+    ref: dlg,
+    tabIndex: -1,
+    "aria-label": typeof title === "string" ? title : undefined,
     className: `ax-drawer ${className}`,
     onClick: e => e.stopPropagation(),
     style: {
@@ -5773,6 +6130,7 @@ function Drawer({
       color: "var(--ax-text-primary)"
     }
   }, title), /*#__PURE__*/React.createElement("button", {
+    type: "button",
     onClick: onClose,
     "aria-label": "Close",
     style: {
@@ -5869,6 +6227,7 @@ function ButtonTrigger({
     tabIndex: 0,
     "aria-haspopup": "menu",
     "aria-expanded": open,
+    className: "ax-dd-trigger",
     onMouseEnter: () => setHover(true),
     onMouseLeave: () => setHover(false),
     style: {
@@ -5924,6 +6283,7 @@ function IconTrigger({
     tabIndex: 0,
     "aria-haspopup": "menu",
     "aria-expanded": open,
+    className: "ax-dd-trigger",
     "aria-label": label || "More",
     onMouseEnter: () => setHover(true),
     onMouseLeave: () => setHover(false),
@@ -5950,6 +6310,7 @@ function AvatarTrigger({
     tabIndex: 0,
     "aria-haspopup": "menu",
     "aria-expanded": open,
+    className: "ax-dd-trigger",
     "aria-label": label || "Account menu",
     style: {
       width: "2.5rem",
@@ -6007,6 +6368,8 @@ function Item({
     role: it.checkbox ? "menuitemcheckbox" : "menuitem",
     "aria-checked": it.checkbox ? !!it.checked : undefined,
     disabled: dis,
+    className: "ax-dd-item",
+    tabIndex: -1,
     onMouseEnter: () => setHover(true),
     onMouseLeave: () => setHover(false),
     onClick: () => {
@@ -6118,13 +6481,34 @@ function Dropdown({
 }) {
   const [open, setOpen] = React.useState(false);
   const ref = React.useRef(null);
+  const menuRef = React.useRef(null);
+  const pending = React.useRef(null); // "first" | "last" when opened from the keyboard
+  const itemsOf = () => menuRef.current ? [...menuRef.current.querySelectorAll(".ax-dd-item:not(:disabled)")] : [];
+  const trigEl = () => ref.current ? ref.current.querySelector(".ax-dd-trigger, [aria-haspopup], button, [tabindex]") : null;
+  const close = refocus => {
+    setOpen(false);
+    if (refocus) {
+      const t = trigEl();
+      t && t.focus();
+    }
+  };
+  React.useEffect(() => {
+    if (!open || !pending.current) return;
+    const list = itemsOf();
+    const el = pending.current === "last" ? list[list.length - 1] : list[0];
+    pending.current = null;
+    el && el.focus();
+  }, [open]);
   React.useEffect(() => {
     if (!open) return;
     const onDoc = e => {
       if (ref.current && !ref.current.contains(e.target)) setOpen(false);
     };
     const onKey = e => {
-      if (e.key === "Escape") setOpen(false);
+      if (e.key === "Escape") {
+        e.preventDefault();
+        close(true);
+      }
     };
     document.addEventListener("mousedown", onDoc);
     document.addEventListener("keydown", onKey);
@@ -6134,7 +6518,16 @@ function Dropdown({
     };
   }, [open]);
   const side = align || (type === "button" && !trigger ? "left" : "right");
-  const trig = trigger ? trigger : type === "icon" ? /*#__PURE__*/React.createElement(IconTrigger, {
+  const trig = trigger ? React.isValidElement(trigger) ? React.cloneElement(trigger, {
+    "aria-haspopup": "menu",
+    "aria-expanded": open,
+    className: `${trigger.props.className || ""} ax-dd-trigger`.trim(),
+    // a non-button element used as trigger becomes a focusable button
+    ...(typeof trigger.type === "string" && trigger.type !== "button" && !trigger.props.role ? {
+      role: "button",
+      tabIndex: trigger.props.tabIndex ?? 0
+    } : {})
+  }) : trigger : type === "icon" ? /*#__PURE__*/React.createElement(IconTrigger, {
     open: open,
     label: label
   }) : type === "avatar" ? /*#__PURE__*/React.createElement(AvatarTrigger, {
@@ -6157,9 +6550,21 @@ function Dropdown({
   }, /*#__PURE__*/React.createElement("span", {
     onClick: () => setOpen(o => !o),
     onKeyDown: e => {
-      if (e.key === "Enter" || e.key === " ") {
+      // Menu button pattern: Enter/Space/ArrowDown open and focus the first item; ArrowUp the last.
+      if (e.key === "Enter" || e.key === " " || e.key === "ArrowDown") {
         e.preventDefault();
-        setOpen(o => !o);
+        pending.current = "first";
+        if (open) {
+          const l = itemsOf();
+          l[0] && l[0].focus();
+        } else setOpen(true);
+      } else if (e.key === "ArrowUp") {
+        e.preventDefault();
+        pending.current = "last";
+        if (open) {
+          const l = itemsOf();
+          l[l.length - 1] && l[l.length - 1].focus();
+        } else setOpen(true);
       }
     },
     style: {
@@ -6167,6 +6572,24 @@ function Dropdown({
     }
   }, trig), open ? /*#__PURE__*/React.createElement("div", {
     role: "menu",
+    ref: menuRef,
+    "aria-label": typeof label === "string" ? label : "Menu",
+    onKeyDown: e => {
+      const list = itemsOf();
+      const i = list.indexOf(document.activeElement);
+      const to = {
+        ArrowDown: i + 1,
+        ArrowUp: i - 1,
+        Home: 0,
+        End: list.length - 1
+      }[e.key];
+      if (to != null && list.length) {
+        e.preventDefault();
+        list[(to + list.length) % list.length].focus();
+      } else if (e.key === "Tab") {
+        setOpen(false);
+      }
+    },
     style: {
       position: "absolute",
       top: "calc(100% + 0.5rem)",
@@ -6227,7 +6650,7 @@ function Dropdown({
     return /*#__PURE__*/React.createElement(Item, {
       key: i,
       it: it,
-      close: () => setOpen(false)
+      close: () => close(true)
     });
   }))) : null);
 }
@@ -6236,6 +6659,45 @@ Object.assign(__ds_scope, { Dropdown });
 
 // components/overlays/Modal.jsx
 try { (() => {
+// Dialog behaviour: focus moves into the dialog on open, Tab stays inside it,
+// Escape closes it, and focus returns to the element that opened it.
+function useDialogFocus(open, onClose, ref) {
+  React.useEffect(() => {
+    if (!open || !ref.current) return;
+    const prev = document.activeElement;
+    const sel = 'a[href],button:not(:disabled),input:not(:disabled),select:not(:disabled),textarea:not(:disabled),[tabindex]:not([tabindex="-1"])';
+    const first = ref.current.querySelector(sel);
+    (first || ref.current).focus();
+    const onKey = e => {
+      if (e.key === "Escape") {
+        e.stopPropagation();
+        onClose && onClose();
+        return;
+      }
+      if (e.key !== "Tab" || !ref.current) return;
+      const f = [...ref.current.querySelectorAll(sel)];
+      if (!f.length) {
+        e.preventDefault();
+        return;
+      }
+      const a = f[0],
+        z = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === a) {
+        e.preventDefault();
+        z.focus();
+      } else if (!e.shiftKey && document.activeElement === z) {
+        e.preventDefault();
+        a.focus();
+      }
+    };
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      prev && prev.focus && prev.focus();
+    };
+  }, [open]);
+}
+
 /**
  * Modal — centered dialog over a scrim. Controlled via `open`.
  * Renders nothing when closed. Includes header (title + close), body, footer.
@@ -6250,6 +6712,8 @@ function Modal({
   className = "",
   style = {}
 }) {
+  const dlg = React.useRef(null);
+  useDialogFocus(open, onClose, dlg);
   if (!open) return null;
   return /*#__PURE__*/React.createElement("div", {
     className: "ax-modal-backdrop",
@@ -6268,6 +6732,8 @@ function Modal({
   }, /*#__PURE__*/React.createElement("div", {
     role: "dialog",
     "aria-modal": "true",
+    ref: dlg,
+    tabIndex: -1,
     "aria-label": typeof title === "string" ? title : undefined,
     className: `ax-modal ${className}`,
     onClick: e => e.stopPropagation(),
@@ -6302,6 +6768,7 @@ function Modal({
       color: "var(--ax-text-primary)"
     }
   }, title), /*#__PURE__*/React.createElement("button", {
+    type: "button",
     onClick: onClose,
     "aria-label": "Close",
     style: {

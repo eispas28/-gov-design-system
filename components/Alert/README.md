@@ -45,5 +45,23 @@ Turn off the heading and action, keep the description, and put the bold lead-in,
 </div>
 ```
 
+
+## Accessibility
+
+**Built in**
+
+- `role="alert"` for error and warning, `role="status"` for info and success.
+- Icons are `aria-hidden`; the close button is named by `dismissLabel` (default "Dismiss").
+- All text is at least 4.5:1 in every theme and hierarchy; links in the description are underlined.
+
+**You provide**
+
+- A real `actionHref` when the action navigates; otherwise use `onAction`.
+- Don't rely on color alone: keep the heading or a bold lead-in that says what happened.
+
+**Keyboard**
+
+- Tab reaches the action and the close button; Enter activates them.
+
 Family guidelines and related components: `components/Badge/README.md`.
 Types: `components/Alert/Alert.d.ts`. Source: `components/src/components/feedback/Alert.jsx`.

@@ -20,8 +20,8 @@
     
     return (
       <div className="col" style={{maxWidth:320}}>
-        <Select defaultValue="bc"><option value="bc">Birth certificate</option><option value="dp">Diploma</option></Select>
-        <Select invalid size="sm"><option>Document Type</option></Select>
+        <Select aria-label="Document type" defaultValue="bc"><option value="bc">Birth certificate</option><option value="dp">Diploma</option></Select>
+        <Select aria-label="Document type (invalid)" invalid size="sm"><option>Document Type</option></Select>
       </div>
     );
   }

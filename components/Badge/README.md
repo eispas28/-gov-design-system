@@ -12,3 +12,19 @@ Feedback & status components for ApostilleXpress: order-status badges, inline al
 ```
 
 Badge colors: gray, brand, success, warning, danger, info. Order-status convention: Draft=gray, Submitted=info, In review=warning, Apostilled=success, Rejected=danger.
+
+## Accessibility
+
+**Built in**
+
+- The remove button is a `<button aria-label="Remove">`; its icon is `aria-hidden`.
+- Badge text colors meet 4.5:1 on their fills.
+
+**You provide**
+
+- Badge text that makes sense alone ("Paid", not just a color).
+- Change `aria-label` on remove buttons when several badges sit together ("Remove Paid filter").
+
+**Keyboard**
+
+- Remove button: Tab, then Enter or Space.

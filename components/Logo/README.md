@@ -7,3 +7,17 @@ ApostilleXpress brand logos. Three lockups — `mark` (AX monogram in a rounded 
 ```
 
 Set `basePath` to point at the `assets/logos` folder relative to your page. Clear space: keep at least the height of the "A" around the wordmark. Never recolor or stretch the marks — use the supplied tones.
+
+## Accessibility
+
+**Built in**
+
+- `<img>` with `alt` ("ApostilleXpress").
+
+**You provide**
+
+- Wrap in a link to home with the same name if it navigates.
+
+**Keyboard**
+
+- Not focusable unless linked.

@@ -29,7 +29,7 @@
             { label: "Reassign", icon: I("arrow-left-right") },
             { label: "Cancel order", icon: I("x-circle"), danger: true },
           ]} />
-        <Dropdown align="right" trigger={<span style={{cursor:"pointer",fontSize:22,color:"var(--ax-text-secondary)"}}>{I("three-dots-vertical")}</span>}
+        <Dropdown align="right" trigger={<span aria-label="More actions" style={{cursor:"pointer",fontSize:22,color:"var(--ax-text-secondary)"}}>{I("three-dots-vertical")}</span>}
           items={[{label:"Edit"},{label:"Duplicate"},{divider:true},{label:"Delete",danger:true}]} />
       </div>
     );

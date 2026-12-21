@@ -15,7 +15,7 @@ const Dots = () => (
 function ButtonTrigger({ label, icon, open }) {
   const [hover, setHover] = React.useState(false);
   return (
-    <span role="button" tabIndex={0} aria-haspopup="menu" aria-expanded={open}
+    <span role="button" tabIndex={0} aria-haspopup="menu" aria-expanded={open} className="ax-dd-trigger"
       onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)}
       style={{
         height: "2.5rem", boxSizing: "border-box", display: "inline-flex", alignItems: "center", gap: "var(--ax-space-1)", padding: "0.625rem 0.875rem",
@@ -34,7 +34,7 @@ function ButtonTrigger({ label, icon, open }) {
 function IconTrigger({ open, label }) {
   const [hover, setHover] = React.useState(false);
   return (
-    <span role="button" tabIndex={0} aria-haspopup="menu" aria-expanded={open} aria-label={label || "More"}
+    <span role="button" tabIndex={0} aria-haspopup="menu" aria-expanded={open} className="ax-dd-trigger" aria-label={label || "More"}
       onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)}
       style={{
         display: "inline-flex", alignItems: "center", justifyContent: "center", padding: "var(--ax-space-1-5)", borderRadius: "var(--ax-radius-sm)",
@@ -48,7 +48,7 @@ function IconTrigger({ open, label }) {
 
 function AvatarTrigger({ open, avatar, label }) {
   return (
-    <span role="button" tabIndex={0} aria-haspopup="menu" aria-expanded={open} aria-label={label || "Account menu"}
+    <span role="button" tabIndex={0} aria-haspopup="menu" aria-expanded={open} className="ax-dd-trigger" aria-label={label || "Account menu"}
       style={{
         width: "2.5rem", height: "2.5rem", borderRadius: "50%", overflow: "hidden", display: "inline-flex", alignItems: "center", justifyContent: "center",
         background: "rgb(245,245,245)", boxShadow: "inset 0 0 0 0.75px rgba(0,0,0,0.08)" + (open ? ", " + RING : ""),
@@ -69,6 +69,7 @@ function Item({ it, close }) {
   return (
     <div style={{ display: "flex", padding: "0.0625rem var(--ax-space-1-5)" }}>
       <button type="button" role={it.checkbox ? "menuitemcheckbox" : "menuitem"} aria-checked={it.checkbox ? !!it.checked : undefined} disabled={dis}
+        className="ax-dd-item" tabIndex={-1}
         onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)}
         onClick={() => { if (!it.checkbox) close(); it.onClick && it.onClick(); }}
         style={{
@@ -102,25 +103,55 @@ function Item({ it, close }) {
 export function Dropdown({ type = "button", trigger, label = "Account", icon, avatar, header, headerContent, items = [], align, width = 248, className = "", style = {} }) {
   const [open, setOpen] = React.useState(false);
   const ref = React.useRef(null);
+  const menuRef = React.useRef(null);
+  const pending = React.useRef(null); // "first" | "last" when opened from the keyboard
+  const itemsOf = () => (menuRef.current ? [...menuRef.current.querySelectorAll(".ax-dd-item:not(:disabled)")] : []);
+  const trigEl = () => (ref.current ? ref.current.querySelector(".ax-dd-trigger, [aria-haspopup], button, [tabindex]") : null);
+  const close = (refocus) => { setOpen(false); if (refocus) { const t = trigEl(); t && t.focus(); } };
+  React.useEffect(() => {
+    if (!open || !pending.current) return;
+    const list = itemsOf();
+    const el = pending.current === "last" ? list[list.length - 1] : list[0];
+    pending.current = null;
+    el && el.focus();
+  }, [open]);
   React.useEffect(() => {
     if (!open) return;
     const onDoc = (e) => { if (ref.current && !ref.current.contains(e.target)) setOpen(false); };
-    const onKey = (e) => { if (e.key === "Escape") setOpen(false); };
+    const onKey = (e) => { if (e.key === "Escape") { e.preventDefault(); close(true); } };
     document.addEventListener("mousedown", onDoc);
     document.addEventListener("keydown", onKey);
     return () => { document.removeEventListener("mousedown", onDoc); document.removeEventListener("keydown", onKey); };
   }, [open]);
   const side = align || (type === "button" && !trigger ? "left" : "right");
   const trig = trigger
-    ? trigger
+    ? (React.isValidElement(trigger)
+        ? React.cloneElement(trigger, {
+            "aria-haspopup": "menu", "aria-expanded": open, className: `${trigger.props.className || ""} ax-dd-trigger`.trim(),
+            // a non-button element used as trigger becomes a focusable button
+            ...(typeof trigger.type === "string" && trigger.type !== "button" && !trigger.props.role ? { role: "button", tabIndex: trigger.props.tabIndex ?? 0 } : {}),
+          })
+        : trigger)
     : type === "icon" ? <IconTrigger open={open} label={label}></IconTrigger>
     : type === "avatar" ? <AvatarTrigger open={open} avatar={avatar} label={label}></AvatarTrigger>
     : <ButtonTrigger open={open} label={label} icon={icon}></ButtonTrigger>;
   return (
     <div ref={ref} className={`ax-dropdown ${className}`} style={{ position: "relative", display: "inline-block", ...style }}>
-      <span onClick={() => setOpen((o) => !o)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setOpen((o) => !o); } }} style={{ display: "inline-flex" }}>{trig}</span>
+      <span onClick={() => setOpen((o) => !o)} onKeyDown={(e) => {
+        // Menu button pattern: Enter/Space/ArrowDown open and focus the first item; ArrowUp the last.
+        if (e.key === "Enter" || e.key === " " || e.key === "ArrowDown") { e.preventDefault(); pending.current = "first"; if (open) { const l = itemsOf(); l[0] && l[0].focus(); } else setOpen(true); }
+        else if (e.key === "ArrowUp") { e.preventDefault(); pending.current = "last"; if (open) { const l = itemsOf(); l[l.length - 1] && l[l.length - 1].focus(); } else setOpen(true); }
+      }} style={{ display: "inline-flex" }}>{trig}</span>
       {open ? (
-        <div role="menu" style={{
+        <div role="menu" ref={menuRef} aria-label={typeof label === "string" ? label : "Menu"}
+          onKeyDown={(e) => {
+            const list = itemsOf();
+            const i = list.indexOf(document.activeElement);
+            const to = { ArrowDown: i + 1, ArrowUp: i - 1, Home: 0, End: list.length - 1 }[e.key];
+            if (to != null && list.length) { e.preventDefault(); list[(to + list.length) % list.length].focus(); }
+            else if (e.key === "Tab") { setOpen(false); }
+          }}
+          style={{
           position: "absolute", top: "calc(100% + 0.5rem)", [side]: 0, zIndex: "var(--ax-z-dropdown, 1000)",
           width, boxSizing: "border-box", overflow: "hidden", borderRadius: "var(--ax-radius-md)", background: "rgb(255,255,255)",
           boxShadow: "0 0 0 1px rgba(0,0,0,0.08), 0px 12px 16px -4px rgba(10,13,18,0.08), 0px 4px 6px -2px rgba(10,13,18,0.03), 0px 2px 2px -1px rgba(10,13,18,0.04)",
@@ -135,7 +166,7 @@ export function Dropdown({ type = "button", trigger, label = "Account", icon, av
             {items.map((it, i) => {
               if (it.divider) return <div key={i} style={{ padding: "var(--ax-space-1) 0" }}><div style={{ height: 1, background: "rgb(233,234,235)" }}></div></div>;
               if (it.header) return <div key={i} style={{ padding: "var(--ax-space-2) var(--ax-space-4) var(--ax-space-1)", fontWeight: 600, fontSize: "var(--ax-text-xs)", lineHeight: "1.125rem", color: "rgb(113,118,128)" }}>{it.header}</div>;
-              return <Item key={i} it={it} close={() => setOpen(false)}></Item>;
+              return <Item key={i} it={it} close={() => close(true)}></Item>;
             })}
           </div>
         </div>

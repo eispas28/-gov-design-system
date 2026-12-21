@@ -19,5 +19,20 @@ Also accepts the native attributes of `React.ButtonHTMLAttributes<HTMLButtonElem
 </div>
 ```
 
+
+## Accessibility
+
+**Built in**
+
+- `<button>` with `aria-label`; the icon is `aria-hidden`.
+
+**You provide**
+
+- A `label` (it becomes the accessible name).
+
+**Keyboard**
+
+- Tab to focus; Enter or Space activates.
+
 Family guidelines and related components: `components/Button/README.md`.
 Types: `components/IconButton/IconButton.d.ts`. Source: `components/src/components/buttons/IconButton.jsx`.

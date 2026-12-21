@@ -15,4 +15,20 @@ Accordion — stacked expandable panels.
   {title:"Can I cancel an order?",content:"Orders can be cancelled until they are In Process."}]} /></div>
 ```
 
+
+## Accessibility
+
+**Built in**
+
+- Each header is a `<button>` with `aria-expanded`.
+- Chevron icon is `aria-hidden`.
+
+**You provide**
+
+- Short, unique header text: it is the button's name.
+
+**Keyboard**
+
+- Tab to a header; Enter or Space opens or closes it.
+
 Types: `components/Accordion/Accordion.d.ts`. Source: `components/src/components/data-display/Accordion.jsx`.

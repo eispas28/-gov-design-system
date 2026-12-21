@@ -48,10 +48,25 @@ def fix_blobs(src, depth):
     up = "../" * depth
     return re.sub(r"/_blob/([A-Za-z0-9_-]+)", lambda m: up + blob[m.group(1)] if m.group(1) in blob else m.group(0), src)
 
-def write_page(src, dest, depth):
+def fix_local_src(src, srcdir, depth):
+    # scripts/images the preview loads from its own folder (e.g. src="InfoCard.jsx")
+    up = "../" * depth
+    def rep(m):
+        v = m.group(2)
+        if re.match(r"^(https?:|//|/|#|data:|\.\./)", v) or not os.path.exists(os.path.join(srcdir, v)):
+            return m.group(0)
+        return f'{m.group(1)}="{up}{os.path.normpath(os.path.join(srcdir, v))}"'
+    return re.sub(r'\b(src|href)="([^"]+)"', rep, src)
+
+def write_page(src, dest, depth, srcdir=".", title="Preview"):
     attrs, body = card_attrs(src)
     body = fix_blobs(body, depth)
-    inj = head_inject(depth)
+    body = fix_local_src(body, srcdir, depth)
+    if not re.search(r"<title>", body, re.I):
+        inj_title = f"<title>{html.escape(title)}</title>"
+    else:
+        inj_title = ""
+    inj = inj_title + head_inject(depth)
     if re.search(r"<head[^>]*>", body, re.I):
         body = re.sub(r"(<head[^>]*>)", lambda m: m.group(1) + "\n" + inj, body, count=1, flags=re.I)
     else:
@@ -73,7 +88,7 @@ nav = {"title": ds.get("title", "Design System"), "components": [], "guidelines"
 
 for p in sorted(glob.glob("components/*/preview.html")):
     name = p.split("/")[1]
-    a = write_page(open(p).read(), f"{OUT}/components/{name}.html", 2)
+    a = write_page(open(p).read(), f"{OUT}/components/{name}.html", 2, os.path.dirname(p), f"{name} preview")
     readme = f"components/{name}/README.md"
     item = {"name": name, "group": a.get("group", "Components"), "subtitle": a.get("subtitle", ""),
             "height": height_of(a), "page": f"{OUT}/components/{name}.html",
@@ -85,7 +100,7 @@ for p in sorted(glob.glob("components/*/preview.html")):
 
 for p in sorted(glob.glob("guidelines/*.card.html")):
     name = os.path.basename(p)[:-len(".card.html")]
-    a = write_page(open(p).read(), f"{OUT}/guidelines/{name}.html", 2)
+    a = write_page(open(p).read(), f"{OUT}/guidelines/{name}.html", 2, "guidelines", name)
     nav["guidelines"].append({"name": a.get("name", name), "group": a.get("group", "Foundations"),
                               "subtitle": a.get("subtitle", ""), "height": height_of(a, 240),
                               "page": f"{OUT}/guidelines/{name}.html"})

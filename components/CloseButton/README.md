@@ -17,5 +17,21 @@ Also accepts the native attributes of `React.ButtonHTMLAttributes<HTMLButtonElem
 </div>
 ```
 
+
+## Accessibility
+
+**Built in**
+
+- `<button>` with `aria-label` (default "Close"); icon is `aria-hidden`.
+- 36–44px target; `#848B92` icon (3.45:1).
+
+**You provide**
+
+- A specific `label` when there are several close buttons ("Close filters").
+
+**Keyboard**
+
+- Tab to focus; Enter or Space closes.
+
 Family guidelines and related components: `components/Button/README.md`.
 Types: `components/CloseButton/CloseButton.d.ts`. Source: `components/src/components/buttons/CloseButton.jsx`.

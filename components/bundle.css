@@ -184,3 +184,13 @@ a:hover { text-decoration: underline; }
 
 /* ── components.css ── */
 
+/* ---- Keyboard focus for components without their own focus style (WCAG 2.4.7) ---- */
+.ax-tab:focus-visible,
+.ax-carousel-dot:focus-visible,
+.ax-sidenav-item:focus-visible { outline: 2px solid var(--ax-blue-400) !important; outline-offset: 2px; }
+/* Dropdown: visible keyboard focus on the trigger and on menu items */
+.ax-dd-trigger:focus-visible { outline: 2px solid var(--ax-blue-400) !important; outline-offset: 2px; }
+.ax-dd-item:focus-visible { outline: 2px solid var(--ax-blue-400) !important; outline-offset: -2px; background: #F2F2F2 !important; }
+.ax-list-item[role="button"]:focus-visible,
+.ax-notification[role="button"]:focus-visible { outline: 2px solid var(--ax-blue-400) !important; outline-offset: -2px; }
+.ax-upload-zone:focus-visible { outline: 2px solid var(--ax-blue-400) !important; outline-offset: 2px; }

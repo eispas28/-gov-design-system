@@ -15,7 +15,7 @@ const TYPES = {
 export function NotificationItem({ title, body, time, type = "order", avatar, unread = false, onClick, className = "", style = {} }) {
   const t = TYPES[type] || TYPES.order;
   return (
-    <div onClick={onClick} className={`ax-notification ${onClick ? "ax-row--hover" : ""} ${className}`}
+    <div onClick={onClick} {...(onClick ? { role: "button", tabIndex: 0, onKeyDown: (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); onClick(e); } } } : {})} className={`ax-notification ${onClick ? "ax-row--hover" : ""} ${className}`}
       style={{ display: "flex", gap: "var(--ax-space-3)", padding: "0.8125rem var(--ax-space-4)", background: unread ? "var(--ax-teal-50)" : "transparent", cursor: onClick ? "pointer" : "default", fontFamily: "var(--ax-font-base)", ...style }}>
       {avatar ? (
         <span style={{ flexShrink: 0 }}>{avatar}</span>

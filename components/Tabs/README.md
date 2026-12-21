@@ -9,3 +9,19 @@ Navigation primitives: Tabs (underline / pill), Breadcrumb, Pagination. Active s
 
 <Pagination page={3} total={12} onChange={setPage} />
 ```
+
+## Accessibility
+
+**Built in**
+
+- `role="tablist"` / `role="tab"` with `aria-selected`; only the selected tab is in the Tab order.
+- Icon-only tabs take their label as `aria-label`; visible focus ring.
+- Selected tab is shown by more than color: underline bar `#087990` (5.06:1) or, for button styles, a 1px `#8D949B` outline (3.07:1). Text is `#495057` (8.18:1) and `#064B50` / `#212529` when selected.
+
+**You provide**
+
+- Link each tab to its panel (`aria-controls` / `role="tabpanel"`) in your page.
+
+**Keyboard**
+
+- Tab into the tab list; ArrowLeft/ArrowRight, Home and End move and select.

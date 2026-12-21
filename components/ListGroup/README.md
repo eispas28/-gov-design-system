@@ -13,4 +13,19 @@ ListGroup — bordered vertical list; compose with ListItem.
 </ListGroup></div>
 ```
 
+
+## Accessibility
+
+**Built in**
+
+- Container for ListItems.
+
+**You provide**
+
+- Use a real list (`<ul>`) around items if the order matters to the reader.
+
+**Keyboard**
+
+- Clickable items are focusable.
+
 Types: `components/ListGroup/ListGroup.d.ts`. Source: `components/src/components/data-display/ListGroup.jsx`.

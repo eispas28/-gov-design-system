@@ -17,5 +17,20 @@ RadioGroupItemGroup — a list of RadioGroupItem rows with one selected value.
   {title:"Pickup",supportingText:"Collect at the Secretary of State office.",value:"pickup"}]} /></div>
 ```
 
+
+## Accessibility
+
+**Built in**
+
+- `role="radiogroup"`; only the selected (or first) item is in the Tab order.
+
+**You provide**
+
+- `aria-label` or a visible group label.
+
+**Keyboard**
+
+- Tab into the group; arrow keys move and select.
+
 Family guidelines and related components: `components/Input/README.md`.
 Types: `components/RadioGroupItem/RadioGroupItem.d.ts`. Source: `components/src/components/forms/RadioGroupItem.jsx`.

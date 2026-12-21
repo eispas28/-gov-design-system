@@ -533,7 +533,7 @@
    "name": "Toast",
    "group": "Feedback",
    "subtitle": "",
-   "height": 190,
+   "height": 420,
    "page": "site/components/Toast.html",
    "readme": "components/Toast/README.md"
   },

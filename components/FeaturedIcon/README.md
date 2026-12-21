@@ -19,5 +19,20 @@ FeaturedIcon — colored icon container (empty states, tiles, alerts).
 </div>
 ```
 
+
+## Accessibility
+
+**Built in**
+
+- Decorative: `aria-hidden`.
+
+**You provide**
+
+- Put the meaning in nearby text.
+
+**Keyboard**
+
+- Not focusable.
+
 Family guidelines and related components: `components/Divider/README.md`.
 Types: `components/FeaturedIcon/FeaturedIcon.d.ts`. Source: `components/src/components/layout/FeaturedIcon.jsx`.

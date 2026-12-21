@@ -22,3 +22,18 @@ Data-display surfaces for ApostilleXpress dashboards: Card (with header/body/foo
 ```
 
 Cards use 12px radius + subtle shadow. Table header is uppercase gray on gray-50; rows hover.
+
+## Accessibility
+
+**Built in**
+
+- Plain container; no role.
+
+**You provide**
+
+- A heading inside the card (CardHeader title) so screen-reader users can jump to it.
+- Put interactive content in real buttons or links, not on the card itself.
+
+**Keyboard**
+
+- Not focusable.

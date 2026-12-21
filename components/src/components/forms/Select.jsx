@@ -12,6 +12,7 @@ export function Select({ size = "md", invalid = false, disabled = false, childre
       <select
         className={`ax-select ${invalid ? "ax-invalid" : ""}`}
         disabled={disabled}
+        aria-invalid={invalid || undefined}
         onFocus={() => setOpen(true)}
         onBlur={() => setOpen(false)}
         style={{

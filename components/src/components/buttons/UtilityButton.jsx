@@ -23,7 +23,7 @@ function look(h, st) {
 export function UtilityButton({ icon, label, size = "sm", hierarchy = "secondary", state, disabled = false, className = "", style = {}, ...props }) {
   const [hover, setHover] = React.useState(false);
   const [focus, setFocus] = React.useState(false);
-  const st = state || (disabled ? "disabled" : hover ? "hover" : focus ? "focused" : "default");
+  const st = (focus && !disabled) ? "focused" : state || (disabled ? "disabled" : hover ? "hover" : "default");
   const L = look(hierarchy, st);
   const ico = size === "xs" ? 16 : 20;
   return (

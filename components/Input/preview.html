@@ -20,9 +20,9 @@
     
     return (
       <div className="col" style={{maxWidth:360}}>
-        <Input placeholder="Destination Country" />
-        <Input leadingIcon={I("search")} placeholder="Search orders" />
-        <Input invalid defaultValue="Invalid value" />
+        <Input aria-label="Destination country" placeholder="Destination Country" />
+        <Input aria-label="Search orders" leadingIcon={I("search")} placeholder="Search orders" />
+        <Input aria-label="Example invalid field" invalid defaultValue="Invalid value" />
       </div>
     );
   }

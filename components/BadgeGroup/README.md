@@ -20,5 +20,20 @@ BadgeGroup — a badge and a message in one pill (kit "Badge group", leading or 
 </div>
 ```
 
+
+## Accessibility
+
+**Built in**
+
+- Text and arrow icon; the icon is `aria-hidden`.
+
+**You provide**
+
+- Wrap in a link or button yourself if it is clickable.
+
+**Keyboard**
+
+- Not focusable unless you wrap it.
+
 Family guidelines and related components: `components/Badge/README.md`.
 Types: `components/Badge/Badge.d.ts`. Source: `components/src/components/feedback/Badge.jsx`.

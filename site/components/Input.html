@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="stylesheet" href="../../tokens.css">
+<title>Input preview</title><link rel="stylesheet" href="../../tokens.css">
 <link rel="stylesheet" href="../../components/bundle.css">
 <script src="../../components/lib/react.production.min.js"></script>
 <script src="../../components/lib/react-dom.production.min.js"></script>
@@ -24,9 +24,9 @@
     
     return (
       <div className="col" style={{maxWidth:360}}>
-        <Input placeholder="Destination Country" />
-        <Input leadingIcon={I("search")} placeholder="Search orders" />
-        <Input invalid defaultValue="Invalid value" />
+        <Input aria-label="Destination country" placeholder="Destination Country" />
+        <Input aria-label="Search orders" leadingIcon={I("search")} placeholder="Search orders" />
+        <Input aria-label="Example invalid field" invalid defaultValue="Invalid value" />
       </div>
     );
   }

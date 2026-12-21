@@ -16,14 +16,14 @@ const SIZE = {
 
 /* Track (container) geometry per type — exact values from the kit. */
 const TRACK = {
-  underline: { gap: "var(--ax-space-3)", borderBottom: "1px solid var(--ax-border-subtle)" },
+  underline: { gap: "var(--ax-space-3)", borderBottom: "1px solid #E9EAEB" },
   "button-brand": { gap: "var(--ax-space-1)" },
   "button-gray": { gap: "var(--ax-space-1)" },
   "button-white": { gap: "var(--ax-space-1)" },
   "button-minimal": { gap: "var(--ax-space-1)" },
   "button-border": {
     gap: "var(--ax-space-1)", padding: "var(--ax-space-1-5)", borderRadius: "var(--ax-radius-xl)",
-    background: "var(--ax-gray-50)", boxShadow: "inset 0 0 0 1px var(--ax-border-subtle)",
+    background: "#FAFAFA", boxShadow: "inset 0 0 0 1px #E9EAEB",
   },
 };
 
@@ -33,9 +33,9 @@ function Badge({ value, size, brand }) {
     <span style={{
       display: "inline-flex", alignItems: "center", justifyContent: "center",
       height: s.badgeH, padding: s.badgePad, borderRadius: "var(--ax-radius-full)", boxSizing: "border-box",
-      background: brand ? "var(--ax-teal-50)" : "var(--ax-gray-50)",
-      boxShadow: `inset 0 0 0 1px ${brand ? "var(--ax-teal-100)" : "var(--ax-border-subtle)"}`,
-      color: brand ? "var(--ax-sea-depths)" : "var(--ax-text-primary)",
+      background: "#FAFAFA",
+      boxShadow: "inset 0 0 0 1px #E9EAEB",
+      color: "#414651",
       fontFamily: "var(--ax-font-base)", fontSize: s.badgeFont, lineHeight: s.badgeLine,
       fontWeight: "var(--ax-fw-medium)", textAlign: "center", whiteSpace: "nowrap", flexShrink: 0,
     }}>{value}</span>
@@ -43,44 +43,55 @@ function Badge({ value, size, brand }) {
 }
 
 /* Per-type button appearance for the three Current/State combinations. */
+/* Per-type tab appearance. Colors from the Figma "Horizontal tabs" set (node 2196:44701):
+   inactive text #495057 (8.18:1), selected brand/underline text #064B50, underline bar #087990.
+   Accessibility addition: selected button-style tabs also get a 1px #8D949B outline (3.07:1) so the
+   selected state is not shown by a near-white fill alone (WCAG 1.4.1 / 1.4.11). */
+const T = {
+  text: "#495057", textActive: "#212529", brand: "#064B50", bar: "#087990",
+  fill: "#F8F9FA", hover: "#F8F9FA", white: "#FEFEFE", line: "#E9EAEB", sel: "var(--ax-border-input)",
+};
 function buttonSkin(type, size, active, hover) {
   const s = SIZE[size];
   const base = {
     height: s.h, padding: "var(--ax-space-2) var(--ax-space-3)", borderRadius: "var(--ax-radius-sm)", border: "none",
-    background: "transparent", color: "var(--ax-text-tertiary)", boxShadow: "none",
+    background: "transparent", color: T.text, boxShadow: "none",
   };
+  const selRing = `inset 0 0 0 1px ${T.sel}`;
   switch (type) {
     case "underline":
       return {
         height: s.underlineH, padding: "0 var(--ax-space-1) var(--ax-space-3)", borderRadius: 0, border: "none",
         background: "transparent", boxShadow: "none", alignItems: "center",
-        borderBottom: `2px solid ${active ? "var(--ax-sea-depths)" : "transparent"}`,
-        color: active ? "var(--ax-sea-depths)" : hover ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)",
+        borderBottom: `2px solid ${active ? T.bar : "transparent"}`,
+        color: active ? T.brand : hover ? T.textActive : T.text,
       };
     case "button-brand":
       return { ...base,
-        background: active ? "var(--ax-teal-50)" : hover ? "var(--ax-teal-50)" : "transparent",
-        color: active || hover ? "var(--ax-sea-depths)" : "var(--ax-text-tertiary)" };
+        background: active || hover ? T.fill : "transparent",
+        boxShadow: active ? selRing : "none",
+        color: active ? T.brand : hover ? T.textActive : T.text };
     case "button-gray":
       return { ...base,
-        background: active || hover ? "var(--ax-gray-50)" : "transparent",
-        color: active || hover ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)" };
+        background: active || hover ? T.fill : "transparent",
+        boxShadow: active ? selRing : "none",
+        color: active || hover ? T.textActive : T.text };
     case "button-white":
       return { ...base,
-        background: active ? "var(--ax-white)" : hover ? "var(--ax-gray-50)" : "transparent",
-        boxShadow: active ? "0px 1px 3px 0px rgba(10,13,18,0.1), 0px 1px 2px -1px rgba(10,13,18,0.1)" : "none",
-        color: active || hover ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)" };
+        background: active ? T.white : hover ? T.hover : "transparent",
+        boxShadow: active ? `${selRing}, 0px 1px 3px 0px rgba(10,13,18,0.1), 0px 1px 2px -1px rgba(10,13,18,0.1)` : "none",
+        color: active || hover ? T.textActive : T.text };
     case "button-minimal":
       return { ...base, borderRadius: "var(--ax-radius-md)",
-        background: active ? "var(--ax-white)" : hover ? "var(--ax-gray-50)" : "transparent",
-        boxShadow: active ? "inset 0 0 0 1px var(--ax-border-strong), 0px 1px 2px 0px rgba(10,13,18,0.05)" : "none",
-        color: active || hover ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)" };
+        background: active || hover ? T.fill : "transparent",
+        boxShadow: active ? `${selRing}, 0px 1px 2px 0px rgba(10,13,18,0.05)` : "none",
+        color: active || hover ? T.textActive : T.text };
     case "button-border":
     default:
       return { ...base,
-        background: active ? "#FEFEFE" : hover ? "var(--ax-white)" : "transparent",
-        boxShadow: active ? "0px 1px 3px 0px rgba(10,13,18,0.1), 0px 1px 2px -1px rgba(10,13,18,0.1)" : "none",
-        color: active || hover ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)" };
+        background: active ? T.white : hover ? T.hover : "transparent",
+        boxShadow: active ? `${selRing}, 0px 1px 3px 0px rgba(10,13,18,0.1), 0px 1px 2px -1px rgba(10,13,18,0.1)` : "none",
+        color: active || hover ? T.textActive : T.text };
   }
 }
 
@@ -90,10 +101,23 @@ function Tab({ item, type, size, active, fullWidth, onSelect }) {
   const skin = buttonSkin(type, size, active, hover);
   const brandBadge = active && (type === "underline" || type === "button-brand");
   return (
-    <button type="button" role="tab" aria-selected={active}
+    <button type="button" role="tab" aria-selected={active} tabIndex={active ? 0 : -1}
+      aria-label={item.iconOnly ? item.label : undefined}
       className={`ax-tab ${active ? "ax-tab--active" : ""}`}
       onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)}
       onClick={() => onSelect && onSelect()}
+      onKeyDown={(e) => {
+        // Tabs pattern: arrow keys / Home / End move between tabs and select them.
+        const list = e.currentTarget.closest('[role="tablist"]');
+        if (!list) return;
+        const all = [...list.querySelectorAll('[role="tab"]:not(:disabled)')];
+        const i = all.indexOf(e.currentTarget);
+        const to = { ArrowRight: i + 1, ArrowDown: i + 1, ArrowLeft: i - 1, ArrowUp: i - 1, Home: 0, End: all.length - 1 }[e.key];
+        if (to == null) return;
+        e.preventDefault();
+        const next = all[(to + all.length) % all.length];
+        next.focus(); next.click();
+      }}
       style={{
         display: "inline-flex", flexDirection: "row", gap: "var(--ax-space-2)", alignItems: "center",
         justifyContent: "center", boxSizing: "border-box", flexShrink: 0,

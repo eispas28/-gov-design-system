@@ -151,7 +151,7 @@ export function Button({
   const s = SIZES[size] || SIZES.md;
   const isLink = variant === "link" || variant === "link-gray";
   const pal = resolve(variant, destructive);
-  const st = state || (disabled ? "disabled" : loading ? "loading" : hover ? "hover" : focus ? "focused" : "default");
+  const st = (focus && !disabled) ? "focused" : state || (disabled ? "disabled" : loading ? "loading" : hover ? "hover" : "default");
   const look = st === "disabled" ? pal.disabled
     : st === "loading" ? (pal.loading || pal.default)
     : st === "hover" ? pal.hover

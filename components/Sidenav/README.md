@@ -22,4 +22,19 @@ SideNav — the Competent Authority Portal's primary left navigation rail. Two f
 </div>
 ```
 
+
+## Accessibility
+
+**Built in**
+
+- `<nav aria-label="Portal navigation">`; the current item has `aria-current`; icons are decorative.
+
+**You provide**
+
+- Short item labels; keep the order consistent across pages.
+
+**Keyboard**
+
+- Tab through the items.
+
 Types: `components/SideNav/SideNav.d.ts`. Source: `components/src/components/navigation/SideNav.jsx`.

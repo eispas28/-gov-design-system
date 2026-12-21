@@ -52,12 +52,12 @@ export function Input({
     return (
       <div className={`ax-input-wrap ${invalid ? "ax-invalid" : ""} ${className}`} style={wrap}>
         {leadingIcon ? <span style={iconStyle} aria-hidden="true">{leadingIcon}</span> : null}
-        <input className="ax-input" style={input} disabled={disabled} {...props} />
+        <input className="ax-input" style={input} disabled={disabled} aria-invalid={invalid || undefined} {...props} />
         {trailingIcon ? <span style={iconStyle} aria-hidden="true">{trailingIcon}</span> : null}
       </div>
     );
   }
-  return <input className={`ax-input ${invalid ? "ax-invalid" : ""} ${className}`} disabled={disabled} style={{ ...wrap, ...input, border: wrap.border, outline: "none", display: "block" }} {...props} />;
+  return <input className={`ax-input ${invalid ? "ax-invalid" : ""} ${className}`} disabled={disabled} aria-invalid={invalid || undefined} style={{ ...wrap, ...input, border: wrap.border, outline: "none", display: "block" }} {...props} />;
 }
 
 /**
@@ -68,6 +68,7 @@ export function Textarea({ invalid = false, disabled = false, rows = 4, classNam
     <textarea
       rows={rows}
       disabled={disabled}
+      aria-invalid={invalid || undefined}
       className={`ax-textarea ${invalid ? "ax-invalid" : ""} ${className}`}
       style={{
         display: "block",

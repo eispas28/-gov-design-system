@@ -16,4 +16,19 @@ Skeleton — shimmering loading placeholder.
 </div>
 ```
 
+
+## Accessibility
+
+**Built in**
+
+- Decorative: `aria-hidden`.
+
+**You provide**
+
+- Announce loading elsewhere (a Spinner or `aria-busy` on the region).
+
+**Keyboard**
+
+- Not focusable.
+
 Types: `components/Skeleton/Skeleton.d.ts`. Source: `components/src/components/data-display/Skeleton.jsx`.

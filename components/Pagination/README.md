@@ -22,5 +22,21 @@ Look: cells are 38px tall with `ax-border-strong` borders, joined with no gaps a
   totalItems={85} pageSize={size} onPageSizeChange={setSize} />
 ```
 
+
+## Accessibility
+
+**Built in**
+
+- `<nav aria-label="Pagination">`; the current page has `aria-current="page"`.
+- First/previous/next/last buttons have names; the page-size select has a label.
+
+**You provide**
+
+- Nothing extra.
+
+**Keyboard**
+
+- Tab through the buttons and the select.
+
 Family guidelines and related components: `components/Tabs/README.md`.
 Types: `components/Pagination/Pagination.d.ts`. Source: `components/src/components/navigation/Pagination.jsx`.

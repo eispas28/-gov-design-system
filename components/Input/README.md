@@ -12,3 +12,19 @@ Form controls for ApostilleXpress order flows — inputs, textarea, select, chec
 ```
 
 Sizes `sm | md | lg`. Pass `invalid` for error styling (pair with FormField `error`).
+
+## Accessibility
+
+**Built in**
+
+- Native `<input>` / `<textarea>`; `invalid` sets `aria-invalid`.
+- Border `#8D949B` (3.07:1), placeholder `#6C757D` (4.69:1), blue focus ring (3.33:1).
+
+**You provide**
+
+- A label: wrap in FormField, or pass `aria-label` when there is no visible label.
+- Don't use the placeholder as the only label.
+
+**Keyboard**
+
+- Tab to focus; type.

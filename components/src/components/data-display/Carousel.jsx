@@ -31,13 +31,19 @@ export function Carousel({ slides = [], height = 280, auto = 0, dark = false, cl
       {n > 1 ? navBtn("prev") : null}
       {n > 1 ? navBtn("next") : null}
       {n > 1 ? (
-        <div style={{ position: "absolute", bottom: "0.875rem", left: 0, right: 0, display: "flex", justifyContent: "center", gap: "0.4375rem", zIndex: 2 }}>
+        <div style={{ position: "absolute", bottom: "0.375rem", left: 0, right: 0, display: "flex", justifyContent: "center", gap: 0, zIndex: 2 }}>
           {slides.map((_, idx) => (
-            <button key={idx} onClick={() => setI(idx)} aria-label={`Go to slide ${idx + 1}`} style={{
-              width: idx === i ? "1.375rem" : "0.5rem", height: "0.5rem", borderRadius: "var(--ax-radius-full)", border: "none", cursor: "pointer",
-              background: idx === i ? "var(--ax-sea-depths)" : (dark ? "rgba(255,255,255,.6)" : "var(--ax-gray-300)"),
-              transition: "width .25s ease, background .25s ease",
-            }} />
+            /* 24×24 hit area (WCAG 2.5.8) around the same 8px dot */
+            <button key={idx} type="button" className="ax-carousel-dot" onClick={() => setI(idx)} aria-label={`Go to slide ${idx + 1}`} aria-current={idx === i ? "true" : undefined} style={{
+              minWidth: "1.5rem", height: "1.5rem", padding: "0 0.21875rem", border: "none", background: "transparent", cursor: "pointer",
+              display: "inline-flex", alignItems: "center", justifyContent: "center", borderRadius: "var(--ax-radius-full)",
+            }}>
+              <span aria-hidden="true" style={{
+                display: "block", width: idx === i ? "1.375rem" : "0.5rem", height: "0.5rem", borderRadius: "var(--ax-radius-full)",
+                background: idx === i ? "var(--ax-sea-depths)" : (dark ? "rgba(255,255,255,.6)" : "var(--ax-gray-300)"),
+                transition: "width .25s ease, background .25s ease",
+              }} />
+            </button>
           ))}
         </div>
       ) : null}

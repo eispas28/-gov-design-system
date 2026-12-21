@@ -15,7 +15,7 @@ export function Stepper({ steps = [], current = 0, type = "number", className = 
         const circleBd = status === "upcoming" ? "var(--ax-gray-300)" : "var(--ax-sea-depths)";
         const circleFg = status === "complete" ? "#fff" : status === "current" ? "var(--ax-sea-depths)" : "var(--ax-text-tertiary)";
         return (
-          <li key={i} style={{ flex: last ? "0 0 auto" : 1, display: "flex", flexDirection: "column", minWidth: 0 }}>
+          <li key={i} aria-current={status === "current" ? "step" : undefined} style={{ flex: last ? "0 0 auto" : 1, display: "flex", flexDirection: "column", minWidth: 0 }}>
             <div style={{ display: "flex", alignItems: "center", width: "100%" }}>
               <span style={{
                 width: "2rem", height: "2rem", flexShrink: 0, borderRadius: "var(--ax-radius-full)",

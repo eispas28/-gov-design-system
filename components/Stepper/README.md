@@ -15,5 +15,20 @@ Stepper — horizontal order-flow progress (completed/current/upcoming).
 </div>
 ```
 
+
+## Accessibility
+
+**Built in**
+
+- Ordered list (`<ol>`); the current step has `aria-current="step"`; completed steps show a check and text.
+
+**You provide**
+
+- Short step labels.
+
+**Keyboard**
+
+- Not focusable.
+
 Family guidelines and related components: `components/Badge/README.md`.
 Types: `components/Stepper/Stepper.d.ts`. Source: `components/src/components/feedback/Stepper.jsx`.

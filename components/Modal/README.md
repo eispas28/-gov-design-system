@@ -15,3 +15,19 @@ const [open, setOpen] = React.useState(false);
   This will stop processing of order #AX-10293. This action can't be undone.
 </Modal>
 ```
+
+## Accessibility
+
+**Built in**
+
+- `role="dialog"` with `aria-modal="true"`, named by its title.
+- Focus moves into the dialog, Tab stays inside, Escape closes it, and focus returns to the opener.
+- Close button is named "Close".
+
+**You provide**
+
+- A `title`; put the main action button last.
+
+**Keyboard**
+
+- Tab and Shift+Tab cycle inside; Escape closes.

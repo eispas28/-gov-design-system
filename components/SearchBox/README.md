@@ -16,5 +16,20 @@ SearchBox — search field with a live results dropdown.
 <SearchBox value={q} onChange={setQ} results={q?[{label:"#307-600",meta:"Birth certificate",icon:I("file-earmark")},{label:"#307-601",meta:"Diploma",icon:I("file-earmark")}]:[]} placeholder="Search orders" />
 ```
 
+
+## Accessibility
+
+**Built in**
+
+- Native input; the clear button is named "Clear"; icons are `aria-hidden`.
+
+**You provide**
+
+- `aria-label` ("Search orders") when there is no visible label.
+
+**Keyboard**
+
+- Tab to the field and the clear button.
+
 Family guidelines and related components: `components/Input/README.md`.
 Types: `components/SearchBox/SearchBox.d.ts`. Source: `components/src/components/forms/SearchBox.jsx`.

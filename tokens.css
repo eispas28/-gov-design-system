@@ -154,7 +154,7 @@
   --ax-info-50: #cff4fc;
   --ax-text-primary: var(--ax-gray-900);
   --ax-text-secondary: var(--ax-gray-700);
-  --ax-text-tertiary: var(--ax-gray-600);
+  --ax-text-tertiary: var(--ax-gray-700);
   --ax-text-disabled: var(--ax-gray-500);
   --ax-text-placeholder: var(--ax-gray-600);
   --ax-text-brand: var(--ax-sea-depths);

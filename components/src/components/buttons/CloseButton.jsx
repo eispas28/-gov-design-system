@@ -9,7 +9,7 @@ const DIM = { sm: [36, 20], md: [40, 20], lg: [44, 24] };
 export function CloseButton({ size = "sm", darkBackground = false, state, label = "Close", className = "", style = {}, ...props }) {
   const [hover, setHover] = React.useState(false);
   const [focus, setFocus] = React.useState(false);
-  const st = state || (hover ? "hover" : focus ? "focused" : "default");
+  const st = focus ? "focused" : state || (hover ? "hover" : "default");
   const [box, ico] = DIM[size] || DIM.sm;
   const bg = st === "default" ? "transparent" : darkBackground ? "rgba(255,255,255,0.2)" : st === "hover" ? "rgb(250,250,250)" : "rgb(255,255,255)";
   const color = darkBackground ? "rgb(255,255,255)" : st === "default" ? "var(--ax-icon-close)" : "rgb(113,118,128)";

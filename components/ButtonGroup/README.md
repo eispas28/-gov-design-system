@@ -16,5 +16,21 @@ ButtonGroup — segmented control of connected buttons (Buttons.fig "_Button gro
 </div>
 ```
 
+
+## Accessibility
+
+**Built in**
+
+- `<button>` per item with `aria-pressed` for the selected one.
+- Icon-only items take their `label` as `aria-label`.
+
+**You provide**
+
+- A `label` for every item, including icon-only ones.
+
+**Keyboard**
+
+- Tab to each item; Enter or Space selects.
+
 Family guidelines and related components: `components/Button/README.md`.
 Types: `components/ButtonGroup/ButtonGroup.d.ts`. Source: `components/src/components/buttons/ButtonGroup.jsx`.

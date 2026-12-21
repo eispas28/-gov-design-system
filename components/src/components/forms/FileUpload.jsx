@@ -7,9 +7,14 @@ import React from "react";
  */
 export function FileUpload({ files = [], hint = "PDF, JPG or PNG · up to 25MB", onSelect, onRemove, className = "", style = {} }) {
   const [drag, setDrag] = React.useState(false);
+  const inputRef = React.useRef(null);
+  const hintId = React.useRef(`ax-upload-${Math.random().toString(36).slice(2, 9)}`).current;
   return (
     <div className={`ax-upload ${className}`} style={{ display: "flex", flexDirection: "column", gap: "0.875rem", fontFamily: "var(--ax-font-base)", ...style }}>
       <label
+        className="ax-upload-zone"
+        role="button" tabIndex={0} aria-describedby={hintId}
+        onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); inputRef.current && inputRef.current.click(); } }}
         onDragOver={(e) => { e.preventDefault(); setDrag(true); }}
         onDragLeave={() => setDrag(false)}
         onDrop={(e) => { e.preventDefault(); setDrag(false); onSelect && onSelect(e.dataTransfer.files); }}
@@ -20,15 +25,15 @@ export function FileUpload({ files = [], hint = "PDF, JPG or PNG · up to 25MB",
           outline: `${drag ? 2 : 1}px dashed ${drag ? "var(--ax-sea-depths)" : "var(--ax-border-strong)"}`,
           outlineOffset: -1,
         }}>
-        <span style={{ width: "2.75rem", height: "2.75rem", borderRadius: "50%", background: "var(--ax-teal-50)", color: "var(--ax-sea-depths)", display: "inline-flex", alignItems: "center", justifyContent: "center", fontSize: "var(--ax-text-xl)" }}>
+        <span aria-hidden="true" style={{ width: "2.75rem", height: "2.75rem", borderRadius: "50%", background: "var(--ax-teal-50)", color: "var(--ax-sea-depths)", display: "inline-flex", alignItems: "center", justifyContent: "center", fontSize: "var(--ax-text-xl)" }}>
           <i className="bi bi-cloud-arrow-up" />
         </span>
         <div style={{ fontSize: "var(--ax-text-sm)" }}>
           <span style={{ color: "var(--ax-sea-depths)", fontWeight: 600 }}>Click to upload</span>
           <span style={{ color: "var(--ax-text-tertiary)" }}> or drag and drop</span>
         </div>
-        <div style={{ fontSize: "var(--ax-text-xs)", color: "var(--ax-text-tertiary)" }}>{hint}</div>
-        <input type="file" multiple hidden onChange={(e) => onSelect && onSelect(e.target.files)} />
+        <div id={hintId} style={{ fontSize: "var(--ax-text-xs)", color: "var(--ax-text-tertiary)" }}>{hint}</div>
+        <input ref={inputRef} type="file" multiple hidden tabIndex={-1} onChange={(e) => onSelect && onSelect(e.target.files)} />
       </label>
 
       {files.map((f, i) => {

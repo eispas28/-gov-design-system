@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="stylesheet" href="../../tokens.css">
+<title>Toast preview</title><link rel="stylesheet" href="../../tokens.css">
 <link rel="stylesheet" href="../../components/bundle.css">
 <script src="../../components/lib/react.production.min.js"></script>
 <script src="../../components/lib/react-dom.production.min.js"></script>
@@ -26,6 +26,8 @@
       <div className="col" style={{maxWidth:400}}>
         <Toast kind="success" title="Order submitted" onClose={()=>{}}>We emailed your receipt.</Toast>
         <Toast kind="danger" title="Upload failed" action={<Button size="sm" variant="link">Retry</Button>} onClose={()=>{}}>Diploma.pdf exceeds 25MB.</Toast>
+        <Toast kind="warning" title="Session expiring soon" onClose={()=>{}}>Save your work to keep your changes.</Toast>
+        <Toast kind="info" title="Scheduled maintenance" onClose={()=>{}}>Some features may be unavailable tonight.</Toast>
       </div>
     );
   }

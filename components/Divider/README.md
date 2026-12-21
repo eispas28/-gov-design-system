@@ -10,3 +10,17 @@ Layout & decoration primitives: Divider (rule, optionally labelled) and Featured
 ```
 
 FeaturedIcon colors: brand, gray, success, warning, danger, info · styles: light (soft), outline, solid · sizes sm–xl.
+
+## Accessibility
+
+**Built in**
+
+- `role="separator"`, or `aria-hidden` when purely decorative.
+
+**You provide**
+
+- Nothing.
+
+**Keyboard**
+
+- Not focusable.

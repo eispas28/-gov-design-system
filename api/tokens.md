@@ -50,7 +50,7 @@ color: #212529;
 | --- | --- | --- |
 | `--ax-text-primary` | #212529 |  |
 | `--ax-text-secondary` | #495057 |  |
-| `--ax-text-tertiary` | #6c757d |  |
+| `--ax-text-tertiary` | #495057 | Tertiary text; 4.5:1+ on white, #F8F9FA and teal-50. |
 | `--ax-text-placeholder` | #6c757d | #6C757D – placeholder text in inputs, textareas, selects, date and search fields (4.69:1 on white). |
 | `--ax-text-brand` | #0d5257 |  |
 | `--ax-text-on-brand` | #ffffff |  |

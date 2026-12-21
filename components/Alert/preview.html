@@ -29,7 +29,7 @@
     success: { title: "Changes saved", description: "Your changes are saved and ready to review.", actionLabel: "Review changes" },
   };
   const VARIANTS = ["info", "warning", "error", "success"];
-  function Set({ theme, hierarchy }) {
+  function AlertSet({ theme, hierarchy }) {
     return (
       <div className={"sec " + theme}>
         <h3>{theme === "dark" ? "Dark" : "Light"} · {hierarchy === "primary" ? "Primary" : "Secondary"}</h3>
@@ -47,10 +47,10 @@
   function Demo() {
     return (
       <div className="col">
-        <Set theme="light" hierarchy="primary" />
-        <Set theme="light" hierarchy="secondary" />
-        <Set theme="dark" hierarchy="primary" />
-        <Set theme="dark" hierarchy="secondary" />
+        <AlertSet theme="light" hierarchy="primary" />
+        <AlertSet theme="light" hierarchy="secondary" />
+        <AlertSet theme="dark" hierarchy="primary" />
+        <AlertSet theme="dark" hierarchy="secondary" />
 
         <div className="sec light">
           <h3>Icon and text alignment</h3>

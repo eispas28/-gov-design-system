@@ -16,7 +16,7 @@ export function ListGroup({ children, className = "", style = {} }) {
  */
 export function ListItem({ leading, title, subtitle, trailing, onClick, active = false, _first, className = "", style = {} }) {
   return (
-    <div onClick={onClick} className={`ax-list-item ${onClick ? "ax-row--hover" : ""} ${className}`}
+    <div onClick={onClick} {...(onClick ? { role: "button", "aria-current": active || undefined, tabIndex: 0, onKeyDown: (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); onClick(e); } } } : {})} className={`ax-list-item ${onClick ? "ax-row--hover" : ""} ${className}`}
       style={{
         display: "flex", alignItems: "center", gap: "var(--ax-space-3)", padding: "var(--ax-space-3) var(--ax-space-4)",
         borderTop: _first ? "none" : "0.0625rem solid var(--ax-border-subtle)",
