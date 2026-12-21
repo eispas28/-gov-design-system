@@ -5,20 +5,18 @@ Breadcrumb — page hierarchy, from the Figma "Breadcrumbs" set (Design System 2
 | Prop | Type | Notes |
 | --- | --- | --- |
 | `items` (required) | `BreadcrumbItem[]` | `{ label, href?, onClick? }` — the last item is the current page. |
-| `home` | `boolean` | Adds a home icon link first (`homeHref`, default `/`; `homeLabel`, default "Home"). |
-| `maxItems` | `number` | Collapses the middle into a "…" button that expands the full trail. |
+| `maxItems` | `number` | Collapses the middle into a "…" button (first › … › current) that expands the full trail. |
 | `label` | `string` | Name of the nav. Default "Breadcrumb". |
 
 ```jsx
-<Breadcrumb home items={[{label:"Orders",href:"/orders"},{label:"Settings",href:"/orders/settings"},{label:"Team"}]} />
-<Breadcrumb home maxItems={3} items={…} />
+<Breadcrumb items={[{label:"Orders",href:"/orders"},{label:"Settings",href:"/orders/settings"},{label:"Team"}]} />
+<Breadcrumb maxItems={3} items={…} />
 ```
 
 Look (Figma):
 
 - Items: Roboto 14 semibold `#495057` (8.18:1). Hover: `#343A40` with underline.
-- Current page: `#064B50` (9.86:1); the home icon turns teal `#087990` when it is the current page.
-- Home icon: 20px, `#6C757D` (4.69:1).
+- Current page: `#064B50` (9.86:1).
 - Divider: 16px chevron in `#A4A7AE`. It is decorative and hidden from screen readers.
 - Gap: 8px (6px under 576px).
 - Focus: 2px white + 2px `#087990` ring.
@@ -30,7 +28,6 @@ Look (Figma):
 
 - `<nav aria-label="Breadcrumb">` with an ordered list (`<ol>`).
 - The current page is a `<span aria-current="page">`, not a link.
-- The home icon link is named by `homeLabel` ("Home"); the icon is `aria-hidden`.
 - Dividers are `aria-hidden`.
 - The "…" button is named "Show N more breadcrumbs" and reveals the hidden items.
 - Every link has a target at least 24px tall (WCAG 2.5.8).

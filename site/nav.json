@@ -52,7 +52,7 @@
   {
    "name": "Breadcrumb",
    "group": "Navigation",
-   "subtitle": "Home icon \u00b7 chevron \u00b7 collapsed trail",
+   "subtitle": "Chevron \u00b7 collapsed trail",
    "height": 170,
    "page": "site/components/Breadcrumb.html",
    "readme": "components/Breadcrumb/README.md"

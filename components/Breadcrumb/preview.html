@@ -1,4 +1,4 @@
-<!-- @dsCard group="Navigation" height=170 subtitle="Home icon · chevron · collapsed trail" -->
+<!-- @dsCard group="Navigation" height=170 subtitle="Chevron · collapsed trail" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -19,8 +19,8 @@
   function Demo() {
     return (
       <div className="col">
-        <div><p className="lbl">Default</p><Breadcrumb home items={short} /></div>
-        <div><p className="lbl">Long trail, collapsed · click … to expand</p><Breadcrumb home maxItems={3} items={items} /></div>
+        <div><p className="lbl">Default</p><Breadcrumb items={short} /></div>
+        <div><p className="lbl">Long trail, collapsed · click … to expand</p><Breadcrumb maxItems={3} items={items} /></div>
       </div>
     );
   }

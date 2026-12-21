@@ -5,13 +5,7 @@ export interface BreadcrumbItem { label: string; href?: string; onClick?: (e: Re
 /** Breadcrumb — page hierarchy; the last item is the current page. Figma "Breadcrumbs". */
 export interface BreadcrumbProps {
   items: BreadcrumbItem[];
-  /** Show a home icon link first. */
-  home?: boolean;
-  /** @default "/" */
-  homeHref?: string;
-  /** Accessible name of the home link. @default "Home" */
-  homeLabel?: string;
-  /** Collapse the middle into a "…" button when there are more items than this (counts the home link). */
+  /** Collapse the middle into a "…" button when there are more items than this . */
   maxItems?: number;
   /** Accessible name of the nav. @default "Breadcrumb" */
   label?: string;
