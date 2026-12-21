@@ -776,8 +776,8 @@
   "title": "ApostilleXpress Design System",
   "lastChange": {
     "by": "Elena",
-    "at": "2026-12-21T15:25:00Z",
+    "at": "2026-12-21T15:33:00Z",
     "via": "Claude (chat)",
-    "note": "Table rebuilt from Figma Table set (card header, sortable headers, selection, lead cells, alternating rows, loading/error/empty, selection bar, pagination) + TableLead/TableTrend/TableActions/TableSelectionBar/TablePagination; Alert gains primaryAction/secondaryAction buttons."
+    "note": "ButtonGroup: visible 1px border and dividers in --ax-border-button (#848B92, 3:1); focus ring drawn inside the segment so the group's rounded edge no longer clips it."
   }
 }
