@@ -4,6 +4,13 @@ import * as React from "react";
  * Alert — inline contextual message matching the Figma Alert component set
  * (Theme × Hierarchy × Variant × Breakpoint = 32 combinations). Each section toggles independently.
  */
+export interface AlertButtonAction {
+  label: React.ReactNode;
+  onClick?: (e: React.MouseEvent) => void;
+  icon?: React.ReactNode;
+  disabled?: boolean;
+}
+
 export interface AlertProps {
   /** @default "light" */
   theme?: "light" | "dark";
@@ -26,6 +33,10 @@ export interface AlertProps {
   /** Renders the action as a link to this URL. No default destination. */
   actionHref?: string;
   onAction?: (e: React.MouseEvent) => void;
+  /** Primary button (DS Button, primary, sm) under the text. Use with or without secondaryAction. */
+  primaryAction?: AlertButtonAction;
+  /** Secondary button (DS Button, secondary, sm). Shown before the primary one. */
+  secondaryAction?: AlertButtonAction;
   /** Override the alert-circle icon. */
   icon?: React.ReactNode;
   onDismiss?: () => void;

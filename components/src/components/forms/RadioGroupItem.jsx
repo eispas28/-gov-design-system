@@ -147,9 +147,9 @@ export function RadioGroupItem({
 }
 
 /* RadioGroupItemGroup — manages single-select across a list of items. */
-export function RadioGroupItemGroup({ options = [], value, onChange, type = "radio", size = "sm", gap = 12, className = "", style = {} }) {
+export function RadioGroupItemGroup({ options = [], value, onChange, type = "radio", size = "sm", gap = 12, label, "aria-label": ariaLabel, className = "", style = {} }) {
   return (
-    <div role="radiogroup" className={`ax-radio-item-group ${className}`} style={{ display: "flex", flexDirection: "column", gap, ...style }}>
+    <div role="radiogroup" aria-label={ariaLabel || label} className={`ax-radio-item-group ${className}`} style={{ display: "flex", flexDirection: "column", gap, ...style }}>
       {options.map((o) => (
         <RadioGroupItem key={o.value} {...o} type={o.type || type} size={o.size || size} value={o.value} selected={value === o.value} onSelect={onChange}
           tabIndex={value === o.value || (value == null && o === options.find((x) => !x.disabled)) ? 0 : -1} />

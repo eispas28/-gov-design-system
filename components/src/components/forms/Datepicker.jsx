@@ -30,7 +30,7 @@ export function Datepicker({ value, onChange, placeholder = "Select date", class
 
   return (
     <div ref={ref} className={`ax-datepicker ${className}`} style={{ position: "relative", display: "inline-block", fontFamily: "var(--ax-font-base)", ...style }}>
-      <button onClick={() => setOpen((o) => !o)} style={{
+      <button type="button" className="ax-datepicker-trigger" aria-haspopup="dialog" aria-expanded={open} onClick={() => setOpen((o) => !o)} style={{
         display: "inline-flex", alignItems: "center", gap: "0.625rem", minWidth: "13.75rem", padding: "0.625rem 0.875rem",
         background: "var(--ax-surface-card)", border: "1px solid var(--ax-border-input)", borderRadius: "var(--ax-radius-md)",
         boxShadow: "var(--ax-shadow-xs)", cursor: "pointer", fontSize: "var(--ax-text-md)", color: value ? "var(--ax-text-primary)" : "var(--ax-text-placeholder)",
@@ -41,9 +41,9 @@ export function Datepicker({ value, onChange, placeholder = "Select date", class
       {open ? (
         <div style={{ position: "absolute", top: "calc(100% + 0.375rem)", left: 0, zIndex: "var(--ax-z-dropdown)", width: "17.5rem", background: "var(--ax-surface-card)", border: "1px solid var(--ax-border-subtle)", borderRadius: "var(--ax-radius-lg)", boxShadow: "var(--ax-shadow-lg)", padding: "0.875rem" }}>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "0.625rem" }}>
-            <button onClick={() => setView(new Date(y, m - 1, 1))} aria-label="Previous month" style={navBtn}><i className="bi bi-chevron-left" /></button>
+            <button type="button" className="ax-datepicker-nav" onClick={() => setView(new Date(y, m - 1, 1))} aria-label="Previous month" style={navBtn}><i className="bi bi-chevron-left" /></button>
             <span style={{ fontSize: "var(--ax-text-sm)", fontWeight: 600, color: "var(--ax-text-primary)" }}>{MONTHS[m]} {y}</span>
-            <button onClick={() => setView(new Date(y, m + 1, 1))} aria-label="Next month" style={navBtn}><i className="bi bi-chevron-right" /></button>
+            <button type="button" className="ax-datepicker-nav" onClick={() => setView(new Date(y, m + 1, 1))} aria-label="Next month" style={navBtn}><i className="bi bi-chevron-right" /></button>
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(7,1fr)", gap: "var(--ax-space-0-5)", marginBottom: "var(--ax-space-1)" }}>
             {DOW.map((d) => <div key={d} style={{ textAlign: "center", fontSize: "0.6875rem", fontWeight: 600, color: "var(--ax-text-tertiary)", padding: "var(--ax-space-1) 0" }}>{d}</div>)}
@@ -54,7 +54,7 @@ export function Datepicker({ value, onChange, placeholder = "Select date", class
               const selected = sameDay(d, value);
               const isToday = sameDay(d, today);
               return (
-                <button key={i} onClick={() => { onChange && onChange(d); setOpen(false); }}
+                <button key={i} type="button" className="ax-datepicker-day" aria-pressed={!!selected} onClick={() => { onChange && onChange(d); setOpen(false); }}
                   style={{
                     height: "2.125rem", borderRadius: "var(--ax-radius-sm)", border: "none", cursor: "pointer", fontSize: "0.8125rem",
                     background: selected ? "var(--ax-sea-depths)" : "transparent",

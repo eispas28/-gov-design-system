@@ -12,6 +12,12 @@
   body { margin: 0; padding: 24px; background: var(--ax-surface-card); color: var(--ax-text-primary); font-family: var(--ax-font-base); font-size: 14px; }
   .row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
   .col { display: flex; flex-direction: column; gap: 12px; }
+  .lbl { font: 600 12px/1.2 var(--ax-font-base); color: var(--ax-text-secondary); text-transform: uppercase; letter-spacing: .04em; margin: 4px 0 8px; }
+  .stack { display: flex; flex-direction: column; gap: 20px; }
+  .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .tile { display: inline-flex; align-items: center; justify-content: center; min-width: 200px; height: 96px; padding: 16px; border-radius: 12px; border: 1px solid var(--ax-border-subtle); background: var(--ax-white); }
+  .tile.dark { background: var(--ax-midnight-blue); border-color: transparent; }
+  .tile.teal { background: var(--ax-sea-depths); border-color: transparent; }
 </style>
 </head>
 <body>
@@ -21,13 +27,21 @@
   const { FeaturedIcon } = window.ApostilleXpressDesignSystem_141fbe;
   const I = (n) => <i className={"bi bi-" + n} />;
   function Demo() {
-    
+
     return (
-      <div className="row">
-        <FeaturedIcon icon={I("file-earmark-check")} />
-        <FeaturedIcon icon={I("check-circle")} color="success" size="lg" />
-        <FeaturedIcon icon={I("exclamation-triangle")} color="warning" styleVariant="outline" />
-        <FeaturedIcon icon={I("x-circle")} color="danger" styleVariant="solid" square />
+      <div className="stack">
+        <div><div className="lbl">Colors</div><div className="wrap">
+          <FeaturedIcon icon={I("file-earmark-check-fill")} color="brand" /><FeaturedIcon icon={I("check-lg")} color="success" />
+          <FeaturedIcon icon={I("exclamation-triangle-fill")} color="warning" /><FeaturedIcon icon={I("x-lg")} color="danger" />
+          <FeaturedIcon icon={I("info-lg")} color="info" /><FeaturedIcon icon={I("gear-fill")} color="gray" />
+        </div></div>
+        <div><div className="lbl">Styles · sizes · square</div><div className="wrap">
+          <FeaturedIcon icon={I("shield-check")} color="brand" styleVariant="light" />
+          <FeaturedIcon icon={I("shield-check")} color="brand" styleVariant="outline" />
+          <FeaturedIcon icon={I("shield-check")} color="brand" styleVariant="solid" />
+          <FeaturedIcon icon={I("building")} color="brand" size="lg" square />
+          <FeaturedIcon icon={I("person-fill")} color="brand" size="xl" />
+        </div></div>
       </div>
     );
   }

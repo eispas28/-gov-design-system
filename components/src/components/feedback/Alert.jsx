@@ -80,6 +80,7 @@ function dsPart(name) {
  * Alert — inline contextual message, matching the Figma Alert component set.
  * Every section toggles independently: showHeading, showInfoIcon, showDescription,
  * showAction, showCloseButton, showAdditionalContent.
+ * Buttons: primaryAction and/or secondaryAction ({ label, onClick, icon?, disabled? }) — both, one or none.
  */
 export function Alert({
   theme = "light",
@@ -93,6 +94,8 @@ export function Alert({
   actionLabel,
   actionHref,
   onAction,
+  primaryAction,
+  secondaryAction,
   icon,
   onDismiss,
   dismissLabel = "Dismiss",
@@ -123,6 +126,8 @@ export function Alert({
   const hasDesc = showDescription ?? (descNode != null && descNode !== false);
   const hasExtra = showAdditionalContent ?? (extraNode != null && extraNode !== false);
   const hasAction = showAction ?? actionLabel != null;
+  const Button = dsPart("Button");
+  const hasButtons = !!(primaryAction || secondaryAction);
   const hasClose = showCloseButton ?? typeof onDismiss === "function";
 
   const actionStyle = dark
@@ -175,6 +180,17 @@ export function Alert({
         {hasExtra ? (
           <div className="ax-alert__extra" style={{ width: "100%", color: L.text, fontSize: "var(--ax-text-md)", lineHeight: 1.5, wordBreak: "break-word", overflowWrap: "anywhere" }}>
             {extraNode}
+          </div>
+        ) : null}
+
+        {hasButtons ? (
+          <div className="ax-alert__buttons" style={{ display: "flex", flexWrap: "wrap", gap: "var(--ax-space-3)" }}>
+            {secondaryAction ? (Button
+              ? <Button variant="secondary" size="sm" leadingIcon={secondaryAction.icon} disabled={secondaryAction.disabled} onClick={secondaryAction.onClick}>{secondaryAction.label}</Button>
+              : <button type="button" onClick={secondaryAction.onClick}>{secondaryAction.label}</button>) : null}
+            {primaryAction ? (Button
+              ? <Button variant="primary" size="sm" leadingIcon={primaryAction.icon} disabled={primaryAction.disabled} onClick={primaryAction.onClick}>{primaryAction.label}</Button>
+              : <button type="button" onClick={primaryAction.onClick}>{primaryAction.label}</button>) : null}
           </div>
         ) : null}
 

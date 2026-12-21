@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"ApostilleXpressDesignSystem_141fbe","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"ButtonSpinner","sourcePath":"components/buttons/Button.jsx"},{"name":"Button","sourcePath":"components/buttons/Button.jsx"},{"name":"ButtonGroup","sourcePath":"components/buttons/ButtonGroup.jsx"},{"name":"CloseButton","sourcePath":"components/buttons/CloseButton.jsx"},{"name":"IconButton","sourcePath":"components/buttons/IconButton.jsx"},{"name":"UtilityButton","sourcePath":"components/buttons/UtilityButton.jsx"},{"name":"PaymentMethod","sourcePath":"components/commerce/PaymentMethod.jsx"},{"name":"Accordion","sourcePath":"components/data-display/Accordion.jsx"},{"name":"Avatar","sourcePath":"components/data-display/Avatar.jsx"},{"name":"AvatarGroup","sourcePath":"components/data-display/Avatar.jsx"},{"name":"Card","sourcePath":"components/data-display/Card.jsx"},{"name":"CardHeader","sourcePath":"components/data-display/Card.jsx"},{"name":"CardBody","sourcePath":"components/data-display/Card.jsx"},{"name":"CardFooter","sourcePath":"components/data-display/Card.jsx"},{"name":"Carousel","sourcePath":"components/data-display/Carousel.jsx"},{"name":"EmptyState","sourcePath":"components/data-display/EmptyState.jsx"},{"name":"ListGroup","sourcePath":"components/data-display/ListGroup.jsx"},{"name":"ListItem","sourcePath":"components/data-display/ListGroup.jsx"},{"name":"Skeleton","sourcePath":"components/data-display/Skeleton.jsx"},{"name":"Table","sourcePath":"components/data-display/Table.jsx"},{"name":"Alert","sourcePath":"components/feedback/Alert.jsx"},{"name":"Badge","sourcePath":"components/feedback/Badge.jsx"},{"name":"BadgeGroup","sourcePath":"components/feedback/Badge.jsx"},{"name":"Tag","sourcePath":"components/feedback/Badge.jsx"},{"name":"NotificationItem","sourcePath":"components/feedback/NotificationItem.jsx"},{"name":"Spinner","sourcePath":"components/feedback/Spinner.jsx"},{"name":"ProgressBar","sourcePath":"components/feedback/Spinner.jsx"},{"name":"Stepper","sourcePath":"components/feedback/Stepper.jsx"},{"name":"Toast","sourcePath":"components/feedback/Toast.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Datepicker","sourcePath":"components/forms/Datepicker.jsx"},{"name":"FileUpload","sourcePath":"components/forms/FileUpload.jsx"},{"name":"FormField","sourcePath":"components/forms/FormField.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Textarea","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"RadioGroup","sourcePath":"components/forms/Radio.jsx"},{"name":"RadioGroupItem","sourcePath":"components/forms/RadioGroupItem.jsx"},{"name":"RadioGroupItemGroup","sourcePath":"components/forms/RadioGroupItem.jsx"},{"name":"SearchBox","sourcePath":"components/forms/SearchBox.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Divider","sourcePath":"components/layout/Divider.jsx"},{"name":"FeaturedIcon","sourcePath":"components/layout/FeaturedIcon.jsx"},{"name":"Breadcrumb","sourcePath":"components/navigation/Breadcrumb.jsx"},{"name":"Navbar","sourcePath":"components/navigation/Navbar.jsx"},{"name":"Pagination","sourcePath":"components/navigation/Pagination.jsx"},{"name":"SideNav","sourcePath":"components/navigation/SideNav.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"},{"name":"Drawer","sourcePath":"components/overlays/Drawer.jsx"},{"name":"Dropdown","sourcePath":"components/overlays/Dropdown.jsx"},{"name":"Modal","sourcePath":"components/overlays/Modal.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"00a0b647f42e","components/buttons/Button.jsx":"96d01eead081","components/buttons/ButtonGroup.jsx":"ab626b0dabf7","components/buttons/CloseButton.jsx":"6fb21764f4e9","components/buttons/IconButton.jsx":"5ae585e1d11a","components/buttons/UtilityButton.jsx":"79d42bdca766","components/commerce/PaymentMethod.jsx":"ae8193d7e520","components/data-display/Accordion.jsx":"e15845a4527f","components/data-display/Avatar.jsx":"69cde3b77b99","components/data-display/Card.jsx":"2863261690c8","components/data-display/Carousel.jsx":"b73c2634edf4","components/data-display/EmptyState.jsx":"9682b9cb361a","components/data-display/ListGroup.jsx":"40206742060d","components/data-display/Skeleton.jsx":"f005a3f722c1","components/data-display/Table.jsx":"0f67223e715a","components/feedback/Alert.jsx":"a03fde731cad","components/feedback/Badge.jsx":"adddaa54fc39","components/feedback/NotificationItem.jsx":"b0069cc354e5","components/feedback/Spinner.jsx":"9bb46a4b204c","components/feedback/Stepper.jsx":"0fc2cd4b3859","components/feedback/Toast.jsx":"61f07d174593","components/feedback/Tooltip.jsx":"659c5e08dd77","components/forms/Checkbox.jsx":"3d54479527bf","components/forms/Datepicker.jsx":"1c893bef8def","components/forms/FileUpload.jsx":"ec06acab905a","components/forms/FormField.jsx":"ddfe010846ca","components/forms/Input.jsx":"36139fef9ff0","components/forms/Radio.jsx":"ed5342af2a0b","components/forms/RadioGroupItem.jsx":"6a6c2a0f652e","components/forms/SearchBox.jsx":"b259b1ca01e3","components/forms/Select.jsx":"18740aaf87bf","components/forms/Switch.jsx":"2adc3a0371e0","components/layout/Divider.jsx":"00cf0ad2e023","components/layout/FeaturedIcon.jsx":"fb1af16eebb7","components/navigation/Breadcrumb.jsx":"6ce1efc1e15c","components/navigation/Navbar.jsx":"8f42236ed6e2","components/navigation/Pagination.jsx":"e9239029b7c7","components/navigation/SideNav.jsx":"c56185c68f5b","components/navigation/Tabs.jsx":"a2527ac2080c","components/overlays/Drawer.jsx":"87db0c7be836","components/overlays/Dropdown.jsx":"226548756417","components/overlays/Modal.jsx":"214ac916a141","ui_kits/competent-authority-portal/InfoCard.jsx":"9dd8c6d27735","ui_kits/competent-authority-portal/OrderDetail.jsx":"3a1d1923e4e1","ui_kits/competent-authority-portal/OrderList.jsx":"614cba855536","ui_kits/competent-authority-portal/PortalSidebar.jsx":"a2c8c8e63768","ui_kits/competent-authority-portal/PortalTopBar.jsx":"ffb8cc606fe9"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"ApostilleXpressDesignSystem_141fbe","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"ButtonSpinner","sourcePath":"components/buttons/Button.jsx"},{"name":"Button","sourcePath":"components/buttons/Button.jsx"},{"name":"ButtonGroup","sourcePath":"components/buttons/ButtonGroup.jsx"},{"name":"CloseButton","sourcePath":"components/buttons/CloseButton.jsx"},{"name":"IconButton","sourcePath":"components/buttons/IconButton.jsx"},{"name":"UtilityButton","sourcePath":"components/buttons/UtilityButton.jsx"},{"name":"PaymentMethod","sourcePath":"components/commerce/PaymentMethod.jsx"},{"name":"Accordion","sourcePath":"components/data-display/Accordion.jsx"},{"name":"Avatar","sourcePath":"components/data-display/Avatar.jsx"},{"name":"AvatarGroup","sourcePath":"components/data-display/Avatar.jsx"},{"name":"Card","sourcePath":"components/data-display/Card.jsx"},{"name":"CardHeader","sourcePath":"components/data-display/Card.jsx"},{"name":"CardBody","sourcePath":"components/data-display/Card.jsx"},{"name":"CardFooter","sourcePath":"components/data-display/Card.jsx"},{"name":"Carousel","sourcePath":"components/data-display/Carousel.jsx"},{"name":"EmptyState","sourcePath":"components/data-display/EmptyState.jsx"},{"name":"ListGroup","sourcePath":"components/data-display/ListGroup.jsx"},{"name":"ListItem","sourcePath":"components/data-display/ListGroup.jsx"},{"name":"Skeleton","sourcePath":"components/data-display/Skeleton.jsx"},{"name":"Table","sourcePath":"components/data-display/Table.jsx"},{"name":"TableLead","sourcePath":"components/data-display/Table.jsx"},{"name":"TableTrend","sourcePath":"components/data-display/Table.jsx"},{"name":"TableActions","sourcePath":"components/data-display/Table.jsx"},{"name":"TableSelectionBar","sourcePath":"components/data-display/Table.jsx"},{"name":"TablePagination","sourcePath":"components/data-display/Table.jsx"},{"name":"Alert","sourcePath":"components/feedback/Alert.jsx"},{"name":"Badge","sourcePath":"components/feedback/Badge.jsx"},{"name":"BadgeGroup","sourcePath":"components/feedback/Badge.jsx"},{"name":"Tag","sourcePath":"components/feedback/Badge.jsx"},{"name":"NotificationItem","sourcePath":"components/feedback/NotificationItem.jsx"},{"name":"Spinner","sourcePath":"components/feedback/Spinner.jsx"},{"name":"ProgressBar","sourcePath":"components/feedback/Spinner.jsx"},{"name":"Stepper","sourcePath":"components/feedback/Stepper.jsx"},{"name":"Toast","sourcePath":"components/feedback/Toast.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Datepicker","sourcePath":"components/forms/Datepicker.jsx"},{"name":"FileUpload","sourcePath":"components/forms/FileUpload.jsx"},{"name":"FormField","sourcePath":"components/forms/FormField.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Textarea","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"RadioGroup","sourcePath":"components/forms/Radio.jsx"},{"name":"RadioGroupItem","sourcePath":"components/forms/RadioGroupItem.jsx"},{"name":"RadioGroupItemGroup","sourcePath":"components/forms/RadioGroupItem.jsx"},{"name":"SearchBox","sourcePath":"components/forms/SearchBox.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Divider","sourcePath":"components/layout/Divider.jsx"},{"name":"FeaturedIcon","sourcePath":"components/layout/FeaturedIcon.jsx"},{"name":"Breadcrumb","sourcePath":"components/navigation/Breadcrumb.jsx"},{"name":"Navbar","sourcePath":"components/navigation/Navbar.jsx"},{"name":"Pagination","sourcePath":"components/navigation/Pagination.jsx"},{"name":"SideNav","sourcePath":"components/navigation/SideNav.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"},{"name":"Drawer","sourcePath":"components/overlays/Drawer.jsx"},{"name":"Dropdown","sourcePath":"components/overlays/Dropdown.jsx"},{"name":"Modal","sourcePath":"components/overlays/Modal.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"00a0b647f42e","components/buttons/Button.jsx":"96d01eead081","components/buttons/ButtonGroup.jsx":"ab626b0dabf7","components/buttons/CloseButton.jsx":"6fb21764f4e9","components/buttons/IconButton.jsx":"5ae585e1d11a","components/buttons/UtilityButton.jsx":"79d42bdca766","components/commerce/PaymentMethod.jsx":"ae8193d7e520","components/data-display/Accordion.jsx":"e15845a4527f","components/data-display/Avatar.jsx":"69cde3b77b99","components/data-display/Card.jsx":"2863261690c8","components/data-display/Carousel.jsx":"b73c2634edf4","components/data-display/EmptyState.jsx":"9682b9cb361a","components/data-display/ListGroup.jsx":"40206742060d","components/data-display/Skeleton.jsx":"f005a3f722c1","components/data-display/Table.jsx":"0f67223e715a","components/feedback/Alert.jsx":"a03fde731cad","components/feedback/Badge.jsx":"adddaa54fc39","components/feedback/NotificationItem.jsx":"b0069cc354e5","components/feedback/Spinner.jsx":"9bb46a4b204c","components/feedback/Stepper.jsx":"0fc2cd4b3859","components/feedback/Toast.jsx":"61f07d174593","components/feedback/Tooltip.jsx":"659c5e08dd77","components/forms/Checkbox.jsx":"3d54479527bf","components/forms/Datepicker.jsx":"1c893bef8def","components/forms/FileUpload.jsx":"ec06acab905a","components/forms/FormField.jsx":"ddfe010846ca","components/forms/Input.jsx":"36139fef9ff0","components/forms/Radio.jsx":"ed5342af2a0b","components/forms/RadioGroupItem.jsx":"6a6c2a0f652e","components/forms/SearchBox.jsx":"b259b1ca01e3","components/forms/Select.jsx":"18740aaf87bf","components/forms/Switch.jsx":"2adc3a0371e0","components/layout/Divider.jsx":"00cf0ad2e023","components/layout/FeaturedIcon.jsx":"fb1af16eebb7","components/navigation/Breadcrumb.jsx":"6ce1efc1e15c","components/navigation/Navbar.jsx":"8f42236ed6e2","components/navigation/Pagination.jsx":"e9239029b7c7","components/navigation/SideNav.jsx":"c56185c68f5b","components/navigation/Tabs.jsx":"a2527ac2080c","components/overlays/Drawer.jsx":"87db0c7be836","components/overlays/Dropdown.jsx":"226548756417","components/overlays/Modal.jsx":"214ac916a141","ui_kits/competent-authority-portal/InfoCard.jsx":"9dd8c6d27735","ui_kits/competent-authority-portal/OrderDetail.jsx":"3a1d1923e4e1","ui_kits/competent-authority-portal/OrderList.jsx":"614cba855536","ui_kits/competent-authority-portal/PortalSidebar.jsx":"a2c8c8e63768","ui_kits/competent-authority-portal/PortalTopBar.jsx":"ffb8cc606fe9"},"inlinedExternals":[],"unexposedExports":[]} */
 
 (() => {
 
@@ -797,7 +797,8 @@ const rem = n => `${n / 16}rem`;
 // Buttons.fig "Buttons/Button utility" — Size xs (1rem icon) | sm (1.25rem icon), Hierarchy secondary | tertiary,
 // State default | hover | focused | disabled. Padding 6, radius 6.
 const SH = "inset 0px 0px 0px 1px rgba(10,13,18,0.18), inset 0px -2px 0px 0px rgba(10,13,18,0.05), 0px 1px 2px 0px rgba(10,13,18,0.05)";
-const RING = "var(--ax-focus-ring)";
+const RING = "0 0 0 2px #ffffff, 0 0 0 4px var(--ax-cyan-700)"; // same focus ring as Button (Buttons.fig)
+
 function look(h, st) {
   if (h === "secondary") {
     if (st === "disabled") return {
@@ -1685,71 +1686,720 @@ Object.assign(__ds_scope, { Skeleton });
 
 // components/data-display/Table.jsx
 try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 /**
- * Table — lightweight data table. Pass `columns` ([{key,header,width,align,render}])
- * and `rows` (array of objects). Header is gray-50; rows hover. For order lists.
+ * Table — data table from the Figma "Table" set (Design System 2.0, node 3945:49663):
+ * card header, filter bar, sortable header cells, lead cells, selection, alternating fills,
+ * loading / error / empty states, selection bar and pagination footer.
+ *
+ * Backward compatible: <Table columns rows rowKey onRowClick /> works as before.
+ *
+ * Colors from Figma: header #F8F9FA, row lines #E9ECEF, header text #495057 (12/18 semibold),
+ * cell text #212529 (14/20), supporting text #6C757D, alternating fill #FDFDFD, selected row #F8F9FA.
+ * Accessibility changes: unavailable rows use #6C757D (Figma #ADB5BD is 2.07:1), the help icon is
+ * #6C757D, checkbox borders use --ax-border-input (3:1).
  */
+
+function dsPart(name) {
+  const ns = typeof window !== "undefined" ? window.ApostilleXpressDesignSystem_141fbe : null;
+  return ns && ns[name];
+}
+const C = {
+  head: "#F8F9FA",
+  line: "#E9ECEF",
+  headText: "#495057",
+  text: "#212529",
+  sub: "#6C757D",
+  alt: "#FDFDFD",
+  selected: "#F8F9FA",
+  cardLine: "#E9EAEB"
+};
+const Icon = {
+  up: /*#__PURE__*/React.createElement("svg", {
+    width: "12",
+    height: "12",
+    viewBox: "0 0 12 12",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M6 9.5v-7M6 2.5 2.5 6M6 2.5 9.5 6",
+    stroke: "currentColor",
+    strokeWidth: "1.33",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  })),
+  down: /*#__PURE__*/React.createElement("svg", {
+    width: "12",
+    height: "12",
+    viewBox: "0 0 12 12",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M6 2.5v7M6 9.5 9.5 6M6 9.5 2.5 6",
+    stroke: "currentColor",
+    strokeWidth: "1.33",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  })),
+  selector: /*#__PURE__*/React.createElement("svg", {
+    width: "12",
+    height: "12",
+    viewBox: "0 0 12 12",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M3.5 7.5 6 10l2.5-2.5M3.5 4.5 6 2l2.5 2.5",
+    stroke: "currentColor",
+    strokeWidth: "1.33",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  })),
+  help: /*#__PURE__*/React.createElement("svg", {
+    width: "16",
+    height: "16",
+    viewBox: "0 0 16 16",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("circle", {
+    cx: "8",
+    cy: "8",
+    r: "6.67",
+    stroke: "currentColor",
+    strokeWidth: "1.33"
+  }), /*#__PURE__*/React.createElement("path", {
+    d: "M6.06 6a2 2 0 0 1 3.88.67c0 1.33-2 2-2 2M8 11.33h.01",
+    stroke: "currentColor",
+    strokeWidth: "1.33",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  })),
+  alert: /*#__PURE__*/React.createElement("svg", {
+    width: "24",
+    height: "24",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M12 8v4m0 4h.01M22 12c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2s10 4.477 10 10Z",
+    stroke: "currentColor",
+    strokeWidth: "2",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  })),
+  retry: /*#__PURE__*/React.createElement("svg", {
+    width: "16",
+    height: "16",
+    viewBox: "0 0 16 16",
+    fill: "none",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M13.5 8a5.5 5.5 0 1 1-1.6-3.9M13.5 2.5v3h-3",
+    stroke: "currentColor",
+    strokeWidth: "1.5",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  })),
+  dots: /*#__PURE__*/React.createElement("svg", {
+    width: "20",
+    height: "20",
+    viewBox: "0 0 20 20",
+    fill: "currentColor",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("circle", {
+    cx: "10",
+    cy: "4.5",
+    r: "1.5"
+  }), /*#__PURE__*/React.createElement("circle", {
+    cx: "10",
+    cy: "10",
+    r: "1.5"
+  }), /*#__PURE__*/React.createElement("circle", {
+    cx: "10",
+    cy: "15.5",
+    r: "1.5"
+  }))
+};
+
+/* ---- Cell helpers -------------------------------------------------------- */
+
+/** TableLead — the primary column: optional avatar / icon / media, title and supporting text. */
+function TableLead({
+  avatar,
+  icon,
+  media,
+  title,
+  subtitle,
+  className = "",
+  style = {}
+}) {
+  return /*#__PURE__*/React.createElement("span", {
+    className: `ax-table-lead ${className}`,
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      gap: "var(--ax-space-3)",
+      minWidth: 0,
+      ...style
+    }
+  }, avatar || media || (icon ? /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
+    style: {
+      display: "inline-flex",
+      color: C.sub
+    }
+  }, icon) : null), /*#__PURE__*/React.createElement("span", {
+    style: {
+      display: "flex",
+      flexDirection: "column",
+      minWidth: 0
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      fontWeight: 600,
+      fontSize: "var(--ax-text-sm)",
+      lineHeight: "20px",
+      color: "inherit"
+    }
+  }, title), subtitle ? /*#__PURE__*/React.createElement("span", {
+    style: {
+      fontWeight: 400,
+      fontSize: "var(--ax-text-sm)",
+      lineHeight: "20px",
+      color: C.sub
+    }
+  }, subtitle) : null));
+}
+
+/** TableTrend — positive / negative change with an arrow; the direction is also in the text. */
+function TableTrend({
+  value,
+  direction = "up",
+  label,
+  className = "",
+  style = {}
+}) {
+  const up = direction === "up";
+  return /*#__PURE__*/React.createElement("span", {
+    className: `ax-table-trend ${className}`,
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      gap: 4,
+      fontSize: "var(--ax-text-sm)",
+      fontWeight: 500,
+      color: up ? "var(--ax-success-700)" : "var(--ax-danger-700)",
+      ...style
+    }
+  }, up ? Icon.up : Icon.down, /*#__PURE__*/React.createElement("span", null, value), /*#__PURE__*/React.createElement("span", {
+    className: "ax-table-sr"
+  }, up ? "increase" : "decrease"), label ? /*#__PURE__*/React.createElement("span", {
+    style: {
+      color: C.sub,
+      fontWeight: 400
+    }
+  }, label) : null);
+}
+
+/** TableActions — row action icon buttons. Each action needs a `label` (it becomes the button name). */
+function TableActions({
+  actions = [],
+  className = "",
+  style = {}
+}) {
+  const UtilityButton = dsPart("UtilityButton");
+  return /*#__PURE__*/React.createElement("span", {
+    className: `ax-table-actions ${className}`,
+    style: {
+      display: "inline-flex",
+      gap: 2,
+      ...style
+    }
+  }, actions.map((a, i) => UtilityButton ? /*#__PURE__*/React.createElement(UtilityButton, {
+    key: i,
+    hierarchy: "tertiary",
+    size: "sm",
+    icon: a.icon,
+    label: a.label,
+    onClick: a.onClick,
+    disabled: a.disabled
+  }) : /*#__PURE__*/React.createElement("button", {
+    key: i,
+    type: "button",
+    "aria-label": a.label,
+    onClick: a.onClick,
+    disabled: a.disabled
+  }, a.icon)));
+}
+
+/** TableSelectionBar — footer shown while rows are selected (count, quick links, actions). */
+function TableSelectionBar({
+  count = 0,
+  label = "selected",
+  links = [],
+  actions,
+  className = "",
+  style = {}
+}) {
+  return /*#__PURE__*/React.createElement("div", {
+    role: "region",
+    "aria-label": "Selection",
+    className: `ax-table-selection ${className}`,
+    style: {
+      display: "flex",
+      alignItems: "center",
+      gap: "var(--ax-space-4)",
+      flexWrap: "wrap",
+      padding: "var(--ax-space-3) var(--ax-space-6)",
+      borderTop: `1px solid ${C.line}`,
+      background: "var(--ax-white)",
+      ...style
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    "aria-live": "polite",
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      gap: "var(--ax-space-2)",
+      fontSize: "var(--ax-text-sm)",
+      fontWeight: 600,
+      color: C.text,
+      marginRight: "auto"
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      minWidth: 24,
+      height: 24,
+      padding: "0 6px",
+      boxSizing: "border-box",
+      borderRadius: 9999,
+      background: C.head,
+      border: `1px solid ${C.line}`,
+      display: "inline-flex",
+      alignItems: "center",
+      justifyContent: "center",
+      fontSize: "var(--ax-text-xs)"
+    }
+  }, count), label), links.length ? /*#__PURE__*/React.createElement("span", {
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      gap: "var(--ax-space-4)"
+    }
+  }, links.map((l, i) => /*#__PURE__*/React.createElement(React.Fragment, {
+    key: i
+  }, i ? /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
+    style: {
+      width: 1,
+      height: 20,
+      background: C.line
+    }
+  }) : null, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    className: "ax-table-link",
+    onClick: l.onClick
+  }, l.label)))) : null, actions ? /*#__PURE__*/React.createElement("span", {
+    style: {
+      display: "inline-flex",
+      gap: "var(--ax-space-3)"
+    }
+  }, actions) : null);
+}
+
+/** TablePagination — footer from Figma: "Page X of Y" with Previous / Next. For numbered pages use <Pagination>. */
+function TablePagination({
+  page = 1,
+  total = 1,
+  onChange,
+  className = "",
+  style = {}
+}) {
+  const Button = dsPart("Button");
+  const btn = (label, to, dis) => Button ? /*#__PURE__*/React.createElement(Button, {
+    variant: "secondary",
+    size: "sm",
+    disabled: dis,
+    onClick: () => onChange && onChange(to)
+  }, label) : /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    disabled: dis,
+    onClick: () => onChange && onChange(to)
+  }, label);
+  return /*#__PURE__*/React.createElement("nav", {
+    "aria-label": "Table pagination",
+    className: `ax-table-pagination ${className}`,
+    style: {
+      display: "flex",
+      alignItems: "center",
+      gap: "var(--ax-space-3)",
+      padding: "var(--ax-space-3) var(--ax-space-6) var(--ax-space-4)",
+      borderTop: `1px solid ${C.cardLine}`,
+      ...style
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    "aria-live": "polite",
+    style: {
+      fontSize: "var(--ax-text-sm)",
+      fontWeight: 500,
+      color: "#495057",
+      marginRight: "auto"
+    }
+  }, "Page ", page, " of ", total), btn("Previous", page - 1, page <= 1), btn("Next", page + 1, page >= total));
+}
+
+/* ---- Table ---------------------------------------------------------------- */
+
 function Table({
   columns = [],
   rows = [],
   rowKey = "id",
   onRowClick,
+  // card header
+  title,
+  titleBadge,
+  description,
+  headerActions,
+  menuItems,
+  caption,
+  // toolbar / footer
+  toolbar,
+  footer,
+  // look
+  size = "sm",
+  dividers = "line",
+  bordered = true,
+  // selection
+  selectable = false,
+  selected = [],
+  onSelectionChange,
+  isRowSelectable,
+  unavailableReason,
+  rowLabel,
+  // sorting
+  sort,
+  onSortChange,
+  // states
+  state = "default",
+  loadingText = "Loading results…",
+  errorTitle = "Unable to load data.",
+  errorText = "There was a problem loading this table. Please check your connection and try again.",
+  onRetry,
+  retryLabel = "Try again",
+  empty,
   className = "",
   style = {}
 }) {
+  const Checkbox = dsPart("Checkbox");
+  const Spinner = dsPart("Spinner");
+  const Button = dsPart("Button");
+  const Tooltip = dsPart("Tooltip");
+  const Dropdown = dsPart("Dropdown");
+  const keyOf = (row, i) => row[rowKey] ?? i;
+  const nameOf = row => rowLabel ? rowLabel(row) : String(row[columns[0] && columns[0].key] ?? "");
+  const canSelect = row => !isRowSelectable || isRowSelectable(row);
+  const sel = new Set(selected);
+  const selectableKeys = rows.filter(canSelect).map((r, i) => keyOf(r, i));
+  const allOn = selectableKeys.length > 0 && selectableKeys.every(k => sel.has(k));
+  const someOn = !allOn && selectableKeys.some(k => sel.has(k));
+  const setSel = next => onSelectionChange && onSelectionChange([...next]);
+  const toggleRow = k => {
+    const n = new Set(sel);
+    n.has(k) ? n.delete(k) : n.add(k);
+    setSel(n);
+  };
+  const toggleAll = () => setSel(allOn ? new Set([...sel].filter(k => !selectableKeys.includes(k))) : new Set([...sel, ...selectableKeys]));
+  const rowMin = size === "md" ? 72 : 52;
+  const cellPad = "var(--ax-space-4) var(--ax-space-6)";
+  const colCount = columns.length + (selectable ? 1 : 0);
+  const tableName = caption || (typeof title === "string" ? title : undefined);
+  const check = props => Checkbox ? /*#__PURE__*/React.createElement(Checkbox, props) : /*#__PURE__*/React.createElement("input", _extends({
+    type: "checkbox"
+  }, props));
+  const headerCell = (c, i) => {
+    const sorted = sort && sort.key === c.key ? sort.direction : null;
+    const label = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("span", null, c.header), c.sortable ? sorted === "asc" ? Icon.up : sorted === "desc" ? Icon.down : Icon.selector : null);
+    const help = c.help ? Tooltip ? /*#__PURE__*/React.createElement(Tooltip, {
+      label: c.help
+    }, /*#__PURE__*/React.createElement("button", {
+      type: "button",
+      className: "ax-table-sort",
+      "aria-label": `About ${c.header}`,
+      style: {
+        color: C.sub
+      }
+    }, Icon.help)) : /*#__PURE__*/React.createElement("span", {
+      title: c.help,
+      style: {
+        color: C.sub
+      }
+    }, Icon.help) : null;
+    return /*#__PURE__*/React.createElement("th", {
+      key: c.key,
+      scope: "col",
+      className: c.hideOnMobile ? "ax-table-hide-mobile" : "",
+      "aria-sort": c.sortable ? sorted === "asc" ? "ascending" : sorted === "desc" ? "descending" : "none" : undefined,
+      style: {
+        textAlign: c.align || "left",
+        padding: "var(--ax-space-3) var(--ax-space-6)",
+        height: 44,
+        boxSizing: "border-box",
+        background: C.head,
+        borderBottom: `1px solid ${C.line}`,
+        width: c.width,
+        whiteSpace: "nowrap",
+        fontSize: "var(--ax-text-xs)",
+        lineHeight: "18px",
+        fontWeight: 600,
+        color: C.headText
+      }
+    }, /*#__PURE__*/React.createElement("span", {
+      style: {
+        display: "inline-flex",
+        alignItems: "center",
+        gap: "var(--ax-space-1)"
+      }
+    }, c.sortable ? /*#__PURE__*/React.createElement("button", {
+      type: "button",
+      className: "ax-table-sort",
+      onClick: () => onSortChange && onSortChange({
+        key: c.key,
+        direction: sorted === "asc" ? "desc" : "asc"
+      })
+    }, label) : label, help));
+  };
+  let body;
+  if (state === "loading" || state === "error" || state === "empty" || rows.length === 0) {
+    const inner = state === "loading" ? /*#__PURE__*/React.createElement("div", {
+      role: "status",
+      style: {
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        gap: "var(--ax-space-3)"
+      }
+    }, Spinner ? /*#__PURE__*/React.createElement(Spinner, {
+      size: 24
+    }) : null, /*#__PURE__*/React.createElement("span", {
+      style: {
+        fontSize: "var(--ax-text-sm)",
+        fontWeight: 600,
+        color: C.text
+      }
+    }, loadingText)) : state === "error" ? /*#__PURE__*/React.createElement("div", {
+      role: "alert",
+      style: {
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        gap: "var(--ax-space-4)",
+        maxWidth: 360,
+        margin: "0 auto",
+        textAlign: "center"
+      }
+    }, /*#__PURE__*/React.createElement("span", {
+      "aria-hidden": "true",
+      style: {
+        width: 48,
+        height: 48,
+        borderRadius: 9999,
+        background: "#FEE4E2",
+        color: "var(--ax-red-500)",
+        display: "inline-flex",
+        alignItems: "center",
+        justifyContent: "center"
+      }
+    }, Icon.alert), /*#__PURE__*/React.createElement("span", {
+      style: {
+        display: "flex",
+        flexDirection: "column",
+        gap: "var(--ax-space-1)"
+      }
+    }, /*#__PURE__*/React.createElement("span", {
+      style: {
+        fontSize: "var(--ax-text-md)",
+        fontWeight: 600,
+        color: C.text
+      }
+    }, errorTitle), /*#__PURE__*/React.createElement("span", {
+      style: {
+        fontSize: "var(--ax-text-sm)",
+        lineHeight: "20px",
+        color: C.sub
+      }
+    }, errorText)), onRetry && Button ? /*#__PURE__*/React.createElement(Button, {
+      size: "sm",
+      leadingIcon: Icon.retry,
+      onClick: onRetry
+    }, retryLabel) : null) : empty || /*#__PURE__*/React.createElement("span", {
+      style: {
+        fontSize: "var(--ax-text-sm)",
+        color: C.sub
+      }
+    }, "No results.");
+    body = /*#__PURE__*/React.createElement("tr", null, /*#__PURE__*/React.createElement("td", {
+      colSpan: colCount,
+      style: {
+        padding: "var(--ax-space-10) var(--ax-space-8) var(--ax-space-12)",
+        textAlign: "center",
+        background: "var(--ax-white)"
+      }
+    }, inner));
+  } else {
+    body = rows.map((row, ri) => {
+      const k = keyOf(row, ri);
+      const ok = canSelect(row);
+      const isSel = sel.has(k);
+      const muted = selectable && !ok;
+      const bg = isSel ? C.selected : dividers === "alternating" && ri % 2 === 1 ? C.alt : "var(--ax-white)";
+      const reasonId = muted && unavailableReason ? `ax-tr-${String(k).replace(/\W/g, "")}-why` : undefined;
+      return /*#__PURE__*/React.createElement("tr", {
+        key: k,
+        className: onRowClick ? "ax-table-row--click" : "",
+        "aria-selected": selectable ? isSel : undefined,
+        onClick: onRowClick ? () => onRowClick(row) : undefined
+      }, selectable ? /*#__PURE__*/React.createElement("td", {
+        style: {
+          width: 20,
+          padding: "0 0 0 var(--ax-space-6)",
+          borderBottom: ri === rows.length - 1 ? "none" : `1px solid ${C.line}`,
+          background: bg
+        },
+        onClick: e => e.stopPropagation()
+      }, (() => {
+        const box = check({
+          checked: isSel,
+          disabled: !ok,
+          onChange: () => toggleRow(k),
+          "aria-label": `Select ${nameOf(row)}`,
+          "aria-describedby": reasonId
+        });
+        return muted && unavailableReason && Tooltip ? /*#__PURE__*/React.createElement(Tooltip, {
+          label: unavailableReason
+        }, box) : box;
+      })(), reasonId ? /*#__PURE__*/React.createElement("span", {
+        id: reasonId,
+        className: "ax-table-sr"
+      }, unavailableReason) : null) : null, columns.map(c => /*#__PURE__*/React.createElement("td", {
+        key: c.key,
+        className: c.hideOnMobile ? "ax-table-hide-mobile" : "",
+        style: {
+          textAlign: c.align || "left",
+          padding: cellPad,
+          height: rowMin,
+          boxSizing: "border-box",
+          fontSize: "var(--ax-text-sm)",
+          lineHeight: "20px",
+          color: muted ? C.sub : C.text,
+          verticalAlign: "middle",
+          borderBottom: ri === rows.length - 1 ? "none" : `1px solid ${C.line}`,
+          background: bg,
+          whiteSpace: c.wrap ? "normal" : "nowrap"
+        }
+      }, c.render ? c.render(row[c.key], row) : row[c.key])));
+    });
+  }
+  const hasHeader = title || description || headerActions || menuItems && menuItems.length;
   return /*#__PURE__*/React.createElement("div", {
     className: `ax-table-wrap ${className}`,
+    "aria-busy": state === "loading" || undefined,
     style: {
-      border: "1px solid var(--ax-border-subtle)",
+      background: "var(--ax-white)",
       borderRadius: "var(--ax-radius-xl)",
       overflow: "hidden",
-      background: "var(--ax-surface-card)",
+      fontFamily: "var(--ax-font-base)",
+      border: bordered ? `1px solid ${C.cardLine}` : "none",
+      boxShadow: bordered ? "var(--ax-shadow-xs)" : "none",
       ...style
     }
+  }, hasHeader ? /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: "flex",
+      alignItems: "flex-start",
+      gap: "var(--ax-space-4)",
+      padding: "var(--ax-space-5) var(--ax-space-6)",
+      borderBottom: `1px solid ${C.cardLine}`
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      flex: 1,
+      minWidth: 0,
+      display: "flex",
+      flexDirection: "column",
+      gap: 2
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: "flex",
+      alignItems: "center",
+      gap: "var(--ax-space-2)",
+      flexWrap: "wrap"
+    }
+  }, title ? /*#__PURE__*/React.createElement("h2", {
+    style: {
+      margin: 0,
+      fontFamily: "var(--ax-font-heading)",
+      fontSize: "var(--ax-text-lg)",
+      lineHeight: "28px",
+      fontWeight: 600,
+      color: C.text
+    }
+  }, title) : null, titleBadge || null), description ? /*#__PURE__*/React.createElement("p", {
+    style: {
+      margin: 0,
+      fontSize: "var(--ax-text-sm)",
+      lineHeight: "20px",
+      color: "var(--ax-text-secondary)"
+    }
+  }, description) : null), headerActions ? /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: "flex",
+      gap: "var(--ax-space-3)",
+      flexShrink: 0
+    }
+  }, headerActions) : null, menuItems && menuItems.length && Dropdown ? /*#__PURE__*/React.createElement(Dropdown, {
+    type: "icon",
+    label: `${tableName || "Table"} options`,
+    items: menuItems
+  }) : null) : null, toolbar ? /*#__PURE__*/React.createElement("div", {
+    style: {
+      padding: "var(--ax-space-3) var(--ax-space-6)",
+      borderBottom: `1px solid ${C.cardLine}`
+    }
+  }, toolbar) : null, /*#__PURE__*/React.createElement("div", {
+    className: "ax-table-scroll",
+    role: "region",
+    "aria-label": tableName ? `${tableName} table` : "Table",
+    tabIndex: 0,
+    style: {
+      overflowX: "auto"
+    }
   }, /*#__PURE__*/React.createElement("table", {
+    className: "ax-table",
     style: {
       width: "100%",
-      borderCollapse: "collapse",
-      fontFamily: "var(--ax-font-base)"
+      borderCollapse: "separate",
+      borderSpacing: 0
     }
-  }, /*#__PURE__*/React.createElement("thead", null, /*#__PURE__*/React.createElement("tr", {
+  }, tableName ? /*#__PURE__*/React.createElement("caption", {
+    className: "ax-table-sr"
+  }, tableName) : null, /*#__PURE__*/React.createElement("thead", null, /*#__PURE__*/React.createElement("tr", null, selectable ? /*#__PURE__*/React.createElement("th", {
+    scope: "col",
     style: {
-      background: "var(--ax-gray-50)"
+      width: 20,
+      padding: "0 0 0 var(--ax-space-6)",
+      background: C.head,
+      borderBottom: `1px solid ${C.line}`,
+      height: 44
     }
-  }, columns.map(c => /*#__PURE__*/React.createElement("th", {
-    key: c.key,
-    style: {
-      textAlign: c.align || "left",
-      padding: "0.625rem var(--ax-space-4)",
-      fontSize: "var(--ax-text-xs)",
-      fontWeight: "var(--ax-fw-semibold)",
-      color: "var(--ax-text-tertiary)",
-      textTransform: "uppercase",
-      letterSpacing: "var(--ax-tracking-wide)",
-      borderBottom: "1px solid var(--ax-border-subtle)",
-      width: c.width,
-      whiteSpace: "nowrap"
-    }
-  }, c.header)))), /*#__PURE__*/React.createElement("tbody", null, rows.map((row, ri) => /*#__PURE__*/React.createElement("tr", {
-    key: row[rowKey] ?? ri,
-    className: "ax-row--hover",
-    onClick: onRowClick ? () => onRowClick(row) : undefined,
-    style: {
-      cursor: onRowClick ? "pointer" : "default",
-      borderBottom: ri === rows.length - 1 ? "none" : "0.0625rem solid var(--ax-border-subtle)"
-    }
-  }, columns.map(c => /*#__PURE__*/React.createElement("td", {
-    key: c.key,
-    style: {
-      textAlign: c.align || "left",
-      padding: "var(--ax-space-3) var(--ax-space-4)",
-      fontSize: "var(--ax-text-sm)",
-      color: "var(--ax-text-primary)",
-      verticalAlign: "middle"
-    }
-  }, c.render ? c.render(row[c.key], row) : row[c.key])))))));
+  }, check({
+    checked: allOn,
+    indeterminate: someOn,
+    onChange: toggleAll,
+    disabled: !selectableKeys.length || state !== "default",
+    "aria-label": "Select all rows"
+  })) : null, columns.map(headerCell))), /*#__PURE__*/React.createElement("tbody", null, body))), footer || null);
 }
-Object.assign(__ds_scope, { Table });
+Object.assign(__ds_scope, { TableLead, TableTrend, TableActions, TableSelectionBar, TablePagination, Table });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/data-display/Table.jsx", error: String((e && e.message) || e) }); }
 
 // components/feedback/Alert.jsx
@@ -1919,6 +2569,7 @@ function dsPart(name) {
  * Alert — inline contextual message, matching the Figma Alert component set.
  * Every section toggles independently: showHeading, showInfoIcon, showDescription,
  * showAction, showCloseButton, showAdditionalContent.
+ * Buttons: primaryAction and/or secondaryAction ({ label, onClick, icon?, disabled? }) — both, one or none.
  */
 function Alert({
   theme = "light",
@@ -1932,6 +2583,8 @@ function Alert({
   actionLabel,
   actionHref,
   onAction,
+  primaryAction,
+  secondaryAction,
   icon,
   onDismiss,
   dismissLabel = "Dismiss",
@@ -1961,6 +2614,8 @@ function Alert({
   const hasDesc = showDescription ?? (descNode != null && descNode !== false);
   const hasExtra = showAdditionalContent ?? (extraNode != null && extraNode !== false);
   const hasAction = showAction ?? actionLabel != null;
+  const Button = dsPart("Button");
+  const hasButtons = !!(primaryAction || secondaryAction);
   const hasClose = showCloseButton ?? typeof onDismiss === "function";
   const actionStyle = dark ? {
     color: "var(--ax-gray-100)",
@@ -2067,7 +2722,32 @@ function Alert({
       wordBreak: "break-word",
       overflowWrap: "anywhere"
     }
-  }, extraNode) : null, hasAction ? actionHref ? /*#__PURE__*/React.createElement("a", {
+  }, extraNode) : null, hasButtons ? /*#__PURE__*/React.createElement("div", {
+    className: "ax-alert__buttons",
+    style: {
+      display: "flex",
+      flexWrap: "wrap",
+      gap: "var(--ax-space-3)"
+    }
+  }, secondaryAction ? Button ? /*#__PURE__*/React.createElement(Button, {
+    variant: "secondary",
+    size: "sm",
+    leadingIcon: secondaryAction.icon,
+    disabled: secondaryAction.disabled,
+    onClick: secondaryAction.onClick
+  }, secondaryAction.label) : /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: secondaryAction.onClick
+  }, secondaryAction.label) : null, primaryAction ? Button ? /*#__PURE__*/React.createElement(Button, {
+    variant: "primary",
+    size: "sm",
+    leadingIcon: primaryAction.icon,
+    disabled: primaryAction.disabled,
+    onClick: primaryAction.onClick
+  }, primaryAction.label) : /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: primaryAction.onClick
+  }, primaryAction.label) : null) : null, hasAction ? actionHref ? /*#__PURE__*/React.createElement("a", {
     href: actionHref,
     onClick: onAction,
     className: "ax-btn ax-btn--link-gray",
@@ -3252,6 +3932,10 @@ function Datepicker({
       ...style
     }
   }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    className: "ax-datepicker-trigger",
+    "aria-haspopup": "dialog",
+    "aria-expanded": open,
     onClick: () => setOpen(o => !o),
     style: {
       display: "inline-flex",
@@ -3298,6 +3982,8 @@ function Datepicker({
       marginBottom: "0.625rem"
     }
   }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    className: "ax-datepicker-nav",
     onClick: () => setView(new Date(y, m - 1, 1)),
     "aria-label": "Previous month",
     style: navBtn
@@ -3310,6 +3996,8 @@ function Datepicker({
       color: "var(--ax-text-primary)"
     }
   }, MONTHS[m], " ", y), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    className: "ax-datepicker-nav",
     onClick: () => setView(new Date(y, m + 1, 1)),
     "aria-label": "Next month",
     style: navBtn
@@ -3345,6 +4033,9 @@ function Datepicker({
     const isToday = sameDay(d, today);
     return /*#__PURE__*/React.createElement("button", {
       key: i,
+      type: "button",
+      className: "ax-datepicker-day",
+      "aria-pressed": !!selected,
       onClick: () => {
         onChange && onChange(d);
         setOpen(false);
@@ -4357,11 +5048,14 @@ function RadioGroupItemGroup({
   type = "radio",
   size = "sm",
   gap = 12,
+  label,
+  "aria-label": ariaLabel,
   className = "",
   style = {}
 }) {
   return /*#__PURE__*/React.createElement("div", {
     role: "radiogroup",
+    "aria-label": ariaLabel || label,
     className: `ax-radio-item-group ${className}`,
     style: {
       display: "flex",
@@ -4396,6 +5090,7 @@ function SearchBox({
   onSelect,
   results = [],
   placeholder = "Search…",
+  label = "Search",
   loading = false,
   width = 360,
   className = "",
@@ -4421,6 +5116,7 @@ function SearchBox({
       ...style
     }
   }, /*#__PURE__*/React.createElement("div", {
+    className: "ax-input-wrap",
     style: {
       display: "flex",
       alignItems: "center",
@@ -4433,6 +5129,7 @@ function SearchBox({
     }
   }, /*#__PURE__*/React.createElement("i", {
     className: "bi bi-search",
+    "aria-hidden": "true",
     style: {
       color: "var(--ax-text-tertiary)"
     }
@@ -4441,6 +5138,7 @@ function SearchBox({
     onChange: e => onChange && onChange(e.target.value),
     onFocus: () => setOpen(true),
     placeholder: placeholder,
+    "aria-label": label,
     className: "ax-input",
     style: {
       flex: 1,
@@ -4451,8 +5149,9 @@ function SearchBox({
       color: "var(--ax-text-primary)"
     }
   }), value ? /*#__PURE__*/React.createElement("button", {
+    type: "button",
     onClick: () => onChange && onChange(""),
-    "aria-label": "Clear",
+    "aria-label": "Clear search",
     style: {
       border: "none",
       background: "transparent",
@@ -7655,6 +8354,16 @@ __ds_ns.ListItem = __ds_scope.ListItem;
 __ds_ns.Skeleton = __ds_scope.Skeleton;
 
 __ds_ns.Table = __ds_scope.Table;
+
+__ds_ns.TableLead = __ds_scope.TableLead;
+
+__ds_ns.TableTrend = __ds_scope.TableTrend;
+
+__ds_ns.TableActions = __ds_scope.TableActions;
+
+__ds_ns.TableSelectionBar = __ds_scope.TableSelectionBar;
+
+__ds_ns.TablePagination = __ds_scope.TablePagination;
 
 __ds_ns.Alert = __ds_scope.Alert;
 

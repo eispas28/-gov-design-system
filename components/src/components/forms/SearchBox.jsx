@@ -5,7 +5,7 @@ import React from "react";
  * `results`: [{label, meta, icon, onClick}]. Filtering is up to the caller
  * (pass already-filtered results); this renders the field + panel.
  */
-export function SearchBox({ value, onChange, onSelect, results = [], placeholder = "Search…", loading = false, width = 360, className = "", style = {} }) {
+export function SearchBox({ value, onChange, onSelect, results = [], placeholder = "Search…", label = "Search", loading = false, width = 360, className = "", style = {} }) {
   const [open, setOpen] = React.useState(false);
   const ref = React.useRef(null);
   React.useEffect(() => {
@@ -16,18 +16,20 @@ export function SearchBox({ value, onChange, onSelect, results = [], placeholder
   const show = open && (results.length > 0 || loading);
   return (
     <div ref={ref} className={`ax-searchbox ${className}`} style={{ position: "relative", width, fontFamily: "var(--ax-font-base)", ...style }}>
-      <div style={{ display: "flex", alignItems: "center", gap: "var(--ax-space-2)", padding: "0.5625rem var(--ax-space-3)", background: "var(--ax-surface-card)", border: "1px solid var(--ax-border-input)", borderRadius: "var(--ax-radius-md)", boxShadow: "var(--ax-shadow-xs)" }}>
-        <i className="bi bi-search" style={{ color: "var(--ax-text-tertiary)" }} />
+      {/* ax-input-wrap: the focus ring is drawn around the whole box (focus-within), not on the inner input */}
+      <div className="ax-input-wrap" style={{ display: "flex", alignItems: "center", gap: "var(--ax-space-2)", padding: "0.5625rem var(--ax-space-3)", background: "var(--ax-surface-card)", border: "1px solid var(--ax-border-input)", borderRadius: "var(--ax-radius-md)", boxShadow: "var(--ax-shadow-xs)" }}>
+        <i className="bi bi-search" aria-hidden="true" style={{ color: "var(--ax-text-tertiary)" }} />
         <input
           value={value}
           onChange={(e) => onChange && onChange(e.target.value)}
           onFocus={() => setOpen(true)}
           placeholder={placeholder}
+          aria-label={label}
           className="ax-input"
           style={{ flex: 1, border: "none", outline: "none", background: "transparent", fontSize: "0.9375rem", color: "var(--ax-text-primary)" }}
         />
         {value ? (
-          <button onClick={() => onChange && onChange("")} aria-label="Clear" style={{ border: "none", background: "transparent", color: "var(--ax-icon-close)", cursor: "pointer", padding: "var(--ax-space-0-5)" }}>
+          <button type="button" onClick={() => onChange && onChange("")} aria-label="Clear search" style={{ border: "none", background: "transparent", color: "var(--ax-icon-close)", cursor: "pointer", padding: "var(--ax-space-0-5)" }}>
             <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" /></svg>
           </button>
         ) : null}

@@ -1,4 +1,4 @@
-<!-- @dsCard group="Brand" height=150 subtitle="mark · wordmark · gov lockups" -->
+<!-- @dsCard group="Brand" height=300 subtitle="wordmark · mark · @Gov lockup · color and reversed" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,6 +8,12 @@
   body { margin: 0; padding: 24px; background: var(--ax-surface-card); color: var(--ax-text-primary); font-family: var(--ax-font-base); font-size: 14px; }
   .row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
   .col { display: flex; flex-direction: column; gap: 12px; }
+  .lbl { font: 600 12px/1.2 var(--ax-font-base); color: var(--ax-text-secondary); text-transform: uppercase; letter-spacing: .04em; margin: 4px 0 8px; }
+  .stack { display: flex; flex-direction: column; gap: 20px; }
+  .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .tile { display: inline-flex; align-items: center; justify-content: center; min-width: 200px; height: 96px; padding: 16px; border-radius: 12px; border: 1px solid var(--ax-border-subtle); background: var(--ax-white); }
+  .tile.dark { background: var(--ax-midnight-blue); border-color: transparent; }
+  .tile.teal { background: var(--ax-sea-depths); border-color: transparent; }
 </style>
 </head>
 <body>
@@ -17,12 +23,19 @@
   const { Logo } = window.ApostilleXpressDesignSystem_141fbe;
   const I = (n) => <i className={"bi bi-" + n} />;
   function Demo() {
-    
+
     return (
-      <div className="row" style={{gap:32}}>
-        <Logo kind="wordmark" tone="color" height={32} src="/_blob/46ae0c5b244977845a04707666de7f04" />
-        <Logo kind="mark" tone="color" height={44} src="/_blob/13ff4899a0e9f7eb3f33406b857f78bb" />
-        <Logo kind="gov" tone="color" height={40} src="/_blob/973dbbf2b2df5ce2385583d922f9c38c" />
+      <div className="stack">
+        <div><div className="lbl">Color</div><div className="wrap" style={{ gap: 32 }}>
+          <Logo kind="wordmark" tone="color" height={32} src="/_blob/46ae0c5b244977845a04707666de7f04" />
+          <Logo kind="mark" tone="color" height={44} src="/_blob/13ff4899a0e9f7eb3f33406b857f78bb" />
+          <Logo kind="gov" tone="color" height={40} src="/_blob/973dbbf2b2df5ce2385583d922f9c38c" />
+        </div></div>
+        <div><div className="lbl">Reversed · on dark and on brand teal</div><div className="wrap">
+          <span className="tile dark"><Logo kind="wordmark" tone="white" height={30} src="/_blob/71d0dc4d518ee4ad6f6acd88ec29d291" /></span>
+          <span className="tile teal"><Logo kind="mark" tone="white" height={46} src="/_blob/5d266ae28d8d294c7aa32efbc0449459" /></span>
+          <span className="tile teal"><Logo kind="gov" tone="white" height={36} src="/_blob/63c04e29d8757c60ad78a2bc252a9e0f" /></span>
+        </div></div>
       </div>
     );
   }

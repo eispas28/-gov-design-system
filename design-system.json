@@ -776,8 +776,8 @@
   "title": "ApostilleXpress Design System",
   "lastChange": {
     "by": "Elena",
-    "at": "2026-12-21T14:58:27Z",
+    "at": "2026-12-21T15:25:00Z",
     "via": "Claude (chat)",
-    "note": "v7 — Accessibility: every component documented (roles, aria attributes, keyboard, what you must provide) plus accessibility.md; keyboard support for Dropdown, Tabs, radio cards, file upload, clickable rows, Modal/Drawer focus; FormField label/hint/error wiring; tertiary text #495057; Tabs colors from Figma; Toast featured icons."
+    "note": "Table rebuilt from Figma Table set (card header, sortable headers, selection, lead cells, alternating rows, loading/error/empty, selection bar, pagination) + TableLead/TableTrend/TableActions/TableSelectionBar/TablePagination; Alert gains primaryAction/secondaryAction buttons."
   }
 }

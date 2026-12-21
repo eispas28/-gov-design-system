@@ -1,4 +1,4 @@
-Navigation primitives: Tabs (underline / pill), Breadcrumb, Pagination. Active state is sea-depths teal throughout.
+Tabs — horizontal tab bar in the six Figma types (underline, button brand, button gray, button white, button minimal, button border), sm and md, optional full width. Breadcrumb and Pagination have their own cards.
 
 ```jsx
 <Tabs variant="underline" value={tab} onChange={setTab}

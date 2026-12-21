@@ -21,11 +21,12 @@ SearchBox — search field with a live results dropdown.
 
 **Built in**
 
-- Native input; the clear button is named "Clear"; icons are `aria-hidden`.
+- Native input named by `label` (default "Search"); the clear button is named "Clear search"; icons are `aria-hidden`.
+- Keyboard focus draws the blue ring around the whole box (not inside it).
 
 **You provide**
 
-- `aria-label` ("Search orders") when there is no visible label.
+- A specific `label` ("Search orders") when there is no visible label.
 
 **Keyboard**
 

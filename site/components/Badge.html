@@ -12,6 +12,12 @@
   body { margin: 0; padding: 24px; background: var(--ax-surface-card); color: var(--ax-text-primary); font-family: var(--ax-font-base); font-size: 14px; }
   .row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
   .col { display: flex; flex-direction: column; gap: 12px; }
+  .lbl { font: 600 12px/1.2 var(--ax-font-base); color: var(--ax-text-secondary); text-transform: uppercase; letter-spacing: .04em; margin: 4px 0 8px; }
+  .stack { display: flex; flex-direction: column; gap: 20px; }
+  .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .tile { display: inline-flex; align-items: center; justify-content: center; min-width: 200px; height: 96px; padding: 16px; border-radius: 12px; border: 1px solid var(--ax-border-subtle); background: var(--ax-white); }
+  .tile.dark { background: var(--ax-midnight-blue); border-color: transparent; }
+  .tile.teal { background: var(--ax-sea-depths); border-color: transparent; }
 </style>
 </head>
 <body>
@@ -21,11 +27,26 @@
   const { Badge } = window.ApostilleXpressDesignSystem_141fbe;
   const I = (n) => <i className={"bi bi-" + n} />;
   function Demo() {
-    
+
     return (
-      <div className="col">
-        <div className="row"><Badge>Draft</Badge><Badge color="brand" dot>Submitted</Badge><Badge color="warning" dot>In Review</Badge><Badge color="danger" dot>Flagged</Badge><Badge color="success" dot>Issued</Badge><Badge color="info">Info</Badge></div>
-        <div className="row"><Badge color="brand" pill>Pill</Badge><Badge color="brand" solid>Solid</Badge><Badge size="sm">sm</Badge><Badge size="lg">lg</Badge></div>
+      <div className="stack">
+        <div><div className="lbl">Order status</div><div className="wrap">
+          <Badge color="gray" dot>Draft</Badge><Badge color="info" dot>Submitted</Badge><Badge color="warning" dot>In review</Badge>
+          <Badge color="success" dot>Apostilled</Badge><Badge color="danger" dot>Rejected</Badge><Badge color="brand" pill solid>Priority</Badge>
+        </div></div>
+        <div><div className="lbl">Colors</div><div className="wrap">
+          {["gray","brand","grayBlue","success","warning","danger","info","blue","indigo","purple","pink","orange"].map(c => <Badge key={c} color={c}>{c === "grayBlue" ? "Gray blue" : c[0].toUpperCase() + c.slice(1)}</Badge>)}
+        </div></div>
+        <div><div className="lbl">Sizes · shapes · modern</div><div className="wrap">
+          <Badge size="sm" color="success">Small</Badge><Badge size="md" color="success">Medium</Badge><Badge size="lg" color="success">Large</Badge>
+          <Badge pill={false} color="brand">Square</Badge><Badge color="brand" solid>Solid</Badge>
+          <Badge modern color="success" dot>Modern</Badge><Badge modern color="danger" dot>Rejected</Badge>
+        </div></div>
+        <div><div className="lbl">Icons · close</div><div className="wrap">
+          <Badge color="purple" dot>Dot</Badge><Badge color="blue" iconLeading={I("arrow-up")}>Leading</Badge>
+          <Badge color="warning" iconTrailing={I("arrow-right")}>Trailing</Badge><Badge color="success" onClose={() => {}}>Close</Badge>
+          <Badge color="pink" iconOnly={I("plus")} aria-label="Add" /><Badge color="indigo" size="sm" pill={false} dot>Small</Badge>
+        </div></div>
       </div>
     );
   }

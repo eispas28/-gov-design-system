@@ -1,4 +1,4 @@
-<!-- @dsCard group="Navigation" height=560 subtitle="expanded rail · collapsed strip" -->
+<!-- @dsCard group="Navigation" height=620 subtitle="expanded · subsections · badges · collapsed strip" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,6 +8,12 @@
   body { margin: 0; padding: 24px; background: var(--ax-surface-card); color: var(--ax-text-primary); font-family: var(--ax-font-base); font-size: 14px; }
   .row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
   .col { display: flex; flex-direction: column; gap: 12px; }
+  .lbl { font: 600 12px/1.2 var(--ax-font-base); color: var(--ax-text-secondary); text-transform: uppercase; letter-spacing: .04em; margin: 4px 0 8px; }
+  .stack { display: flex; flex-direction: column; gap: 20px; }
+  .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .tile { display: inline-flex; align-items: center; justify-content: center; min-width: 200px; height: 96px; padding: 16px; border-radius: 12px; border: 1px solid var(--ax-border-subtle); background: var(--ax-white); }
+  .tile.dark { background: var(--ax-midnight-blue); border-color: transparent; }
+  .tile.teal { background: var(--ax-sea-depths); border-color: transparent; }
 </style>
 </head>
 <body>
@@ -17,11 +23,30 @@
   const { SideNav } = window.ApostilleXpressDesignSystem_141fbe;
   const I = (n) => <i className={"bi bi-" + n} />;
   function Demo() {
-    
+    const groups = [
+      { label: "MAIN", items: [
+        { id: "dash", label: "Dashboard", icon: "dashboard" },
+        { id: "orders", label: "Order Management", icon: "order-management", active: true, badge: 9, children: [
+          { id: "o1", label: "Incoming", active: true },
+          { id: "o2", label: "In Review", badge: 4 },
+          { id: "o3", label: "Issued" },
+        ] },
+        { id: "sig", label: "Signature Directory", icon: "folder2" },
+      ] },
+      { label: "SERVICES CENTER", items: [{ id: "new", label: "Create New Order", icon: "plus-square" }] },
+      { label: "PLATFORM SETTINGS", items: [{ id: "admin", label: "Admin Management", icon: "gear" }] },
+      { items: [
+        { id: "me", label: "My Profile", icon: "person" },
+        { id: "out", label: "Log Out", icon: "box-arrow-left" },
+      ] },
+    ];
+    const [collapsed, setCollapsed] = React.useState(false);
     return (
-      <div className="row" style={{alignItems:"stretch",gap:24}}>
-      <SideNav logo="/_blob/973dbbf2b2df5ce2385583d922f9c38c" logoMark="/_blob/13ff4899a0e9f7eb3f33406b857f78bb" flag="/_blob/69425285b648bcd86a3e56e00ce59456" height={520} groups={[{items:[{label:"Dashboard",icon:"dashboard"},{label:"Order Management",icon:"order-management",active:true,badge:3,children:[{label:"Orders",active:true},{label:"Drafts"}]}]},{label:"Account",items:[{label:"Settings",icon:"gear"}]}]} />
-      <SideNav logo="/_blob/973dbbf2b2df5ce2385583d922f9c38c" logoMark="/_blob/13ff4899a0e9f7eb3f33406b857f78bb" flag="/_blob/69425285b648bcd86a3e56e00ce59456" height={520} collapsed groups={[{items:[{label:"Dashboard",icon:"dashboard"},{label:"Order Management",icon:"order-management",active:true}]}]} />
+      <div className="wrap" style={{ alignItems: "flex-start", gap: 24 }}>
+        <div><div className="lbl">Expanded with subsections (toggle the chevron)</div>
+          <SideNav logo="/_blob/973dbbf2b2df5ce2385583d922f9c38c" logoMark="/_blob/13ff4899a0e9f7eb3f33406b857f78bb" flag="/_blob/69425285b648bcd86a3e56e00ce59456" groups={groups} height={552} collapsed={collapsed} onToggleCollapse={() => setCollapsed((c) => !c)} /></div>
+        <div><div className="lbl">Collapsed icon strip</div>
+          <SideNav logo="/_blob/973dbbf2b2df5ce2385583d922f9c38c" logoMark="/_blob/13ff4899a0e9f7eb3f33406b857f78bb" flag="/_blob/69425285b648bcd86a3e56e00ce59456" groups={groups} height={552} collapsed /></div>
       </div>
     );
   }

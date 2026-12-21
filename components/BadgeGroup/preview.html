@@ -1,4 +1,4 @@
-<!-- @dsCard group="Feedback" height=140 subtitle="leading · trailing · modern" -->
+<!-- @dsCard group="Feedback" height=210 subtitle="leading · trailing · modern · small · colors" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,6 +8,12 @@
   body { margin: 0; padding: 24px; background: var(--ax-surface-card); color: var(--ax-text-primary); font-family: var(--ax-font-base); font-size: 14px; }
   .row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
   .col { display: flex; flex-direction: column; gap: 12px; }
+  .lbl { font: 600 12px/1.2 var(--ax-font-base); color: var(--ax-text-secondary); text-transform: uppercase; letter-spacing: .04em; margin: 4px 0 8px; }
+  .stack { display: flex; flex-direction: column; gap: 20px; }
+  .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .tile { display: inline-flex; align-items: center; justify-content: center; min-width: 200px; height: 96px; padding: 16px; border-radius: 12px; border: 1px solid var(--ax-border-subtle); background: var(--ax-white); }
+  .tile.dark { background: var(--ax-midnight-blue); border-color: transparent; }
+  .tile.teal { background: var(--ax-sea-depths); border-color: transparent; }
 </style>
 </head>
 <body>
@@ -17,12 +23,13 @@
   const { BadgeGroup } = window.ApostilleXpressDesignSystem_141fbe;
   const I = (n) => <i className={"bi bi-" + n} />;
   function Demo() {
-    
+
     return (
-      <div className="col">
-        <BadgeGroup badge="New feature">Process e-Apostilles in bulk</BadgeGroup>
-        <BadgeGroup badge="Update" position="trailing" color="success">Order #307-600 issued</BadgeGroup>
-        <BadgeGroup badge="Beta" modern size="sm">Try the new upload flow</BadgeGroup>
+      <div className="stack" style={{ gap: 12 }}>
+        <BadgeGroup badge="New feature" color="brand">We've just released a new feature</BadgeGroup>
+        <BadgeGroup position="trailing" badge="Action" color="warning">Just to let you know this might be a problem</BadgeGroup>
+        <BadgeGroup modern badge="Updated" color="success">You've updated your profile and details</BadgeGroup>
+        <BadgeGroup size="sm" arrow={false} badge="Error" color="danger">There was a problem with that action</BadgeGroup>
       </div>
     );
   }

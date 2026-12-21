@@ -1,4 +1,4 @@
-<!-- @dsCard group="Forms" height=230 -->
+<!-- @dsCard group="Forms" height=980 subtitle="radio · checkbox · icon · avatar · payment · plan card" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,20 +8,49 @@
   body { margin: 0; padding: 24px; background: var(--ax-surface-card); color: var(--ax-text-primary); font-family: var(--ax-font-base); font-size: 14px; }
   .row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
   .col { display: flex; flex-direction: column; gap: 12px; }
+  .lbl { font: 600 12px/1.2 var(--ax-font-base); color: var(--ax-text-secondary); text-transform: uppercase; letter-spacing: .04em; margin: 4px 0 8px; }
+  .stack { display: flex; flex-direction: column; gap: 20px; }
+  .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .tile { display: inline-flex; align-items: center; justify-content: center; min-width: 200px; height: 96px; padding: 16px; border-radius: 12px; border: 1px solid var(--ax-border-subtle); background: var(--ax-white); }
+  .tile.dark { background: var(--ax-midnight-blue); border-color: transparent; }
+  .tile.teal { background: var(--ax-sea-depths); border-color: transparent; }
 </style>
 </head>
 <body>
 <div id="root"></div>
 <script src="https://cdn.jsdelivr.net/npm/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
 <script type="text/babel">
-  const { RadioGroupItem } = window.ApostilleXpressDesignSystem_141fbe;
+  const { RadioGroupItem, RadioGroupItemGroup, Badge, Button } = window.ApostilleXpressDesignSystem_141fbe;
   const I = (n) => <i className={"bi bi-" + n} />;
   function Demo() {
-    
+    const SUP = "Includes up to 10 users, 20 GB individual data and access to all features.";
+    const [plan, setPlan] = React.useState("basic");
     return (
-      <div className="col" style={{maxWidth:420}}>
-        <RadioGroupItem type="radio" title="Standard" subtext="3–5 days" supportingText="Processed in order received." selected value="std" />
-        <RadioGroupItem type="icon" icon={I("lightning-charge")} title="Expedited" subtext="1–2 days" supportingText="Additional fee applies." value="exp" />
+      <div className="stack" style={{ maxWidth: 560 }}>
+        <div><div className="lbl">Radio &amp; checkbox rows</div>
+          <RadioGroupItemGroup aria-label="Plan" value={plan} onChange={setPlan} options={[
+            { value: "basic", title: "Basic plan", subtext: "$10/month", supportingText: SUP },
+            { value: "business", title: "Business plan", subtext: "$20/month", supportingText: SUP, type: "checkbox" },
+            { value: "enterprise", title: "Enterprise plan", subtext: "$40/month", supportingText: SUP, disabled: true },
+          ]} />
+        </div>
+        <div><div className="lbl">Icon · avatar · focused</div>
+          <div className="stack" style={{ gap: 12 }}>
+            <RadioGroupItem type="icon" size="md" selected title="Notarized copy" subtext="+$25" supportingText="Certified true copy prepared before the apostille." icon={I("file-earmark-text")} />
+            <RadioGroupItem type="avatar" title="Olivia Rhye" subtext="Agent" supportingText="Handles Hague-country filings across the East Coast." />
+            <RadioGroupItem type="radio" focused title="Basic plan" subtext="$10/month" supportingText={SUP} />
+          </div>
+        </div>
+        <div><div className="lbl">Payment method · plan cards</div>
+          <div className="stack" style={{ gap: 12 }}>
+            <RadioGroupItem type="payment" size="md" selected title="Visa ending in 1234" supportingText="Expiry 06/2025" paymentIcon="VISA"
+              actions={<React.Fragment><Button variant="tertiary" size="sm">Set as default</Button><Button variant="link" size="sm">Edit</Button></React.Fragment>} />
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 12 }}>
+              <RadioGroupItem type="card" selected title="Basic plan" price="$10" period="per month" supportingText={SUP} icon={I("layers")} badge={<Badge color="success">Limited time only</Badge>} />
+              <RadioGroupItem type="card" title="Business plan" price="$20" period="per month" supportingText={SUP} icon={I("buildings")} />
+            </div>
+          </div>
+        </div>
       </div>
     );
   }

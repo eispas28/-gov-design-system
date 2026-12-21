@@ -10,18 +10,10 @@
    "readme": "components/Accordion/README.md"
   },
   {
-   "name": "AdvancedInputs",
-   "group": "Components",
-   "subtitle": "File dropzone, datepicker, search-with-results",
-   "height": 430,
-   "page": "site/components/AdvancedInputs.html",
-   "readme": "components/AdvancedInputs/README.md"
-  },
-  {
    "name": "Alert",
    "group": "Feedback",
    "subtitle": "Light/Dark \u00b7 Primary/Secondary \u00b7 Info/Warning/Error/Success \u00b7 Desktop/Mobile",
-   "height": 7600,
+   "height": 8300,
    "page": "site/components/Alert.html",
    "readme": "components/Alert/README.md"
   },
@@ -44,26 +36,18 @@
   {
    "name": "Badge",
    "group": "Feedback",
-   "subtitle": "",
-   "height": 110,
+   "subtitle": "status \u00b7 12 colors \u00b7 sizes \u00b7 modern \u00b7 icons \u00b7 close",
+   "height": 330,
    "page": "site/components/Badge.html",
    "readme": "components/Badge/README.md"
   },
   {
    "name": "BadgeGroup",
    "group": "Feedback",
-   "subtitle": "leading \u00b7 trailing \u00b7 modern",
-   "height": 140,
+   "subtitle": "leading \u00b7 trailing \u00b7 modern \u00b7 small \u00b7 colors",
+   "height": 210,
    "page": "site/components/BadgeGroup.html",
    "readme": "components/BadgeGroup/README.md"
-  },
-  {
-   "name": "Brand",
-   "group": "Brand",
-   "subtitle": "AX monogram, ApostilleXpress wordmark, @Gov lockup \u00b7 color/dark/white",
-   "height": 360,
-   "page": "site/components/Brand.html",
-   "readme": "components/Brand/README.md"
   },
   {
    "name": "Breadcrumb",
@@ -154,14 +138,6 @@
    "readme": "components/CloseButton/README.md"
   },
   {
-   "name": "DataDisplay",
-   "group": "Components",
-   "subtitle": "Surfaces, avatars and the order-list table",
-   "height": 400,
-   "page": "site/components/DataDisplay.html",
-   "readme": "components/DataDisplay/README.md"
-  },
-  {
    "name": "Datepicker",
    "group": "Forms",
    "subtitle": "click to open the calendar",
@@ -188,8 +164,8 @@
   {
    "name": "Dropdown",
    "group": "Overlays",
-   "subtitle": "click the trigger to open",
-   "height": 300,
+   "subtitle": "custom trigger \u00b7 button \u00b7 icon \u00b7 avatar \u2014 click or press Enter to open",
+   "height": 320,
    "page": "site/components/Dropdown.html",
    "readme": "components/Dropdown/README.md"
   },
@@ -204,18 +180,10 @@
   {
    "name": "FeaturedIcon",
    "group": "Layout",
-   "subtitle": "",
-   "height": 110,
+   "subtitle": "6 colors \u00b7 light / outline / solid \u00b7 sizes \u00b7 square",
+   "height": 230,
    "page": "site/components/FeaturedIcon.html",
    "readme": "components/FeaturedIcon/README.md"
-  },
-  {
-   "name": "Feedback",
-   "group": "Components",
-   "subtitle": "Badges, badge groups, alerts, stepper, toast, tooltip, loaders",
-   "height": 760,
-   "page": "site/components/Feedback.html",
-   "readme": "components/Feedback/README.md"
   },
   {
    "name": "FileUpload",
@@ -232,14 +200,6 @@
    "height": 190,
    "page": "site/components/FormField.html",
    "readme": "components/FormField/README.md"
-  },
-  {
-   "name": "Forms",
-   "group": "Components",
-   "subtitle": "Input, textarea, select, checkbox, radio, switch",
-   "height": 600,
-   "page": "site/components/Forms.html",
-   "readme": "components/Forms/README.md"
   },
   {
    "name": "IconButton",
@@ -266,14 +226,6 @@
    "readme": "components/Input/README.md"
   },
   {
-   "name": "Layout",
-   "group": "Components",
-   "subtitle": "FeaturedIcon (6 colors \u00b7 3 styles) \u00b7 Divider (rule, labeled, vertical)",
-   "height": 320,
-   "page": "site/components/Layout.html",
-   "readme": "components/Layout/README.md"
-  },
-  {
    "name": "ListGroup",
    "group": "Data display",
    "subtitle": "",
@@ -290,28 +242,12 @@
    "readme": "components/ListItem/README.md"
   },
   {
-   "name": "Lists",
-   "group": "Components",
-   "subtitle": "List group, accordion, skeleton, empty state, carousel",
-   "height": 440,
-   "page": "site/components/Lists.html",
-   "readme": "components/Lists/README.md"
-  },
-  {
    "name": "Logo",
    "group": "Brand",
-   "subtitle": "mark \u00b7 wordmark \u00b7 gov lockups",
-   "height": 150,
+   "subtitle": "wordmark \u00b7 mark \u00b7 @Gov lockup \u00b7 color and reversed",
+   "height": 300,
    "page": "site/components/Logo.html",
    "readme": "components/Logo/README.md"
-  },
-  {
-   "name": "Menus",
-   "group": "Components",
-   "subtitle": "Dropdown menu, drawer / offcanvas, modal",
-   "height": 320,
-   "page": "site/components/Menus.html",
-   "readme": "components/Menus/README.md"
   },
   {
    "name": "Modal",
@@ -322,36 +258,12 @@
    "readme": "components/Modal/README.md"
   },
   {
-   "name": "Modal2",
-   "group": "Components",
-   "subtitle": "Centered dialog with header, body and footer actions",
-   "height": 340,
-   "page": "site/components/Modal2.html",
-   "readme": "components/Modal2/README.md"
-  },
-  {
    "name": "Navbar",
    "group": "Navigation",
-   "subtitle": "",
-   "height": 120,
+   "subtitle": "with primary action \u00b7 with notifications and avatar",
+   "height": 190,
    "page": "site/components/Navbar.html",
    "readme": "components/Navbar/README.md"
-  },
-  {
-   "name": "Navbar2",
-   "group": "Components",
-   "subtitle": "App top navbar and notification rows",
-   "height": 300,
-   "page": "site/components/Navbar2.html",
-   "readme": "components/Navbar2/README.md"
-  },
-  {
-   "name": "Navigation",
-   "group": "Components",
-   "subtitle": "Tabs (6 types, sm/md), breadcrumb, pagination",
-   "height": 620,
-   "page": "site/components/Navigation.html",
-   "readme": "components/Navigation/README.md"
   },
   {
    "name": "NotificationItem",
@@ -376,14 +288,6 @@
    "height": 170,
    "page": "site/components/Pagination.html",
    "readme": "components/Pagination/README.md"
-  },
-  {
-   "name": "Payment",
-   "group": "Components",
-   "subtitle": "Saved card rows \u00b7 selectable, with brand chips",
-   "height": 230,
-   "page": "site/components/Payment.html",
-   "readme": "components/Payment/README.md"
   },
   {
    "name": "PaymentMethod",
@@ -420,18 +324,10 @@
   {
    "name": "RadioGroupItem",
    "group": "Forms",
-   "subtitle": "",
-   "height": 230,
+   "subtitle": "radio \u00b7 checkbox \u00b7 icon \u00b7 avatar \u00b7 payment \u00b7 plan card",
+   "height": 980,
    "page": "site/components/RadioGroupItem.html",
    "readme": "components/RadioGroupItem/README.md"
-  },
-  {
-   "name": "RadioGroupItem2",
-   "group": "Components",
-   "subtitle": "Selectable rows & plan cards \u2014 radio, checkbox, icon, avatar, payment, card",
-   "height": 620,
-   "page": "site/components/RadioGroupItem2.html",
-   "readme": "components/RadioGroupItem2/README.md"
   },
   {
    "name": "RadioGroupItemGroup",
@@ -460,8 +356,8 @@
   {
    "name": "Sidenav",
    "group": "Navigation",
-   "subtitle": "expanded rail \u00b7 collapsed strip",
-   "height": 560,
+   "subtitle": "expanded \u00b7 subsections \u00b7 badges \u00b7 collapsed strip",
+   "height": 620,
    "page": "site/components/Sidenav.html",
    "readme": "components/Sidenav/README.md"
   },
@@ -500,16 +396,16 @@
   {
    "name": "Table",
    "group": "Data display",
-   "subtitle": "",
-   "height": 220,
+   "subtitle": "Card header \u00b7 sortable headers \u00b7 selection \u00b7 lead cells \u00b7 alternating rows \u00b7 loading / error / empty \u00b7 footers",
+   "height": 2300,
    "page": "site/components/Table.html",
    "readme": "components/Table/README.md"
   },
   {
    "name": "Tabs",
    "group": "Navigation",
-   "subtitle": "",
-   "height": 170,
+   "subtitle": "6 types (Figma Horizontal tabs) \u00b7 sm / md \u00b7 full width",
+   "height": 760,
    "page": "site/components/Tabs.html",
    "readme": "components/Tabs/README.md"
   },

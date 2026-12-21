@@ -4,7 +4,7 @@ const rem = (n) => `${n / 16}rem`;
 // Buttons.fig "Buttons/Button utility" — Size xs (1rem icon) | sm (1.25rem icon), Hierarchy secondary | tertiary,
 // State default | hover | focused | disabled. Padding 6, radius 6.
 const SH = "inset 0px 0px 0px 1px rgba(10,13,18,0.18), inset 0px -2px 0px 0px rgba(10,13,18,0.05), 0px 1px 2px 0px rgba(10,13,18,0.05)";
-const RING = "var(--ax-focus-ring)";
+const RING = "0 0 0 2px #ffffff, 0 0 0 4px var(--ax-cyan-700)"; // same focus ring as Button (Buttons.fig)
 
 function look(h, st) {
   if (h === "secondary") {

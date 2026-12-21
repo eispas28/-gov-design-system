@@ -13,6 +13,7 @@ Alert — inline contextual message matching the Figma Alert component set (Desi
 | `description` | `React.ReactNode` | Accepts inline formatting: bold lead-in, inline links (underlined, same color as the text). |
 | `children` | `React.ReactNode` | Additional content slot: extra paragraphs, lists, links. Legacy: when `description` and `showAdditionalContent` are omitted, children are the description. |
 | `actionLabel` / `actionHref` / `onAction` | | Separate action in the link-button style. With `actionHref` it renders as a link. |
+| `primaryAction` / `secondaryAction` | `{ label, onClick, icon?, disabled? }` | Buttons under the text: both, either one, or none. They are design system `Button`s (size sm) with the secondary button first, then the primary. Use these instead of `actionLabel` when the alert needs a decision, for example "Dismiss" and "View schedule". |
 | `icon` | `React.ReactNode` | Override the alert-circle icon. |
 | `onDismiss` / `dismissLabel` | | Close button; label defaults to "Dismiss". |
 | `showHeading`, `showInfoIcon`, `showDescription`, `showAction`, `showCloseButton`, `showAdditionalContent` | `boolean` | Independent toggles. Each defaults to whether its content is provided (`showInfoIcon` defaults to true). |
@@ -57,11 +58,12 @@ Turn off the heading and action, keep the description, and put the bold lead-in,
 **You provide**
 
 - A real `actionHref` when the action navigates; otherwise use `onAction`.
+- Button labels that make sense on their own, such as "Try again" rather than "OK". Buttons get the standard teal focus ring.
 - Don't rely on color alone: keep the heading or a bold lead-in that says what happened.
 
 **Keyboard**
 
-- Tab reaches the action and the close button; Enter activates them.
+- Tab reaches the action, the secondary and primary buttons, and the close button. Enter or Space activates them.
 
 Family guidelines and related components: `components/Badge/README.md`.
 Types: `components/Alert/Alert.d.ts`. Source: `components/src/components/feedback/Alert.jsx`.
