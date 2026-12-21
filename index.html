@@ -134,7 +134,7 @@ function groups(list) {
 }
 
 function renderNav() {
-  let h = `<a href="#/">Overview</a><a href="#/accessibility">Accessibility</a><a href="#/tokens">Color tokens</a>`;
+  let h = `<a href="#/">Overview</a><a href="#/accessibility">Accessibility</a><a href="#/blazor">Blazor</a><a href="#/tokens">Color tokens</a>`;
   const gg = groups(NAV.guidelines);
   h += `<h3>Foundations</h3>` + Object.values(gg).flat().map(i => `<a href="#/g/${encodeURIComponent(i.page)}">${esc(i.name)}</a>`).join("");
   const cg = groups(NAV.components);
@@ -160,6 +160,8 @@ async function route() {
     m.innerHTML = `<h1>${esc(g.name)}</h1><p class="sub">${esc(g.subtitle)}</p>` + frame(g.page, g.height, "", g.name);
   } else if (hash === "#/accessibility") {
     m.innerHTML = `<div class="doc">${await md("accessibility.md")}</div>`;
+  } else if (hash === "#/blazor") {
+    m.innerHTML = `<div class="doc">${await md("blazor.md")}</div>`;
   } else if (hash === "#/tokens") {
     const t = await (await fetch("tokens.json")).json();
     const all = Object.fromEntries(t.color.tokens.map(x => [x.name, x]));
@@ -179,7 +181,7 @@ $("#menu").addEventListener("click", () => { const o = $("#nav").classList.toggl
 
 // Search: filters the side nav and lists matches under the field. Arrow keys move, Enter opens, Escape clears.
 function searchIndex() {
-  const pages = [{ name: "Overview", group: "Page", href: "#/" }, { name: "Accessibility", group: "Page", href: "#/accessibility" }, { name: "Color tokens", group: "Page", href: "#/tokens" }];
+  const pages = [{ name: "Overview", group: "Page", href: "#/" }, { name: "Accessibility", group: "Page", href: "#/accessibility" }, { name: "Blazor", group: "Page", href: "#/blazor" }, { name: "Color tokens", group: "Page", href: "#/tokens" }];
   NAV.guidelines.forEach(i => pages.push({ name: i.name, group: "Foundations", sub: i.subtitle || "", href: "#/g/" + encodeURIComponent(i.page) }));
   NAV.components.forEach(i => pages.push({ name: i.name, group: i.group, sub: i.subtitle || "", href: "#/c/" + encodeURIComponent(i.name) }));
   return pages;

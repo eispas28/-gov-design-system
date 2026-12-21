@@ -176,3 +176,5 @@ Fonts: `tokens.css` loads each font from its file, by path.
 ## Accessibility
 
 Every component targets WCAG 2.2 AA. The rules (contrast, focus, labels, keyboard, target size) are in `accessibility.md`, and each component's README has an **Accessibility** section listing what it builds in (roles, `aria-*` attributes, keyboard support) and what you must provide (labels, `alt` text, `aria-label` on icon-only buttons).
+
+**Blazor.** The components are written in React; the tokens, CSS, previews and accessibility rules carry over. `blazor.md` explains how to set up the CSS, maps every component to its Blazor markup and attributes, shows an example `.razor` component and gives a prompt for building the rest.

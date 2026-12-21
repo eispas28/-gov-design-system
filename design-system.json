@@ -776,8 +776,8 @@
   "title": "ApostilleXpress Design System",
   "lastChange": {
     "by": "Elena",
-    "at": "2026-12-21T17:00:00Z",
+    "at": "2026-12-21T17:05:00Z",
     "via": "Claude (chat)",
-    "note": "Focus ring is now teal #2A9AA1 (ax-teal-400: 3.37:1 white, 3.01:1 #F2F2F2) for fields and all controls; buttons keep #087990. Pagination and button-style Tabs match ButtonGroup: #D5D7DA border, current/selected item #E9ECEF + bold #212529. Selected tab text is #212529."
+    "note": "Added blazor.md: how to use the tokens and CSS in Blazor, a mapping of every component to Blazor markup, ARIA attributes and keyboard behaviour, an example ButtonGroup.razor, and a prompt for building the other components. Linked from the README."
   }
 }
