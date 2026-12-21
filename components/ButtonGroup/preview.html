@@ -1,4 +1,4 @@
-<!-- @dsCard group="Buttons" height=240 subtitle="Pick one option that stays active · counts · sizes · full width" -->
+<!-- @dsCard group="Buttons" height=400 subtitle="Pick one option that stays active · counts · sizes · full width" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -23,11 +23,14 @@
     const [f, setF] = React.useState("all");
     return (
       <div className="col">
+        <div className="lbl">Status filter with counts (md)</div>
         <ButtonGroup label="Filter orders by status" value={st} onChange={setSt} items={[{value:"all",label:"All",badge:48},{value:"pending",label:"Pending",badge:12,badgeLabel:"12 orders"},{value:"issued",label:"Issued",badge:36,badgeLabel:"36 orders"},{value:"rejected",label:"Rejected",badge:2,badgeLabel:"2 orders"}]} />
+        <div className="lbl">Time period (md) · View with a disabled option (sm)</div>
         <div className="row">
           <ButtonGroup label="Period" value={per} onChange={setPer} items={[{value:"12m",label:"12 months"},{value:"30d",label:"30 days"},{value:"7d",label:"7 days"},{value:"24h",label:"24 hours"}]} />
           <ButtonGroup size="sm" label="View" value="list" items={[{value:"list",label:"List"},{value:"grid",label:"Grid"},{value:"map",label:"Map",disabled:true}]} />
         </div>
+        <div className="lbl">Full width</div>
         <ButtonGroup fullWidth label="Filter orders by status (full width)" value={f} onChange={setF} items={[{value:"all",label:"All"},{value:"pending",label:"Pending"},{value:"issued",label:"Issued"},{value:"rejected",label:"Rejected"}]} />
       </div>
     );
