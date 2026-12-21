@@ -486,8 +486,8 @@ try { (() => {
  * ButtonGroup — Buttons.fig "_Button group base" (Current × Icon False|Leading|Only|Dot × State).
  * Segments: min-height 40, 1px rgb(213,215,218) dividers, Roboto 14/20 semibold, gap 6 (dot: 8),
  * padding 8/16 (leading icon 8/16/8/14, icon-only 8/12). Current & hover: bg #FAFAFA, text #252B37.
- * Shell: radius 8, 1px --ax-border-input (#8D949B, 3.07:1 on white; Figma #D5D7DA is 1.4:1)
- * outer border and dividers, shadow-xs.
+ * Shell: radius 8, 1px #D5D7DA border and dividers (Figma), shadow-xs. The border is decorative (each segment has a
+ * text label), so it is exempt from 3:1. The selected segment gets a 2px #087990 bottom bar (5.06:1), like Tabs.
  */
 function ButtonGroup({
   items = [],
@@ -510,7 +510,7 @@ function ButtonGroup({
       borderRadius: "var(--ax-radius-md)",
       overflow: "hidden",
       isolation: "isolate",
-      border: "1px solid var(--ax-border-input)",
+      border: "1px solid #D5D7DA",
       boxShadow: "0px 1px 2px 0px rgba(10,13,18,0.05)",
       ...style
     }
@@ -618,7 +618,7 @@ function Segment({
       background: active || hover && !dis ? "rgb(250,250,250)" : "rgb(255,255,255)",
       color: dis ? "rgb(113,118,128)" : lit ? "rgb(37,43,55)" : "rgb(65,70,81)",
       border: "none",
-      borderLeft: first ? "none" : "1px solid var(--ax-border-input)",
+      borderLeft: first ? "none" : "1px solid #D5D7DA",
       fontFamily: "var(--ax-font-base)",
       fontSize: fs,
       lineHeight: lh,
@@ -630,7 +630,7 @@ function Segment({
       position: "relative",
       zIndex: focus ? 2 : active ? 1 : 0,
       // Inset ring: the shell clips with overflow hidden, so an outside ring would be cut off.
-      boxShadow: focus ? "inset 0 0 0 2px var(--ax-blue-400)" : "none",
+      boxShadow: [active && !dis ? "inset 0 -2px 0 0 var(--ax-cyan-700)" : null, focus ? "inset 0 0 0 2px var(--ax-blue-400)" : null].filter(Boolean).join(", ") || "none",
       transition: "background .12s ease, color .12s ease"
     }
   }, dot ? /*#__PURE__*/React.createElement("span", {
@@ -6565,8 +6565,9 @@ function Badge({
 /* Per-type button appearance for the three Current/State combinations. */
 /* Per-type tab appearance. Colors from the Figma "Horizontal tabs" set (node 2196:44701):
    inactive text #495057 (8.18:1), selected brand/underline text #064B50, underline bar #087990.
-   Accessibility addition: selected button-style tabs also get a 1px #8D949B outline (3.07:1) so the
-   selected state is not shown by a near-white fill alone (WCAG 1.4.1 / 1.4.11). */
+   Accessibility addition: the selected button-style tab also gets a 2px #087990 bar along its bottom edge
+   (5.06:1, the same teal as the underline type) so the selected state is not shown by a near-white fill
+   alone (WCAG 1.4.1 / 1.4.11). Lighter than a full outline; the Figma fills and shadows stay as they are. */
 const T = {
   text: "#495057",
   textActive: "#212529",
@@ -6575,8 +6576,7 @@ const T = {
   fill: "#F8F9FA",
   hover: "#F8F9FA",
   white: "#FEFEFE",
-  line: "#E9EAEB",
-  sel: "var(--ax-border-input)"
+  line: "#E9EAEB"
 };
 function buttonSkin(type, size, active, hover) {
   const s = SIZE[size];
@@ -6589,7 +6589,7 @@ function buttonSkin(type, size, active, hover) {
     color: T.text,
     boxShadow: "none"
   };
-  const selRing = `inset 0 0 0 1px ${T.sel}`;
+  const selRing = `inset 0 -2px 0 0 ${T.bar}`;
   switch (type) {
     case "underline":
       return {

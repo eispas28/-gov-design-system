@@ -26,6 +26,7 @@ ButtonGroup — segmented control of connected buttons (Buttons.fig "_Button gro
 **Built in**
 
 - `<button>` per item with `aria-pressed` for the selected one.
+- The selected segment has a 2px `#087990` bar along its bottom (5.06:1), so it isn't shown by the light fill alone. The `#D5D7DA` border and dividers are decorative; each segment has a text label.
 - Icon-only items take their `label` as `aria-label` (with the count when there is a badge).
 - Badge numbers are read with the label, e.g. "Pending 12". Use `badgeLabel` to say what the number means.
 

@@ -45,11 +45,12 @@ function Badge({ value, size, brand }) {
 /* Per-type button appearance for the three Current/State combinations. */
 /* Per-type tab appearance. Colors from the Figma "Horizontal tabs" set (node 2196:44701):
    inactive text #495057 (8.18:1), selected brand/underline text #064B50, underline bar #087990.
-   Accessibility addition: selected button-style tabs also get a 1px #8D949B outline (3.07:1) so the
-   selected state is not shown by a near-white fill alone (WCAG 1.4.1 / 1.4.11). */
+   Accessibility addition: the selected button-style tab also gets a 2px #087990 bar along its bottom edge
+   (5.06:1, the same teal as the underline type) so the selected state is not shown by a near-white fill
+   alone (WCAG 1.4.1 / 1.4.11). Lighter than a full outline; the Figma fills and shadows stay as they are. */
 const T = {
   text: "#495057", textActive: "#212529", brand: "#064B50", bar: "#087990",
-  fill: "#F8F9FA", hover: "#F8F9FA", white: "#FEFEFE", line: "#E9EAEB", sel: "var(--ax-border-input)",
+  fill: "#F8F9FA", hover: "#F8F9FA", white: "#FEFEFE", line: "#E9EAEB",
 };
 function buttonSkin(type, size, active, hover) {
   const s = SIZE[size];
@@ -57,7 +58,7 @@ function buttonSkin(type, size, active, hover) {
     height: s.h, padding: "var(--ax-space-2) var(--ax-space-3)", borderRadius: "var(--ax-radius-sm)", border: "none",
     background: "transparent", color: T.text, boxShadow: "none",
   };
-  const selRing = `inset 0 0 0 1px ${T.sel}`;
+  const selRing = `inset 0 -2px 0 0 ${T.bar}`;
   switch (type) {
     case "underline":
       return {

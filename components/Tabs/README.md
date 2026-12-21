@@ -16,7 +16,7 @@ Tabs — horizontal tab bar in the six Figma types (underline, button brand, but
 
 - `role="tablist"` / `role="tab"` with `aria-selected`; only the selected tab is in the Tab order.
 - Icon-only tabs take their label as `aria-label`; visible focus ring.
-- Selected tab is shown by more than color: underline bar `#087990` (5.06:1) or, for button styles, a 1px `#8D949B` outline (3.07:1). Text is `#495057` (8.18:1) and `#064B50` / `#212529` when selected.
+- Selected tab is shown by more than color: underline bar `#087990` (5.06:1) or, for button styles, a 2px `#087990` bar along the bottom of the selected tab (5.06:1). Text is `#495057` (8.18:1) and `#064B50` / `#212529` when selected.
 
 **You provide**
 
