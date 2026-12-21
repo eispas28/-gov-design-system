@@ -68,8 +68,8 @@
   {
    "name": "ButtonGroup",
    "group": "Buttons",
-   "subtitle": "Action buttons \u00b7 no selected state (use Tabs button-border to pick one option)",
-   "height": 180,
+   "subtitle": "Actions (no selected state) \u00b7 select mode with a grey, bold active item \u00b7 counts \u00b7 sizes",
+   "height": 360,
    "page": "site/components/ButtonGroup.html",
    "readme": "components/ButtonGroup/README.md"
   },
@@ -404,8 +404,8 @@
   {
    "name": "Tabs",
    "group": "Navigation",
-   "subtitle": "6 types (Figma Horizontal tabs) \u00b7 sm / md \u00b7 segmented control \u00b7 full width",
-   "height": 860,
+   "subtitle": "6 types (Figma Horizontal tabs) \u00b7 sm / md \u00b7 full width",
+   "height": 760,
    "page": "site/components/Tabs.html",
    "readme": "components/Tabs/README.md"
   },

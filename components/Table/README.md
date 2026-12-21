@@ -12,7 +12,7 @@ Table — data table for order and document lists, built from the Figma "Table" 
 | `headerActions` | node | Buttons on the right of the header, for example Import and Add. |
 | `menuItems` | `DropdownItem[]` | Adds the "⋮" options menu. |
 | `caption` | `string` | Accessible name when there is no string title. |
-| `toolbar` | node | Filter bar, for example Tabs `button-border` (view switcher), SearchBox and a Filters button. |
+| `toolbar` | node | Filter bar, for example ButtonGroup in select mode (order-status filter), SearchBox and a Filters button. |
 | `footer` | node | `TablePagination`, `Pagination` or `TableSelectionBar`. |
 | `size` | `"sm" \| "md"` | Minimum row height: `sm` is 52px (Order Overview); `md` is 72px (two-line lead cells). |
 | `dividers` | `"line" \| "alternating"` | Alternating fill #FDFDFD. |

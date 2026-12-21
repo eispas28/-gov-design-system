@@ -20,16 +20,20 @@ export interface ButtonGroupItem {
 }
 
 /**
- * ButtonGroup — a row of connected action buttons (like Primer's ButtonGroup). Not a selectable control:
- * there is no selected state. To pick one option, use Tabs type="button-border".
+ * ButtonGroup — connected buttons. Without `value`: action buttons (no selected state).
+ * With `value` + `onChange`: pick one option that stays active (grey fill, bold text), e.g. order-status filters.
  */
 export interface ButtonGroupProps {
   items: ButtonGroupItem[];
-  /** Called with the item's value (or label) on click. Kept for older code; prefer `item.onClick`. */
+  /** Turns on select mode: value (or label) of the active item. */
+  value?: string;
+  /** Select mode: called with the new value. Actions mode: called on click (prefer `item.onClick`). */
   onChange?: (value: string) => void;
   /** @default "md" (40px) */
   size?: "sm" | "md" | "lg";
-  /** role="toolbar": one Tab stop, ArrowLeft/ArrowRight/Home/End move between buttons. Give it a `label`. */
+  /** Select mode: stretch to the container width. */
+  fullWidth?: boolean;
+  /** Actions mode: role="toolbar" — one Tab stop, ArrowLeft/ArrowRight/Home/End move between buttons. Give it a `label`. */
   toolbar?: boolean;
   /** Accessible name for the group, e.g. "Order actions". */
   label?: string;

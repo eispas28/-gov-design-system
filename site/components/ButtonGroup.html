@@ -11,6 +11,7 @@
 <style>
   body { margin: 0; padding: 24px; background: var(--ax-surface-card); color: var(--ax-text-primary); font-family: var(--ax-font-base); font-size: 14px; }
   .row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .lbl { font-size: 12px; font-weight: 600; color: var(--ax-text-tertiary); text-transform: uppercase; letter-spacing: .04em; margin-top: 8px; }
   .col { display: flex; flex-direction: column; gap: 12px; }
 </style>
 </head>
@@ -21,6 +22,9 @@
   const { ButtonGroup } = window.ApostilleXpressDesignSystem_141fbe;
   const I = (n) => <i className={"bi bi-" + n} />;
   function Demo() {
+    const [st, setSt] = React.useState("pending");
+    const [per, setPer] = React.useState("w");
+    const [f, setF] = React.useState("all");
     return (
       <div className="col">
         <div className="row">
@@ -32,6 +36,12 @@
           <ButtonGroup toolbar label="Pages" items={[{label:"Back",icon:I("arrow-left"),iconOnly:true},{label:"Add",icon:I("plus"),iconOnly:true},{label:"Next",icon:I("arrow-right"),iconOnly:true}]} />
           <ButtonGroup size="lg" items={[{label:"Online",dot:true},{label:"Offline",dot:true,dotColor:"rgb(164,167,174)"}]} />
         </div>
+        <div className="lbl">Select mode · one option stays active</div>
+        <div className="row">
+          <ButtonGroup label="Filter orders by status" value={st} onChange={setSt} items={[{value:"all",label:"All",badge:48},{value:"pending",label:"Pending",badge:12,badgeLabel:"12 orders"},{value:"issued",label:"Issued",badge:36,badgeLabel:"36 orders"},{value:"rejected",label:"Rejected",badge:2,badgeLabel:"2 orders"}]} />
+          <ButtonGroup size="sm" label="Period" value={per} onChange={setPer} items={[{value:"d",label:"Day"},{value:"w",label:"Week"},{value:"m",label:"Month"},{value:"y",label:"Year",disabled:true}]} />
+        </div>
+        <ButtonGroup fullWidth label="Filter orders by status (full width)" value={f} onChange={setF} items={[{value:"all",label:"All"},{value:"pending",label:"Pending"},{value:"issued",label:"Issued"},{value:"rejected",label:"Rejected"}]} />
       </div>
     );
   }
