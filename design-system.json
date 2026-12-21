@@ -776,8 +776,8 @@
   "title": "ApostilleXpress Design System",
   "lastChange": {
     "by": "Elena",
-    "at": "2026-12-21T17:05:00Z",
+    "at": "2026-12-21T18:45:00Z",
     "via": "Claude (chat)",
-    "note": "Added blazor.md: how to use the tokens and CSS in Blazor, a mapping of every component to Blazor markup, ARIA attributes and keyboard behaviour, an example ButtonGroup.razor, and a prompt for building the other components. Linked from the README."
+    "note": "Breadcrumb rebuilt from Figma (1802:8995): text, text with line and button types; chevron or slash divider; home icon; collapse with a '…' button; Figma colors and #087990 focus ring; 24px targets."
   }
 }

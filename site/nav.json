@@ -52,8 +52,8 @@
   {
    "name": "Breadcrumb",
    "group": "Navigation",
-   "subtitle": "",
-   "height": 80,
+   "subtitle": "Text \u00b7 text with line \u00b7 button \u00b7 chevron / slash \u00b7 home icon \u00b7 collapsed",
+   "height": 420,
    "page": "site/components/Breadcrumb.html",
    "readme": "components/Breadcrumb/README.md"
   },
