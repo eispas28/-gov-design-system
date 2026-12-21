@@ -1,13 +1,12 @@
-<!-- @dsCard group="Navigation" height=420 subtitle="Text · text with line · button · chevron / slash · home icon · collapsed" -->
+<!-- @dsCard group="Navigation" height=170 subtitle="Home icon · chevron · collapsed trail" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8" />
 <style>
   body { margin: 0; padding: 24px; background: var(--ax-surface-card); color: var(--ax-text-primary); font-family: var(--ax-font-base); font-size: 14px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px 40px; }
+  .col { display: flex; flex-direction: column; gap: 20px; }
   .lbl { font-size: 12px; font-weight: 600; color: var(--ax-text-tertiary); text-transform: uppercase; letter-spacing: .04em; margin: 0 0 8px; }
-  .line { max-width: 480px; }
 </style>
 </head>
 <body>
@@ -19,15 +18,9 @@
   const short = [{ label: "Settings", href: "#" }, { label: "Orders", href: "#" }, { label: "Team" }];
   function Demo() {
     return (
-      <div className="grid">
-        <div><p className="lbl">Text · chevron</p><Breadcrumb home items={short} /></div>
-        <div><p className="lbl">Text · slash</p><Breadcrumb home divider="slash" items={short} /></div>
-        <div><p className="lbl">Text with line · chevron</p><Breadcrumb className="line" type="line" home items={short} /></div>
-        <div><p className="lbl">Text with line · slash</p><Breadcrumb className="line" type="line" divider="slash" home items={short} /></div>
-        <div><p className="lbl">Button · chevron</p><Breadcrumb type="button" home items={short} /></div>
-        <div><p className="lbl">Button · slash</p><Breadcrumb type="button" divider="slash" home items={short} /></div>
-        <div><p className="lbl">Collapsed (maxItems 3) · click … to expand</p><Breadcrumb home maxItems={3} items={items} /></div>
-        <div><p className="lbl">Without home icon</p><Breadcrumb items={items} /></div>
+      <div className="col">
+        <div><p className="lbl">Default</p><Breadcrumb home items={short} /></div>
+        <div><p className="lbl">Long trail, collapsed · click … to expand</p><Breadcrumb home maxItems={3} items={items} /></div>
       </div>
     );
   }

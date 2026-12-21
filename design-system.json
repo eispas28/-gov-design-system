@@ -776,8 +776,8 @@
   "title": "ApostilleXpress Design System",
   "lastChange": {
     "by": "Elena",
-    "at": "2026-12-21T18:45:00Z",
+    "at": "2026-12-21T19:15:00Z",
     "via": "Claude (chat)",
-    "note": "Breadcrumb rebuilt from Figma (1802:8995): text, text with line and button types; chevron or slash divider; home icon; collapse with a '…' button; Figma colors and #087990 focus ring; 24px targets."
+    "note": "Breadcrumb simplified to one style: text with chevron dividers, optional home icon and collapsed trail. Line, button and slash variants removed."
   }
 }

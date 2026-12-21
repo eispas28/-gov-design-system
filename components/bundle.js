@@ -6051,12 +6051,10 @@ Object.assign(__ds_scope, { FeaturedIcon });
 try { (() => {
 /**
  * Breadcrumb — page hierarchy, from Figma "Breadcrumbs" (Design System 2.0, node 1802:8995).
- * type: "text" | "line" (text between two #E9EAEB lines) | "button" (each item on a #E9ECEF chip)
- * divider: "chevron" (16px) | "slash" (20px), both #A4A7AE and aria-hidden (decorative).
- * Items: Roboto 14 semibold #495057 (8.18:1); hover #343A40 + underline; current page #064B50
- * (text / line) or #343A40 (button). Optional home icon (#6C757D 4.69:1, teal #087990 when current).
- * Button chips: #E9ECEF, hover #F3F3F3, padding 4/8, radius 6. Focus: 2px white + 2px #087990 ring.
- * Gaps: text 8px (6px on mobile), button 4px (2px on mobile).
+ * Text with a 16px chevron divider (#A4A7AE, aria-hidden, decorative).
+ * Items: Roboto 14 semibold #495057 (8.18:1); hover #343A40 + underline; current page #064B50 (9.86:1).
+ * Optional home icon (#6C757D 4.69:1, teal #087990 when current). Focus: 2px white + 2px #087990 ring.
+ * Gap 8px (6px on mobile).
  * `maxItems` collapses the middle into a "…" button that expands the trail.
  * Every link has at least a 24px-tall target (WCAG 2.5.8).
  */
@@ -6093,40 +6091,20 @@ const ICON = {
     strokeWidth: "1.333",
     strokeLinecap: "round",
     strokeLinejoin: "round"
-  })),
-  slash: /*#__PURE__*/React.createElement("svg", {
-    width: "20",
-    height: "20",
-    viewBox: "0 0 20 20",
-    fill: "none",
-    "aria-hidden": "true",
-    style: {
-      display: "block"
-    }
-  }, /*#__PURE__*/React.createElement("path", {
-    d: "M5.833 18.333L14.167 1.667",
-    stroke: "#A4A7AE",
-    strokeWidth: "1.667",
-    strokeLinecap: "round",
-    strokeLinejoin: "round"
   }))
 };
 function Breadcrumb({
   items = [],
-  type = "text",
-  divider = "chevron",
   home = false,
   homeHref = "/",
   homeLabel = "Home",
   maxItems,
-  separator,
   label = "Breadcrumb",
   className = "",
   style = {}
 }) {
   const [expanded, setExpanded] = React.useState(false);
-  const isButton = type === "button";
-  const sep = separator || ICON[divider] || ICON.chevron;
+  const sep = ICON.chevron;
 
   // Build the trail: optional home, then items; collapse the middle when asked.
   let trail = items.map((it, i) => ({
@@ -6153,14 +6131,9 @@ function Breadcrumb({
   }
   return /*#__PURE__*/React.createElement("nav", {
     "aria-label": label,
-    className: `ax-breadcrumb ax-breadcrumb--${type} ${className}`,
+    className: `ax-breadcrumb ${className}`,
     style: {
       fontFamily: "var(--ax-font-base)",
-      ...(type === "line" ? {
-        borderTop: "1px solid #E9EAEB",
-        borderBottom: "1px solid #E9EAEB",
-        padding: "8px 0"
-      } : null),
       ...style
     }
   }, /*#__PURE__*/React.createElement("ol", {
@@ -6171,7 +6144,7 @@ function Breadcrumb({
       flexWrap: "wrap",
       listStyle: "none",
       margin: 0,
-      padding: type === "line" ? "0 0 0 8px" : 0
+      padding: 0
     }
   }, trail.map((it, i) => /*#__PURE__*/React.createElement("li", {
     key: it.key,
@@ -6190,19 +6163,16 @@ function Breadcrumb({
     type: "button",
     className: "ax-breadcrumb-item",
     "aria-label": `Show ${it.hidden} more breadcrumb${it.hidden === 1 ? "" : "s"}`,
-    onClick: () => setExpanded(true),
-    "data-button": isButton || undefined
+    onClick: () => setExpanded(true)
   }, "\u2026") : it.current ? /*#__PURE__*/React.createElement("span", {
     className: "ax-breadcrumb-item ax-breadcrumb-item--current",
-    "aria-current": "page",
-    "data-button": isButton || undefined
+    "aria-current": "page"
   }, it.home ? /*#__PURE__*/React.createElement(React.Fragment, null, ICON.home, /*#__PURE__*/React.createElement("span", {
     className: "ax-breadcrumb-sr"
   }, it.label)) : it.label) : /*#__PURE__*/React.createElement("a", {
     className: "ax-breadcrumb-item",
     href: it.href || "#",
     onClick: it.onClick,
-    "data-button": isButton || undefined,
     "aria-label": it.home ? it.label : undefined
   }, it.home ? ICON.home : it.label)))));
 }
