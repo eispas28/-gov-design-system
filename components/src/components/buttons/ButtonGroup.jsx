@@ -102,7 +102,7 @@ function Segment({ item, index, first, h, fs, lh, lg, tabIndex, onFocusIndex, on
         whiteSpace: "nowrap", cursor: dis ? "not-allowed" : "pointer", appearance: "none", outline: "none",
         position: "relative", zIndex: focus ? 2 : 0,
         // Inset ring: the shell clips with overflow hidden, so an outside ring would be cut off.
-        boxShadow: focus ? "inset 0 0 0 2px var(--ax-blue-400)" : "none",
+        boxShadow: focus ? "inset 0 0 0 2px var(--ax-focus-control)" : "none",
         transition: "background .12s ease, color .12s ease",
       }}>
       {dot ? (
@@ -189,7 +189,7 @@ function SelectSegment({ item, first, active, h, fs, lh, lg, fullWidth, btnRef, 
         fontFamily: "var(--ax-font-base)", fontSize: fs, lineHeight: lh, fontWeight: active ? 700 : 600,
         whiteSpace: "nowrap", cursor: dis ? "not-allowed" : "pointer", appearance: "none", outline: "none",
         zIndex: focus ? 2 : 0,
-        boxShadow: focus ? "inset 0 0 0 2px var(--ax-blue-400)" : "none",
+        boxShadow: focus ? "inset 0 0 0 2px var(--ax-focus-control)" : "none",
         transition: "background .12s ease, color .12s ease",
       }}>
       {item.icon ? <span aria-hidden="true" style={{ display: "inline-flex", width: "1.25rem", height: "1.25rem", alignItems: "center", justifyContent: "center", fontSize: "var(--ax-text-lg)", lineHeight: 1 }}>{item.icon}</span> : null}

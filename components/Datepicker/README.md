@@ -18,7 +18,7 @@ Datepicker — calendar input. Controlled via value (Date|null) + onChange.
 **Built in**
 
 - The trigger is a `<button>` with `aria-haspopup="dialog"` and `aria-expanded`.
-- Focus state: on keyboard focus and while the calendar is open, the trigger gets the field focus look, a `#3D8BFD` border with the 2px white gap and 2px `#3D8BFD` ring. Month buttons and days show the same blue ring on keyboard focus.
+- Focus state: on keyboard focus and while the calendar is open, the trigger gets the field focus look, a `#2A9AA1` teal border with the 2px white gap and 2px `#2A9AA1` ring. Month buttons and days show the same teal ring on keyboard focus.
 - The selected day has `aria-pressed="true"`.
 - Month navigation buttons are named "Previous month" and "Next month".
 

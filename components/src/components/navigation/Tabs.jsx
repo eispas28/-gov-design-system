@@ -44,10 +44,9 @@ function Badge({ value, size, brand }) {
 
 /* Per-type button appearance for the three Current/State combinations. */
 /* Per-type tab appearance. Colors from the Figma "Horizontal tabs" set (node 2196:44701):
-   inactive text #495057 (8.18:1), selected brand/underline text #064B50, underline bar #087990.
-   Accessibility addition: the selected button-style tab also gets a 2px #087990 bar along its bottom edge
-   (5.06:1, the same teal as the underline type) so the selected state is not shown by a near-white fill
-   alone (WCAG 1.4.1 / 1.4.11). Lighter than a full outline; the Figma fills and shadows stay as they are. */
+   inactive text #495057 (8.18:1), selected text #212529, underline bar #087990.
+   Selected button-style tabs match ButtonGroup: #E9ECEF fill + bold (700) text, so the selected state is not
+   shown by colour alone (WCAG 1.4.1). The underline type keeps its 2px #087990 bar and also turns bold. */
 const T = {
   text: "#495057", textActive: "#212529", brand: "#064B50", bar: "#087990",
   fill: "#F8F9FA", hover: "#F8F9FA", white: "#FEFEFE", line: "#E9EAEB",
@@ -58,40 +57,35 @@ function buttonSkin(type, size, active, hover) {
     height: s.h, padding: "var(--ax-space-2) var(--ax-space-3)", borderRadius: "var(--ax-radius-sm)", border: "none",
     background: "transparent", color: T.text, boxShadow: "none",
   };
-  const selRing = `inset 0 -2px 0 0 ${T.bar}`;
+  const selFill = "var(--ax-gray-200)";
   switch (type) {
     case "underline":
       return {
         height: s.underlineH, padding: "0 var(--ax-space-1) var(--ax-space-3)", borderRadius: 0, border: "none",
         background: "transparent", boxShadow: "none", alignItems: "center",
         borderBottom: `2px solid ${active ? T.bar : "transparent"}`,
-        color: active ? T.brand : hover ? T.textActive : T.text,
+        color: active || hover ? T.textActive : T.text,
       };
     case "button-brand":
       return { ...base,
-        background: active || hover ? T.fill : "transparent",
-        boxShadow: active ? selRing : "none",
-        color: active ? T.brand : hover ? T.textActive : T.text };
+        background: active ? selFill : hover ? T.fill : "transparent",
+        color: active || hover ? T.textActive : T.text };
     case "button-gray":
       return { ...base,
-        background: active || hover ? T.fill : "transparent",
-        boxShadow: active ? selRing : "none",
+        background: active ? selFill : hover ? T.fill : "transparent",
         color: active || hover ? T.textActive : T.text };
     case "button-white":
       return { ...base,
-        background: active ? T.white : hover ? T.hover : "transparent",
-        boxShadow: active ? `${selRing}, 0px 1px 3px 0px rgba(10,13,18,0.1), 0px 1px 2px -1px rgba(10,13,18,0.1)` : "none",
+        background: active ? selFill : hover ? T.hover : "transparent",
         color: active || hover ? T.textActive : T.text };
     case "button-minimal":
       return { ...base, borderRadius: "var(--ax-radius-md)",
-        background: active || hover ? T.fill : "transparent",
-        boxShadow: active ? `${selRing}, 0px 1px 2px 0px rgba(10,13,18,0.05)` : "none",
+        background: active ? selFill : hover ? T.fill : "transparent",
         color: active || hover ? T.textActive : T.text };
     case "button-border":
     default:
       return { ...base,
-        background: active ? T.white : hover ? T.hover : "transparent",
-        boxShadow: active ? `${selRing}, 0px 1px 3px 0px rgba(10,13,18,0.1), 0px 1px 2px -1px rgba(10,13,18,0.1)` : "none",
+        background: active ? selFill : hover ? T.hover : "transparent",
         color: active || hover ? T.textActive : T.text };
   }
 }
@@ -124,7 +118,7 @@ function Tab({ item, type, size, active, fullWidth, onSelect }) {
         justifyContent: "center", boxSizing: "border-box", flexShrink: 0,
         flex: fullWidth ? "1 1 0" : "0 0 auto", minWidth: 0, cursor: "pointer",
         fontFamily: "var(--ax-font-base)", fontSize: s.font, lineHeight: s.line,
-        fontWeight: "var(--ax-fw-semibold)", whiteSpace: "nowrap", appearance: "none",
+        fontWeight: active ? 700 : "var(--ax-fw-semibold)", whiteSpace: "nowrap", appearance: "none",
         outline: "none", transition: "background .12s ease, color .12s ease, box-shadow .12s ease, border-color .12s ease",
         ...skin,
       }}>

@@ -21,6 +21,8 @@ const LABELS = { first: "First page", prev: "Previous page", next: "Next page", 
 /**
  * Pagination — joined page group with first/prev/next/last, ellipsis, an optional
  * "Total N items" count and an optional "Items per page" select.
+ * Looks like ButtonGroup: 40px cells, 1px #D5D7DA border and dividers (decorative), radius 8, 14/20 semibold
+ * #414651. Current page: #E9ECEF fill + bold #212529 text + aria-current="page", so it is not colour-only.
  */
 export function Pagination({
   page = 1, total, onChange, totalItems, pageSize = 10, pageSizeOptions = [10, 20, 50, 100],
@@ -33,14 +35,14 @@ export function Pagination({
   const withTotal = showTotal != null ? showTotal : totalItems != null;
   const withSize = showPageSize != null ? showPageSize : !!onPageSizeChange;
   const cell = { display: "inline-flex", alignItems: "center", justifyContent: "center", boxSizing: "border-box",
-    height: "2.375rem", padding: "0 0.75rem", margin: 0, marginLeft: "-1px", border: "1px solid var(--ax-border-strong)",
-    background: "var(--ax-surface-card)", fontFamily: "var(--ax-font-base)", fontSize: "var(--ax-text-md)", lineHeight: 1.5,
-    fontWeight: "var(--ax-fw-regular)", color: "var(--ax-text-tertiary)" };
+    height: "2.5rem", padding: "0 0.875rem", margin: 0, marginLeft: "-1px", border: "1px solid #D5D7DA",
+    background: "var(--ax-surface-card)", fontFamily: "var(--ax-font-base)", fontSize: "var(--ax-text-sm)", lineHeight: "1.25rem",
+    fontWeight: 600, color: "#414651" };
   const arrow = (dir, disabled, target) => (
     <button key={dir} type="button" className="ax-page-item ax-page-item--icon" onClick={() => go(target)} disabled={disabled}
       aria-label={LABELS[dir]}
-      style={{ ...cell, width: "2.4375rem", padding: 0, color: disabled ? "var(--ax-gray-400)" : "var(--ax-text-primary)", cursor: disabled ? "not-allowed" : "pointer" }}>
-      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{PATHS[dir]}</svg>
+      style={{ ...cell, width: "2.5rem", padding: 0, color: disabled ? "var(--ax-gray-400)" : "#414651", cursor: disabled ? "not-allowed" : "pointer" }}>
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{PATHS[dir]}</svg>
     </button>
   );
   const atStart = page <= 1, atEnd = page >= pages;
@@ -48,7 +50,7 @@ export function Pagination({
     <nav aria-label="Pagination" className={`ax-pagination ${className}`}
       style={{ display: "flex", alignItems: "center", gap: "0.75rem", fontFamily: "var(--ax-font-base)", fontSize: "var(--ax-text-md)", color: "var(--ax-text-primary)", ...style }}>
       {withTotal ? <span className="ax-pagination-total" style={{ whiteSpace: "nowrap" }}>Total {totalItems != null ? totalItems : pages} items</span> : null}
-      <div className="ax-page-group" style={{ display: "inline-flex", alignItems: "stretch", paddingLeft: "1px" }}>
+      <div className="ax-page-group" style={{ display: "inline-flex", alignItems: "stretch", paddingLeft: "1px", borderRadius: "var(--ax-radius-md)", boxShadow: "0px 1px 2px 0px rgba(10,13,18,0.05)" }}>
         {showFirstLast ? arrow("first", atStart, 1) : null}
         {arrow("prev", atStart, page - 1)}
         {items.map((it, i) => it === "…" ? (
@@ -58,9 +60,10 @@ export function Pagination({
         ) : (
           <button key={it} type="button" onClick={() => go(it)} aria-current={it === page ? "page" : undefined}
             className={`ax-page-item ax-page-num ${it === page ? "ax-page-num--active" : ""}`}
-            style={{ ...cell, minWidth: "2.1875rem", cursor: "pointer",
+            style={{ ...cell, minWidth: "2.5rem", cursor: "pointer",
               background: it === page ? "var(--ax-gray-200)" : "var(--ax-surface-card)",
-              color: it === page ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)" }}>{it}</button>
+              fontWeight: it === page ? 700 : 600,
+              color: it === page ? "#212529" : "#414651" }}>{it}</button>
         ))}
         {arrow("next", atEnd, page + 1)}
         {showFirstLast ? arrow("last", atEnd, pages) : null}
@@ -71,8 +74,8 @@ export function Pagination({
           <span style={{ position: "relative", display: "inline-flex" }}>
             <select value={pageSize} onChange={(e) => onPageSizeChange && onPageSizeChange(Number(e.target.value))}
               className="ax-page-size"
-              style={{ appearance: "none", WebkitAppearance: "none", boxSizing: "border-box", height: "2.375rem",
-                padding: "0 1.875rem 0 1rem", border: "1px solid var(--ax-border-input)", borderRadius: "var(--ax-radius-sm)",
+              style={{ appearance: "none", WebkitAppearance: "none", boxSizing: "border-box", height: "2.5rem",
+                padding: "0 1.875rem 0 1rem", border: "1px solid var(--ax-border-input)", borderRadius: "var(--ax-radius-md)",
                 background: "var(--ax-surface-card)", fontFamily: "var(--ax-font-base)", fontSize: "var(--ax-text-md)",
                 color: "var(--ax-text-tertiary)", cursor: "pointer" }}>
               {pageSizeOptions.map((n) => <option key={n} value={n}>{n}</option>)}

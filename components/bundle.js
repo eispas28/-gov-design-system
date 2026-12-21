@@ -672,7 +672,7 @@ function Segment({
       position: "relative",
       zIndex: focus ? 2 : 0,
       // Inset ring: the shell clips with overflow hidden, so an outside ring would be cut off.
-      boxShadow: focus ? "inset 0 0 0 2px var(--ax-blue-400)" : "none",
+      boxShadow: focus ? "inset 0 0 0 2px var(--ax-focus-control)" : "none",
       transition: "background .12s ease, color .12s ease"
     }
   }, dot ? /*#__PURE__*/React.createElement("span", {
@@ -851,7 +851,7 @@ function SelectSegment({
       appearance: "none",
       outline: "none",
       zIndex: focus ? 2 : 0,
-      boxShadow: focus ? "inset 0 0 0 2px var(--ax-blue-400)" : "none",
+      boxShadow: focus ? "inset 0 0 0 2px var(--ax-focus-control)" : "none",
       transition: "background .12s ease, color .12s ease"
     }
   }, item.icon ? /*#__PURE__*/React.createElement("span", {
@@ -4701,7 +4701,7 @@ function StepButton({
       cursor: disabled ? "not-allowed" : "pointer",
       appearance: "none",
       outline: "none",
-      boxShadow: focus ? "inset 0 0 0 2px var(--ax-blue-400)" : "none"
+      boxShadow: focus ? "inset 0 0 0 2px var(--ax-focus-control)" : "none"
     }
   }, children);
 }
@@ -5725,7 +5725,7 @@ try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 /**
  * Select — styled native select with a 1.25rem chevron (Design system.fig "Select").
- * md: 2.75rem tall, 10/14 padding, 1rem text. sm: 2.5rem, 0.875rem text. Focus: --ax-focus-control border + --ax-focus-ring-control (2px white gap + 2px #3D8BFD).
+ * md: 2.75rem tall, 10/14 padding, 1rem text. sm: 2.5rem, 0.875rem text. Focus: --ax-focus-control border + --ax-focus-ring-control (2px white gap + 2px #2A9AA1 teal).
  */
 function Select({
   size = "md",
@@ -6234,6 +6234,8 @@ const LABELS = {
 /**
  * Pagination — joined page group with first/prev/next/last, ellipsis, an optional
  * "Total N items" count and an optional "Items per page" select.
+ * Looks like ButtonGroup: 40px cells, 1px #D5D7DA border and dividers (decorative), radius 8, 14/20 semibold
+ * #414651. Current page: #E9ECEF fill + bold #212529 text + aria-current="page", so it is not colour-only.
  */
 function Pagination({
   page = 1,
@@ -6262,17 +6264,17 @@ function Pagination({
     alignItems: "center",
     justifyContent: "center",
     boxSizing: "border-box",
-    height: "2.375rem",
-    padding: "0 0.75rem",
+    height: "2.5rem",
+    padding: "0 0.875rem",
     margin: 0,
     marginLeft: "-1px",
-    border: "1px solid var(--ax-border-strong)",
+    border: "1px solid #D5D7DA",
     background: "var(--ax-surface-card)",
     fontFamily: "var(--ax-font-base)",
-    fontSize: "var(--ax-text-md)",
-    lineHeight: 1.5,
-    fontWeight: "var(--ax-fw-regular)",
-    color: "var(--ax-text-tertiary)"
+    fontSize: "var(--ax-text-sm)",
+    lineHeight: "1.25rem",
+    fontWeight: 600,
+    color: "#414651"
   };
   const arrow = (dir, disabled, target) => /*#__PURE__*/React.createElement("button", {
     key: dir,
@@ -6283,9 +6285,9 @@ function Pagination({
     "aria-label": LABELS[dir],
     style: {
       ...cell,
-      width: "2.4375rem",
+      width: "2.5rem",
       padding: 0,
-      color: disabled ? "var(--ax-gray-400)" : "var(--ax-text-primary)",
+      color: disabled ? "var(--ax-gray-400)" : "#414651",
       cursor: disabled ? "not-allowed" : "pointer"
     }
   }, /*#__PURE__*/React.createElement("svg", {
@@ -6294,7 +6296,7 @@ function Pagination({
     viewBox: "0 0 16 16",
     fill: "none",
     stroke: "currentColor",
-    strokeWidth: "1.1",
+    strokeWidth: "1.5",
     strokeLinecap: "round",
     strokeLinejoin: "round",
     "aria-hidden": "true"
@@ -6323,7 +6325,9 @@ function Pagination({
     style: {
       display: "inline-flex",
       alignItems: "stretch",
-      paddingLeft: "1px"
+      paddingLeft: "1px",
+      borderRadius: "var(--ax-radius-md)",
+      boxShadow: "0px 1px 2px 0px rgba(10,13,18,0.05)"
     }
   }, showFirstLast ? arrow("first", atStart, 1) : null, arrow("prev", atStart, page - 1), items.map((it, i) => it === "…" ? /*#__PURE__*/React.createElement("span", {
     key: `e${i}`,
@@ -6355,10 +6359,11 @@ function Pagination({
     className: `ax-page-item ax-page-num ${it === page ? "ax-page-num--active" : ""}`,
     style: {
       ...cell,
-      minWidth: "2.1875rem",
+      minWidth: "2.5rem",
       cursor: "pointer",
       background: it === page ? "var(--ax-gray-200)" : "var(--ax-surface-card)",
-      color: it === page ? "var(--ax-text-primary)" : "var(--ax-text-tertiary)"
+      fontWeight: it === page ? 700 : 600,
+      color: it === page ? "#212529" : "#414651"
     }
   }, it)), arrow("next", atEnd, page + 1), showFirstLast ? arrow("last", atEnd, pages) : null), withSize ? /*#__PURE__*/React.createElement("label", {
     className: "ax-pagination-size",
@@ -6382,10 +6387,10 @@ function Pagination({
       appearance: "none",
       WebkitAppearance: "none",
       boxSizing: "border-box",
-      height: "2.375rem",
+      height: "2.5rem",
       padding: "0 1.875rem 0 1rem",
       border: "1px solid var(--ax-border-input)",
-      borderRadius: "var(--ax-radius-sm)",
+      borderRadius: "var(--ax-radius-md)",
       background: "var(--ax-surface-card)",
       fontFamily: "var(--ax-font-base)",
       fontSize: "var(--ax-text-md)",
@@ -6994,10 +6999,9 @@ function Badge({
 
 /* Per-type button appearance for the three Current/State combinations. */
 /* Per-type tab appearance. Colors from the Figma "Horizontal tabs" set (node 2196:44701):
-   inactive text #495057 (8.18:1), selected brand/underline text #064B50, underline bar #087990.
-   Accessibility addition: the selected button-style tab also gets a 2px #087990 bar along its bottom edge
-   (5.06:1, the same teal as the underline type) so the selected state is not shown by a near-white fill
-   alone (WCAG 1.4.1 / 1.4.11). Lighter than a full outline; the Figma fills and shadows stay as they are. */
+   inactive text #495057 (8.18:1), selected text #212529, underline bar #087990.
+   Selected button-style tabs match ButtonGroup: #E9ECEF fill + bold (700) text, so the selected state is not
+   shown by colour alone (WCAG 1.4.1). The underline type keeps its 2px #087990 bar and also turns bold. */
 const T = {
   text: "#495057",
   textActive: "#212529",
@@ -7019,7 +7023,7 @@ function buttonSkin(type, size, active, hover) {
     color: T.text,
     boxShadow: "none"
   };
-  const selRing = `inset 0 -2px 0 0 ${T.bar}`;
+  const selFill = "var(--ax-gray-200)";
   switch (type) {
     case "underline":
       return {
@@ -7031,43 +7035,38 @@ function buttonSkin(type, size, active, hover) {
         boxShadow: "none",
         alignItems: "center",
         borderBottom: `2px solid ${active ? T.bar : "transparent"}`,
-        color: active ? T.brand : hover ? T.textActive : T.text
+        color: active || hover ? T.textActive : T.text
       };
     case "button-brand":
       return {
         ...base,
-        background: active || hover ? T.fill : "transparent",
-        boxShadow: active ? selRing : "none",
-        color: active ? T.brand : hover ? T.textActive : T.text
+        background: active ? selFill : hover ? T.fill : "transparent",
+        color: active || hover ? T.textActive : T.text
       };
     case "button-gray":
       return {
         ...base,
-        background: active || hover ? T.fill : "transparent",
-        boxShadow: active ? selRing : "none",
+        background: active ? selFill : hover ? T.fill : "transparent",
         color: active || hover ? T.textActive : T.text
       };
     case "button-white":
       return {
         ...base,
-        background: active ? T.white : hover ? T.hover : "transparent",
-        boxShadow: active ? `${selRing}, 0px 1px 3px 0px rgba(10,13,18,0.1), 0px 1px 2px -1px rgba(10,13,18,0.1)` : "none",
+        background: active ? selFill : hover ? T.hover : "transparent",
         color: active || hover ? T.textActive : T.text
       };
     case "button-minimal":
       return {
         ...base,
         borderRadius: "var(--ax-radius-md)",
-        background: active || hover ? T.fill : "transparent",
-        boxShadow: active ? `${selRing}, 0px 1px 2px 0px rgba(10,13,18,0.05)` : "none",
+        background: active ? selFill : hover ? T.fill : "transparent",
         color: active || hover ? T.textActive : T.text
       };
     case "button-border":
     default:
       return {
         ...base,
-        background: active ? T.white : hover ? T.hover : "transparent",
-        boxShadow: active ? `${selRing}, 0px 1px 3px 0px rgba(10,13,18,0.1), 0px 1px 2px -1px rgba(10,13,18,0.1)` : "none",
+        background: active ? selFill : hover ? T.hover : "transparent",
         color: active || hover ? T.textActive : T.text
       };
   }
@@ -7128,7 +7127,7 @@ function Tab({
       fontFamily: "var(--ax-font-base)",
       fontSize: s.font,
       lineHeight: s.line,
-      fontWeight: "var(--ax-fw-semibold)",
+      fontWeight: active ? 700 : "var(--ax-fw-semibold)",
       whiteSpace: "nowrap",
       appearance: "none",
       outline: "none",

@@ -83,7 +83,7 @@ For other cell types, use the design system component in `render`:
 - Selection checkboxes are labelled "Select all rows" and "Select {row}". Selected rows have `aria-selected`. Rows that can't be selected link their reason with `aria-describedby`.
 - Loading uses `role="status"` and sets `aria-busy` on the table. Errors use `role="alert"`.
 - The selection count is announced (`aria-live="polite"`). The pagination footer is a `<nav>` named "Table pagination".
-- Focus rings are #3D8BFD, the same as the other controls.
+- Focus rings are teal #2A9AA1, the same as the other controls.
 
 **You provide**
 

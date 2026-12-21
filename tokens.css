@@ -184,9 +184,9 @@
   --ax-fill-warning: var(--ax-warning-50);
   --ax-fill-danger: var(--ax-danger-50);
   --ax-fill-info: var(--ax-info-50);
-  --ax-focus-control: var(--ax-blue-400);
-  --ax-focus-ring: 0 0 0 2px #ffffff, 0 0 0 4px #3d8bfd;
-  --ax-focus-ring-control: 0 0 0 2px #ffffff, 0 0 0 4px #3d8bfd;
+  --ax-focus-control: var(--ax-teal-400);
+  --ax-focus-ring: 0 0 0 2px #ffffff, 0 0 0 4px #2a9aa1;
+  --ax-focus-ring-control: 0 0 0 2px #ffffff, 0 0 0 4px #2a9aa1;
   --ax-shadow-xs: 0 1px 2px rgba(10, 13, 18, 0.05);
   --ax-shadow-sm: 0 1px 3px rgba(10, 13, 18, 0.1), 0 1px 2px rgba(10, 13, 18, 0.06);
   --ax-shadow-md: 0 4px 8px -2px rgba(10, 13, 18, 0.1), 0 2px 4px -2px rgba(10, 13, 18, 0.06);

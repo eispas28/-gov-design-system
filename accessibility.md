@@ -30,7 +30,7 @@ Automated checks don't catch everything. Test new screens with a keyboard and a 
 ## Focus
 
 - Show focus only for keyboard users (`:focus-visible`).
-- **Fields and other controls:** 2px white gap + 2px `#3D8BFD` ring (`--ax-focus-ring`): 3.33:1 on white, 3.16:1 on #F8F9FA. Keep focusable controls on white or #F8F9FA (on #F2F2F2 it is 2.97:1).
+- **Fields and other controls:** 2px white gap + 2px `#2A9AA1` teal ring (`--ax-focus-ring`, ax-teal-400): 3.37:1 on white, 3.20:1 on #F8F9FA, 3.01:1 on #F2F2F2. Buttons use the darker teal `#087990`.
 - **Primary, secondary, tertiary and link buttons, and utility buttons:** 2px white gap + 2px `#087990` ring: 5.06:1 on white.
 - **Invalid fields:** the same ring in `#D92D20` (`--ax-ring-error`).
 - Never remove an outline without replacing it.

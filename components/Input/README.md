@@ -18,7 +18,7 @@ Sizes `sm | md | lg`. Pass `invalid` for error styling (pair with FormField `err
 **Built in**
 
 - Native `<input>` / `<textarea>`; `invalid` sets `aria-invalid`.
-- Border `#8D949B` (3.07:1), placeholder `#6C757D` (4.69:1), blue focus ring (3.33:1).
+- Border `#8D949B` (3.07:1), placeholder `#6C757D` (4.69:1), teal focus ring `#2A9AA1` (3.37:1).
 
 **You provide**
 

@@ -2,7 +2,7 @@ import React from "react";
 
 /**
  * Select — styled native select with a 1.25rem chevron (Design system.fig "Select").
- * md: 2.75rem tall, 10/14 padding, 1rem text. sm: 2.5rem, 0.875rem text. Focus: --ax-focus-control border + --ax-focus-ring-control (2px white gap + 2px #3D8BFD).
+ * md: 2.75rem tall, 10/14 padding, 1rem text. sm: 2.5rem, 0.875rem text. Focus: --ax-focus-control border + --ax-focus-ring-control (2px white gap + 2px #2A9AA1 teal).
  */
 export function Select({ size = "md", invalid = false, disabled = false, children, className = "", style = {}, ...props }) {
   const sm = size === "sm";

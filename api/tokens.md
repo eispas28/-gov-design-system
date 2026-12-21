@@ -151,7 +151,7 @@ color: #0d5257;
 | `--ax-midnight-blue` | #09101d |  |
 | `--ax-white` | #ffffff |  |
 | `--ax-black` | #000000 |  |
-| `--ax-focus-control` | {ax-blue-400} | Field border on focus. Same color as the focus ring. |
+| `--ax-focus-control` | {ax-teal-400} | Field border on focus. Same color as the focus ring. |
 
 | ramp | step and value (default) |
 | --- | --- |
@@ -318,7 +318,7 @@ padding: var(--ax-display-1);
 ### Use
 
 ```css
-/* any surface: a token’s value from the table below (--ax-focus-ring: 0 0 0 2px #ffffff, 0 0 0 4px #3d8bfd) */
+/* any surface: a token’s value from the table below (--ax-focus-ring: 0 0 0 2px #ffffff, 0 0 0 4px #2a9aa1) */
 /* a page that links or inlines tokens.css: prefer var(--ax-focus-ring), so that a change to tokens.css reaches the page */
 ```
 
@@ -326,8 +326,8 @@ padding: var(--ax-display-1);
 
 | token | value | usage |
 | --- | --- | --- |
-| `--ax-focus-ring` | 0 0 0 2px #ffffff, 0 0 0 4px #3d8bfd | Focus indicator for every control (WCAG 3:1). |
-| `--ax-focus-ring-control` | 0 0 0 2px #ffffff, 0 0 0 4px #3d8bfd | Focus indicator for fields and other controls. |
+| `--ax-focus-ring` | 0 0 0 2px #ffffff, 0 0 0 4px #2a9aa1 | Focus indicator for every control (WCAG 3:1). |
+| `--ax-focus-ring-control` | 0 0 0 2px #ffffff, 0 0 0 4px #2a9aa1 | Focus indicator for fields and other controls. |
 | `--ax-shadow-xs` | 0 1px 2px rgba(10, 13, 18, 0.05) |  |
 | `--ax-shadow-sm` | 0 1px 3px rgba(10, 13, 18, 0.1), 0 1px 2px rgba(10, 13, 18, 0.06) |  |
 | `--ax-shadow-md` | 0 4px 8px -2px rgba(10, 13, 18, 0.1), 0 2px 4px -2px rgba(10, 13, 18, 0.06) |  |

@@ -30,7 +30,7 @@ function StepButton({ label, disabled, onClick, children, h, side }) {
         background: disabled ? "var(--ax-gray-100)" : hover ? "#F8F9FA" : "#FFFFFF",
         color: disabled ? "#ADB5BD" : hover ? "#212529" : "#495057",
         cursor: disabled ? "not-allowed" : "pointer", appearance: "none", outline: "none",
-        boxShadow: focus ? "inset 0 0 0 2px var(--ax-blue-400)" : "none",
+        boxShadow: focus ? "inset 0 0 0 2px var(--ax-focus-control)" : "none",
       }}>{children}</button>
   );
 }
