@@ -23,6 +23,10 @@
   nav a:focus-visible, header button:focus-visible, main a:focus-visible { outline: none; box-shadow: var(--ax-focus-ring); }
   main { padding: 32px 40px 80px; max-width: 1200px; width: 100%; }
   main:focus { outline: none; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  .skip { position: absolute; left: 16px; top: -48px; z-index: 10; padding: 8px 12px; background: var(--ax-white); color: var(--ax-sea-depths); font-weight: 600; border-radius: 6px; }
+  .skip:focus { top: 12px; outline: none; box-shadow: var(--ax-focus-ring); }
+  .doc pre:focus-visible { outline: none; box-shadow: var(--ax-focus-ring); }
   main h1 { font: 600 32px/1.2 var(--font-ax-font-heading); margin: 0 0 8px; }
   .sub { margin: 0 0 24px; color: var(--ax-text-secondary); }
   .doc { background: var(--ax-white); border: 1px solid var(--ax-border); border-radius: 12px; padding: 24px 28px; margin-bottom: 24px; line-height: 1.5; }
@@ -54,6 +58,7 @@
 </style>
 </head>
 <body>
+<a class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus();">Skip to content</a>
 <header>
   <img src="assets/logos/ax-wordmark-color.svg" alt="ApostilleXpress">
   <span class="title">Design System</span>
@@ -75,8 +80,14 @@ const md = async (path) => {
 };
 let NAV;
 
-function frame(src, height, cap) {
-  return `<div class="frame">${cap ? `<div class="cap">${cap}</div>` : ""}<iframe src="${esc(src)}" style="height:${height}px" loading="lazy" title="${esc(cap ? cap.replace(/<[^>]+>/g, "") : "Preview")}"></iframe></div>`;
+function frame(src, height, cap, title) {
+  return `<div class="frame">${cap ? `<div class="cap">${cap}</div>` : ""}<iframe src="${esc(src)}" style="height:${height}px" loading="lazy" title="${esc(title || "Preview")}"></iframe></div>`;
+}
+
+// Make rendered docs keyboard-friendly: scrollable code blocks get focus, empty table headers get a label.
+function tidyDocs() {
+  document.querySelectorAll(".doc pre").forEach(p => { p.tabIndex = 0; p.setAttribute("aria-label", "Code example"); });
+  document.querySelectorAll(".doc th").forEach(th => { if (!th.textContent.trim()) th.innerHTML = '<span class="sr-only">Item</span>'; });
 }
 
 // Grow each preview frame to its content height (same origin).
@@ -113,22 +124,23 @@ async function route() {
     const c = NAV.components.find(i => i.name === decodeURIComponent(hash.slice(4)));
     if (!c) { m.innerHTML = "<h1>Not found</h1>"; return; }
     m.innerHTML = `<h1>${esc(c.name)}</h1><p class="sub">${esc(c.group)}${c.subtitle ? " · " + esc(c.subtitle) : ""}</p>` +
-      frame(c.page, c.height, "<b>Preview</b>") + (c.readme ? `<div class="doc">${await md(c.readme)}</div>` : "");
+      frame(c.page, c.height, `<b>Preview</b>`, c.name + " preview") + (c.readme ? `<div class="doc">${await md(c.readme)}</div>` : "");
   } else if (hash.startsWith("#/g/")) {
     const g = NAV.guidelines.find(i => i.page === decodeURIComponent(hash.slice(4)));
     if (!g) { m.innerHTML = "<h1>Not found</h1>"; return; }
-    m.innerHTML = `<h1>${esc(g.name)}</h1><p class="sub">${esc(g.subtitle)}</p>` + frame(g.page, g.height);
+    m.innerHTML = `<h1>${esc(g.name)}</h1><p class="sub">${esc(g.subtitle)}</p>` + frame(g.page, g.height, "", g.name);
   } else if (hash === "#/tokens") {
     const t = await (await fetch("tokens.json")).json();
     const all = Object.fromEntries(t.color.tokens.map(x => [x.name, x]));
     const val = (v, n = 0) => { const s = typeof v === "object" ? v.default : v; const a = /^\{(.+)\}$/.exec(s || ""); return a && all[a[1]] && n < 8 ? val(all[a[1]].value, n + 1) : s; };
-    m.innerHTML = `<h1>Color tokens</h1><p class="sub">From tokens.json. Use the CSS variable, not the hex.</p><table class="tokens"><thead><tr><th></th><th>Token</th><th>Value</th><th>Usage</th></tr></thead><tbody>` +
-      t.color.tokens.map(x => { const v = val(x.value); const raw = typeof x.value === "object" ? x.value.default : x.value; return `<tr><td><div class="sw" style="background:${esc(v)}"></div></td><td><code>--${esc(x.name)}</code></td><td>${esc(v)}${raw !== v ? ` <small>(${esc(raw)})</small>` : ""}</td><td>${esc(x.usage)}</td></tr>`; }).join("") + `</tbody></table>`;
+    m.innerHTML = `<h1>Color tokens</h1><p class="sub">From tokens.json. Use the CSS variable, not the hex.</p><table class="tokens"><thead><tr><th><span class="sr-only">Swatch</span></th><th>Token</th><th>Value</th><th>Usage</th></tr></thead><tbody>` +
+      t.color.tokens.map(x => { const v = val(x.value); const raw = typeof x.value === "object" ? x.value.default : x.value; return `<tr><td><div class="sw" style="background:${esc(v)}" role="img" aria-label="${esc(v)}"></div></td><td><code>--${esc(x.name)}</code></td><td>${esc(v)}${raw !== v ? ` <small>(${esc(raw)})</small>` : ""}</td><td>${esc(x.usage)}</td></tr>`; }).join("") + `</tbody></table>`;
   } else {
-    m.innerHTML = (NAV.cover ? frame(NAV.cover.page, NAV.cover.height) : "") + `<div class="doc">${await md("README.md")}</div>` +
+    m.innerHTML = (NAV.cover ? frame(NAV.cover.page, NAV.cover.height, "", "Design system cover") : "") + `<div class="doc">${await md("README.md")}</div>` +
       `<h2>Components</h2><div class="grid">` + NAV.components.map(i => `<a class="tile" href="#/c/${encodeURIComponent(i.name)}"><b>${esc(i.name)}</b><span>${esc(i.group)}</span></a>`).join("") + `</div>`;
   }
   autosize();
+  tidyDocs();
   m.focus({ preventScroll: true }); window.scrollTo(0, 0);
 }
 
