@@ -5,15 +5,14 @@ import React from "react";
 // Toggles: Show heading, Show Info Icon, Description, Action, Show Close Button, Show additional content.
 // Primary tints are Figma's overlays: 100-shade at 48% on white (light) and 800-shade at 32% on gray-900 (dark).
 
-// Neutral and brand follow the same pattern with the gray and teal scales.
-const FG_LIGHT = { info: "var(--ax-blue-700)", warning: "var(--ax-yellow-800)", error: "var(--ax-red-800)", success: "var(--ax-green-800)", neutral: "var(--ax-gray-800)", brand: "var(--ax-teal-700)" };
-const FG_DARK = { info: "var(--ax-blue-300)", warning: "var(--ax-yellow-300)", error: "var(--ax-red-300)", success: "var(--ax-green-300)", neutral: "var(--ax-gray-300)", brand: "var(--ax-teal-300)" };
-const TINT_LIGHT = { info: "--ax-blue-100", warning: "--ax-yellow-100", error: "--ax-red-100", success: "--ax-green-100", neutral: "--ax-gray-200", brand: "--ax-teal-100" };
-const BD_LIGHT = { info: "var(--ax-blue-200)", warning: "var(--ax-yellow-200)", error: "var(--ax-red-200)", success: "var(--ax-green-200)", neutral: "var(--ax-gray-300)", brand: "var(--ax-teal-200)" };
-const BASE_DARK = { info: "--ax-blue-800", warning: "--ax-yellow-800", error: "--ax-red-800", success: "--ax-green-800", neutral: "--ax-gray-700", brand: "--ax-teal-700" };
+const FG_LIGHT = { info: "var(--ax-blue-700)", warning: "var(--ax-yellow-800)", error: "var(--ax-red-800)", success: "var(--ax-green-800)" };
+const FG_DARK = { info: "var(--ax-blue-300)", warning: "var(--ax-yellow-300)", error: "var(--ax-red-300)", success: "var(--ax-green-300)" };
+const TINT_LIGHT = { info: "--ax-blue-100", warning: "--ax-yellow-100", error: "--ax-red-100", success: "--ax-green-100" };
+const BD_LIGHT = { info: "var(--ax-blue-200)", warning: "var(--ax-yellow-200)", error: "var(--ax-red-200)", success: "var(--ax-green-200)" };
+const BASE_DARK = { info: "--ax-blue-800", warning: "--ax-yellow-800", error: "--ax-red-800", success: "--ax-green-800" };
 
-// Legacy `kind` values map onto the variants (danger → Error).
-const KIND_TO_VARIANT = { info: "info", success: "success", warning: "warning", danger: "error", error: "error", brand: "brand", neutral: "neutral" };
+// Legacy `kind` values map onto the Figma variants (danger → Error; brand has no Figma variant → Info).
+const KIND_TO_VARIANT = { info: "info", success: "success", warning: "warning", danger: "error", error: "error", brand: "info" };
 
 function look(theme, hierarchy, v) {
   if (theme === "dark") {
@@ -105,7 +104,7 @@ function dsPart(name) {
  * Buttons: primaryAction and/or secondaryAction ({ label, onClick, icon?, disabled? }) — both, one or none.
  * With both, the main action is a secondary button and the other a tertiary button (lighter in an alert);
  * with one, primaryAction is a primary button and secondaryAction a secondary button.
- * Colors (variant): info, warning, error, success, neutral, brand.
+ * Colors (variant): info, warning, error, success.
  * Layouts: layout="stacked" (default) or "inline" (buttons beside the text on desktop);
  * compact (one row); banner (full-width page banner). description and children take any content.
  */

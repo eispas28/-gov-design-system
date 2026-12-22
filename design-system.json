@@ -776,8 +776,8 @@
   "title": "ApostilleXpress Design System",
   "lastChange": {
     "by": "Elena",
-    "at": "2026-12-22T18:10:00Z",
+    "at": "2026-12-22T18:20:00Z",
     "via": "Claude (chat)",
-    "note": "Alert: added Neutral and Brand colors and flexible layouts (inline buttons, compact, full-width banner, any content), with usage notes."
+    "note": "Alert: back to the four Figma colors (no Neutral or Brand); removed the form field example. Flexible layouts and usage notes stay."
   }
 }

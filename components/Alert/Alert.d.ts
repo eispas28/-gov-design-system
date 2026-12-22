@@ -17,9 +17,9 @@ export interface AlertProps {
   /** Primary = tinted background; Secondary = neutral background with a colored icon. @default "primary" */
   hierarchy?: "primary" | "secondary";
   /** @default "info" */
-  variant?: "info" | "warning" | "error" | "success" | "neutral" | "brand";
-  /** Legacy alias for `variant`. danger → error. */
-  kind?: "info" | "success" | "warning" | "danger" | "neutral" | "brand";
+  variant?: "info" | "warning" | "error" | "success";
+  /** Legacy alias for `variant`. danger → error; brand → info. */
+  kind?: "info" | "success" | "warning" | "danger" | "brand";
   /** "auto" uses Mobile metrics below 576px. @default "auto" */
   breakpoint?: "desktop" | "mobile" | "auto";
   /** Heading text. */
