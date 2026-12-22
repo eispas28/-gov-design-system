@@ -77,13 +77,13 @@
           <Alert variant="warning" {...SAMPLE.warning} showAdditionalContent onDismiss={() => {}}>
             <ul><li>Unsaved form fields</li><li>Uploaded files waiting to submit</li></ul>
           </Alert>
-          <h3>Buttons: primary + secondary</h3>
+          <h3>Buttons: two (secondary + tertiary)</h3>
           <Alert variant="info" {...SAMPLE.info} showAction={false} onDismiss={() => {}}
             secondaryAction={{ label: "Dismiss" }} primaryAction={{ label: "View schedule" }} />
           <h3>Buttons: secondary only</h3>
           <Alert variant="warning" {...SAMPLE.warning} showAction={false} onDismiss={() => {}}
             secondaryAction={{ label: "Stay signed in" }} />
-          <h3>Buttons: primary + secondary · Dark</h3>
+          <h3>Buttons: two (secondary + tertiary) · Dark</h3>
           <div style={{ background: "var(--ax-gray-900)", padding: 16, borderRadius: 12 }}>
             <Alert theme="dark" variant="error" title="Payment failed" description="Your card was declined. Try another payment method." onDismiss={() => {}}
               secondaryAction={{ label: "Contact support" }} primaryAction={{ label: "Try again" }} />

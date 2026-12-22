@@ -776,8 +776,8 @@
   "title": "ApostilleXpress Design System",
   "lastChange": {
     "by": "Elena",
-    "at": "2026-12-21T19:20:00Z",
+    "at": "2026-12-22T17:58:00Z",
     "via": "Claude (chat)",
-    "note": "Breadcrumb: home icon removed; text with chevrons and an optional collapsed trail (first › … › current)."
+    "note": "Alert: with two buttons, the main action is a secondary button and the other a tertiary button; a single button keeps primary/secondary."
   }
 }

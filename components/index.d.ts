@@ -418,9 +418,9 @@ export interface AlertProps {
   /** Renders the action as a link to this URL. No default destination. */
   actionHref?: string;
   onAction?: (e: React.MouseEvent) => void;
-  /** Primary button (DS Button, primary, sm) under the text. Use with or without secondaryAction. */
+  /** Main button under the text (DS Button, sm): primary when alone, secondary when secondaryAction is also set. */
   primaryAction?: AlertButtonAction;
-  /** Secondary button (DS Button, secondary, sm). Shown before the primary one. */
+  /** Other button (DS Button, sm), shown first: secondary when alone, tertiary when primaryAction is also set. */
   secondaryAction?: AlertButtonAction;
   /** Override the alert-circle icon. */
   icon?: React.ReactNode;

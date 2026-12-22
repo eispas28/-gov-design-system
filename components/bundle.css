@@ -221,3 +221,7 @@ a.ax-breadcrumb-item:hover, button.ax-breadcrumb-item:hover { color: #343A40; te
 .ax-breadcrumb-item--current { color: #064B50; cursor: default; }
 .ax-breadcrumb-item:focus-visible { outline: none; box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #087990; }
 .ax-breadcrumb-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+/* Alert (dark theme): tertiary button on the dark fill uses white text */
+.ax-alert[data-theme="dark"] .ax-btn--tertiary:not(:disabled) { color: #FFFFFF !important; background: transparent !important; }
+.ax-alert[data-theme="dark"] .ax-btn--tertiary:not(:disabled):hover { background: rgba(255,255,255,0.12) !important; }

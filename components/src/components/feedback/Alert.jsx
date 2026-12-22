@@ -81,6 +81,8 @@ function dsPart(name) {
  * Every section toggles independently: showHeading, showInfoIcon, showDescription,
  * showAction, showCloseButton, showAdditionalContent.
  * Buttons: primaryAction and/or secondaryAction ({ label, onClick, icon?, disabled? }) — both, one or none.
+ * With both, the main action is a secondary button and the other a tertiary button (lighter in an alert);
+ * with one, primaryAction is a primary button and secondaryAction a secondary button.
  */
 export function Alert({
   theme = "light",
@@ -186,10 +188,10 @@ export function Alert({
         {hasButtons ? (
           <div className="ax-alert__buttons" style={{ display: "flex", flexWrap: "wrap", gap: "var(--ax-space-3)" }}>
             {secondaryAction ? (Button
-              ? <Button variant="secondary" size="sm" leadingIcon={secondaryAction.icon} disabled={secondaryAction.disabled} onClick={secondaryAction.onClick}>{secondaryAction.label}</Button>
+              ? <Button variant={primaryAction ? "tertiary" : "secondary"} size="sm" leadingIcon={secondaryAction.icon} disabled={secondaryAction.disabled} onClick={secondaryAction.onClick}>{secondaryAction.label}</Button>
               : <button type="button" onClick={secondaryAction.onClick}>{secondaryAction.label}</button>) : null}
             {primaryAction ? (Button
-              ? <Button variant="primary" size="sm" leadingIcon={primaryAction.icon} disabled={primaryAction.disabled} onClick={primaryAction.onClick}>{primaryAction.label}</Button>
+              ? <Button variant={secondaryAction ? "secondary" : "primary"} size="sm" leadingIcon={primaryAction.icon} disabled={primaryAction.disabled} onClick={primaryAction.onClick}>{primaryAction.label}</Button>
               : <button type="button" onClick={primaryAction.onClick}>{primaryAction.label}</button>) : null}
           </div>
         ) : null}
