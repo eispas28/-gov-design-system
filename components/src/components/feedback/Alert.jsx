@@ -188,7 +188,7 @@ export function Alert({
   const rowStyle = { display: "flex", alignItems: "flex-start", gap: "var(--axa-gap)", padding: "var(--axa-pad)", boxSizing: "border-box", width: "100%", ...sidePad };
   // Footer strip: a lighter tint of the alert color with the alert border above it.
   const footerBg = dark
-    ? (hierarchy === "secondary" ? "var(--ax-gray-950)" : `color-mix(in srgb, var(${BASE_DARK[v]}) 16%, var(--ax-gray-900))`)
+    ? (hierarchy === "secondary" ? "color-mix(in srgb, var(--ax-gray-800) 40%, var(--ax-gray-900))" : `color-mix(in srgb, var(${BASE_DARK[v]}) 16%, var(--ax-gray-900))`)
     : (hierarchy === "secondary" ? "var(--ax-gray-100)" : `color-mix(in srgb, var(${TINT_LIGHT[v]}) 20%, var(--ax-white))`);
 
   const main = (

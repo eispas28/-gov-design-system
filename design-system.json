@@ -776,8 +776,8 @@
   "title": "ApostilleXpress Design System",
   "lastChange": {
     "by": "Elena",
-    "at": "2026-12-22T19:00:00Z",
+    "at": "2026-12-22T19:20:00Z",
     "via": "Claude (chat)",
-    "note": "Blazor guide: added a flexible Alert example (Alert.razor, CSS, examples, developer checklist and prompt)."
+    "note": "Alert: dark secondary footer matches Figma (Gray/800 at 40% over Gray/900). Figma Alert set updated with Layout, footer and tertiary + secondary buttons."
   }
 }

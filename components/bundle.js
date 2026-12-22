@@ -2954,7 +2954,7 @@ function Alert({
     ...sidePad
   };
   // Footer strip: a lighter tint of the alert color with the alert border above it.
-  const footerBg = dark ? hierarchy === "secondary" ? "var(--ax-gray-950)" : `color-mix(in srgb, var(${BASE_DARK[v]}) 16%, var(--ax-gray-900))` : hierarchy === "secondary" ? "var(--ax-gray-100)" : `color-mix(in srgb, var(${TINT_LIGHT[v]}) 20%, var(--ax-white))`;
+  const footerBg = dark ? hierarchy === "secondary" ? "color-mix(in srgb, var(--ax-gray-800) 40%, var(--ax-gray-900))" : `color-mix(in srgb, var(${BASE_DARK[v]}) 16%, var(--ax-gray-900))` : hierarchy === "secondary" ? "var(--ax-gray-100)" : `color-mix(in srgb, var(${TINT_LIGHT[v]}) 20%, var(--ax-white))`;
   const main = /*#__PURE__*/React.createElement(React.Fragment, null, showInfoIcon ? /*#__PURE__*/React.createElement("span", {
     "aria-hidden": "true",
     style: {

@@ -287,7 +287,7 @@ One `Alert` component covers every message. Developers don't build a new alert p
   border-top: 1px solid var(--a-bd); background: color-mix(in srgb, var(--a-tint) 20%, #fff); }
 .ax-alert[data-hierarchy=secondary] .ax-alert__footer { background: var(--ax-gray-100); border-top-color: var(--ax-gray-300); }
 .ax-alert[data-theme=dark] .ax-alert__footer { color: var(--ax-gray-100); border-top-color: var(--a-base-d); background: color-mix(in srgb, var(--a-base-d) 16%, var(--ax-gray-900)); }
-.ax-alert[data-theme=dark][data-hierarchy=secondary] .ax-alert__footer { background: var(--ax-gray-950); border-top-color: var(--ax-gray-800); }
+.ax-alert[data-theme=dark][data-hierarchy=secondary] .ax-alert__footer { background: color-mix(in srgb, var(--ax-gray-800) 40%, var(--ax-gray-900)); border-top-color: var(--ax-gray-800); }
 @media (max-width: 575.98px) { .ax-alert__footer { padding: 12px 16px; } }
 .ax-alert__footer strong { font-weight: 600; }
 .ax-alert__footer-item { display: inline-flex; align-items: center; gap: 6px; }
