@@ -37,6 +37,12 @@ const CSS = `
 .ax-alert__body{flex:1 0 0;min-width:1px;display:flex;flex-direction:column;gap:var(--ax-space-4);align-items:flex-start}
 .ax-alert__text{display:flex;flex-direction:column;gap:var(--ax-space-2);width:100%}
 .ax-alert__buttons{display:flex;flex-wrap:wrap;gap:var(--ax-space-3)}
+.ax-alert__footer{display:flex;flex-wrap:wrap;align-items:center;gap:var(--ax-space-2) var(--ax-space-3);padding:var(--ax-space-3) var(--ax-space-6);font-size:var(--ax-text-sm);line-height:20px;word-break:break-word}
+.ax-alert[data-breakpoint=mobile] .ax-alert__footer,.ax-alert--compact .ax-alert__footer{padding:var(--ax-space-3) var(--ax-space-4)}
+@media (max-width:575.98px){.ax-alert[data-breakpoint=auto] .ax-alert__footer{padding:var(--ax-space-3) var(--ax-space-4)}}
+.ax-alert__footer strong{font-weight:var(--ax-fw-semibold)}
+.ax-alert__footer-item{display:inline-flex;align-items:center;gap:var(--ax-space-1-5)}
+.ax-alert__footer-sep{width:1px;height:16px;background:currentColor;opacity:.4}
 /* layout="inline": buttons sit beside the text on desktop, under it on mobile */
 .ax-alert--inline[data-breakpoint=desktop] .ax-alert__body{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:var(--ax-space-6)}
 .ax-alert--inline[data-breakpoint=desktop] .ax-alert__text{flex:1 1 280px;width:auto}
@@ -107,6 +113,7 @@ function dsPart(name) {
  * Colors (variant): info, warning, error, success.
  * Layouts: layout="stacked" (default) or "inline" (buttons beside the text on desktop);
  * compact (one row); banner (full-width page banner). description and children take any content.
+ * footer: a lighter strip along the bottom for supporting details (dates, deadlines, references).
  */
 export function Alert({
   theme = "light",
@@ -135,6 +142,7 @@ export function Alert({
   compact = false,
   banner = false,
   bannerMaxWidth,
+  footer,
   className = "",
   style = {},
   ...props
@@ -175,26 +183,16 @@ export function Alert({
     color: "var(--ax-gray-700)", textDecoration: "none", cursor: "pointer", whiteSpace: "nowrap", alignSelf: "flex-start",
   };
 
-  return (
-    <div
-      role={v === "error" || v === "warning" ? "alert" : "status"}
-      data-breakpoint={breakpoint}
-      data-theme={dark ? "dark" : "light"}
-      data-hierarchy={hierarchy === "secondary" ? "secondary" : "primary"}
-      data-variant={v}
-      className={`ax-alert ax-alert--${v}${layout === "inline" ? " ax-alert--inline" : ""}${compact ? " ax-alert--compact" : ""}${banner ? " ax-alert--banner" : ""} ${className}`}
-      {...props}
-      style={{
-        display: "flex", alignItems: "flex-start", gap: "var(--axa-gap)", padding: "var(--axa-pad)",
-        boxSizing: "border-box", width: "100%", overflow: "hidden",
-        background: L.bg, border: `1px solid ${L.bd}`, borderRadius: "var(--ax-radius-xl)",
-        boxShadow: "var(--ax-shadow-xs)",
-        fontFamily: "var(--ax-font-base)",
-        // bannerMaxWidth keeps the banner content in line with the page column (e.g. 1200).
-        ...(banner && bannerMaxWidth ? (() => { const w = typeof bannerMaxWidth === "number" ? bannerMaxWidth + "px" : bannerMaxWidth; const side = `max(var(--ax-space-4), calc((100% - ${w}) / 2))`; return { paddingLeft: side, paddingRight: side }; })() : null),
-        ...style,
-      }}
-    >
+  const hasFooter = footer != null && footer !== false;
+  const sidePad = banner && bannerMaxWidth ? (() => { const w = typeof bannerMaxWidth === "number" ? bannerMaxWidth + "px" : bannerMaxWidth; const side = `max(var(--ax-space-4), calc((100% - ${w}) / 2))`; return { paddingLeft: side, paddingRight: side }; })() : null;
+  const rowStyle = { display: "flex", alignItems: "flex-start", gap: "var(--axa-gap)", padding: "var(--axa-pad)", boxSizing: "border-box", width: "100%", ...sidePad };
+  // Footer strip: a lighter tint of the alert color with the alert border above it.
+  const footerBg = dark
+    ? (hierarchy === "secondary" ? "var(--ax-gray-950)" : `color-mix(in srgb, var(${BASE_DARK[v]}) 16%, var(--ax-gray-900))`)
+    : (hierarchy === "secondary" ? "var(--ax-gray-100)" : `color-mix(in srgb, var(${TINT_LIGHT[v]}) 20%, var(--ax-white))`);
+
+  const main = (
+    <>
       {showInfoIcon ? (
         <span aria-hidden="true" style={{ width: 24, height: hasHeading ? "var(--axa-hlh)" : BODY_LH, flexShrink: 0, display: "inline-flex", alignItems: "center", justifyContent: "center", color: L.icon }}>
           {icon || <AlertCircle />}
@@ -246,6 +244,34 @@ export function Alert({
           )}
         </div>
       ) : null}
+    </>
+  );
+
+  return (
+    <div
+      role={v === "error" || v === "warning" ? "alert" : "status"}
+      data-breakpoint={breakpoint}
+      data-theme={dark ? "dark" : "light"}
+      data-hierarchy={hierarchy === "secondary" ? "secondary" : "primary"}
+      data-variant={v}
+      className={`ax-alert ax-alert--${v}${layout === "inline" ? " ax-alert--inline" : ""}${compact ? " ax-alert--compact" : ""}${banner ? " ax-alert--banner" : ""} ${className}`}
+      {...props}
+      style={{
+        ...(hasFooter ? { display: "flex", flexDirection: "column", boxSizing: "border-box", width: "100%" } : rowStyle),
+        overflow: "hidden",
+        background: L.bg, border: `1px solid ${L.bd}`, borderRadius: "var(--ax-radius-xl)",
+        boxShadow: "var(--ax-shadow-xs)",
+        fontFamily: "var(--ax-font-base)",
+        ...style,
+      }}
+    >
+      {hasFooter ? <div className="ax-alert__main" style={rowStyle}>{main}</div> : main}
+      {hasFooter ? (
+        <div className="ax-alert__footer" style={{ ...sidePad, background: footerBg, borderTop: `1px solid ${L.bd}`, color: dark ? "var(--ax-gray-100)" : "var(--ax-gray-900)" }}>
+          {footer}
+        </div>
+      ) : null}
     </div>
   );
 }
+

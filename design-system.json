@@ -776,8 +776,8 @@
   "title": "ApostilleXpress Design System",
   "lastChange": {
     "by": "Elena",
-    "at": "2026-12-22T18:20:00Z",
+    "at": "2026-12-22T18:25:00Z",
     "via": "Claude (chat)",
-    "note": "Alert: back to the four Figma colors (no Neutral or Brand); removed the form field example. Flexible layouts and usage notes stay."
+    "note": "Alert: added a footer strip for supporting details (e.g. file deletion dates), in every color, light and dark."
   }
 }

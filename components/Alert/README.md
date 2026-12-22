@@ -12,6 +12,7 @@ Alert — inline contextual message matching the Figma Alert component set (Desi
 | `compact` | `boolean` | One row: title, description and link run together; smaller padding. |
 | `banner` | `boolean` | Full-width page banner: square corners, bottom border only, no shadow. |
 | `bannerMaxWidth` | `number \| string` | With `banner`: keeps the content in line with the page column, for example `1200`. |
+| `footer` | `React.ReactNode` | Lighter strip along the bottom for supporting details such as dates, deadlines or references. Use `ax-alert__footer-item` for an icon + text pair and `ax-alert__footer-sep` for a divider. |
 | `breakpoint` | `"desktop" \| "mobile" \| "auto"` | Default `"auto"`: Mobile metrics below 576px. |
 | `title` | `React.ReactNode` | Heading (h5 desktop, h6 mobile). |
 | `description` | `React.ReactNode` | Any content: text, bold lead-in, inline links (underlined, same color as the text), paragraphs and lists. |
@@ -72,6 +73,7 @@ Error and warning are announced right away (`role="alert"`); the others are anno
 - **Extra content** (`children`): extra details, lists or links.
 - **Link action** (`actionLabel` + `actionHref` or `onAction`): when the user may want to go somewhere, but doesn't have to decide.
 - **Buttons** (`primaryAction`, `secondaryAction`): when the user needs to decide. One button is primary (or secondary); two buttons are secondary + tertiary.
+- **Footer** (`footer`): supporting details that aren't the main message, such as when a file will be deleted or a reference number. Keep it to one line on desktop; it wraps on mobile.
 - **Close** (`onDismiss`): when the user can dismiss the message. Leave it off for errors that must be fixed.
 - **Icon** (`showInfoIcon`, `icon`): on by default; replace it only with a design system icon.
 
@@ -86,6 +88,7 @@ Error and warning are announced right away (`role="alert"`); the others are anno
 <div className="col" style={{maxWidth:720}}>
   <Alert variant="success" layout="inline" title="Your e-Apostille is ready" description="Download it and store it securely." primaryAction={{label:"Download Apostille"}} />
   <Alert variant="info" compact title="Scheduled maintenance" description="Some features may be unavailable tonight." actionLabel="View schedule" onDismiss={()=>{}} />
+  <Alert variant="success" layout="inline" title="Your e-Apostille is ready" description={<><strong>Adobe Digital Signature Verification Notice:</strong> This document is encrypted and digitally signed. <a href="#">Download Adobe Reader</a></>} primaryAction={{label:"Download Apostille"}} footer={<><strong>File will be deleted:</strong><span className="ax-alert__footer-item"><strong>48 hours</strong> after all the recipients have downloaded</span><span className="ax-alert__footer-sep" aria-hidden="true" /><span className="ax-alert__footer-item"><strong>60 days</strong> from issue date</span></>} />
   <Alert variant="warning" banner layout="inline" title="Session expiring soon" description="Save your work before your session ends." primaryAction={{label:"Stay signed in"}} onDismiss={()=>{}} />
 </div>
 ```
@@ -119,6 +122,7 @@ Turn off the heading and action, keep the description, and put the bold lead-in,
 - A real `actionHref` when the action navigates; otherwise use `onAction`.
 - Button labels that make sense on their own, such as "Try again" rather than "OK". Buttons get the standard teal focus ring.
 - Don't rely on color alone: keep the heading or a bold lead-in that says what happened.
+- In the footer, mark divider spans `aria-hidden`; the footer is read after the message.
 
 **Keyboard**
 

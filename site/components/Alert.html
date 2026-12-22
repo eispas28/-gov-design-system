@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<title>Alert preview</title><link rel="stylesheet" href="../../tokens.css?v=1797963358">
-<link rel="stylesheet" href="../../components/bundle.css?v=1797963358">
-<script src="../../components/lib/react.production.min.js?v=1797963358"></script>
-<script src="../../components/lib/react-dom.production.min.js?v=1797963358"></script>
-<script src="../../components/bundle.js?v=1797963358"></script>
+<title>Alert preview</title><link rel="stylesheet" href="../../tokens.css?v=1797963557">
+<link rel="stylesheet" href="../../components/bundle.css?v=1797963557">
+<script src="../../components/lib/react.production.min.js?v=1797963557"></script>
+<script src="../../components/lib/react-dom.production.min.js?v=1797963557"></script>
+<script src="../../components/bundle.js?v=1797963557"></script>
 <meta charset="utf-8" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
 <style>
   body { margin: 0; padding: 24px; background: var(--ax-surface-card); color: var(--ax-text-primary); font-family: var(--ax-font-base); font-size: 14px; }
   .col { display: flex; flex-direction: column; gap: 12px; }
@@ -84,6 +85,38 @@
         <AlertSet theme="dark" hierarchy="secondary" />
         <FlexSet theme="light" />
         <FlexSet theme="dark" />
+        <div className="sec light">
+          <h3>Footer strip (footer)</h3>
+          <div className="tag">Success · Inline button · Footer (e-Apostille ready)</div>
+          <Alert variant="success" layout="inline" breakpoint="auto" title="Your e-Apostille is ready"
+            icon={<i className="bi bi-check-circle-fill" aria-hidden="true" style={{ fontSize: 22 }} />}
+            description={<><strong>Adobe Digital Signature Verification Notice:</strong> This document is encrypted and digitally signed. Store it securely and maintain backups. Browser-based PDF viewers may not display full signature validation. For complete certificate verification, download and open the file in Adobe Acrobat. <a href="#">Download Adobe Reader</a></>}
+            primaryAction={{ label: "Download Apostille", icon: <i className="bi bi-download" aria-hidden="true" /> }}
+            footer={<><strong>File will be deleted:</strong>
+              <span className="ax-alert__footer-item"><i className="bi bi-clock" aria-hidden="true" /><span><strong>48 hours</strong> after all the recipients have downloaded</span></span>
+              <span className="ax-alert__footer-sep" aria-hidden="true" />
+              <span className="ax-alert__footer-item"><i className="bi bi-calendar" aria-hidden="true" /><span><strong>60 days</strong> from issue date</span></span></>} />
+          {VARIANTS.map((v) => (
+            <div className="grid" key={"ft-" + v}>
+              <div className="tag">{NAME(v)} · Footer</div>
+              <Alert variant={v} breakpoint="auto" {...SAMPLE[v]} onDismiss={() => {}}
+                footer={<><strong>Updated:</strong><span>Monday, October 28th, 2024 at 3:32</span><span className="ax-alert__footer-sep" aria-hidden="true" /><span>Reference AX-10234</span></>} />
+            </div>
+          ))}
+        </div>
+        <div className="sec dark">
+          <h3>Footer strip · Dark</h3>
+          {VARIANTS.map((v) => (
+            <div className="grid" key={"ftd-" + v}>
+              <div className="tag">{NAME(v)} · Footer</div>
+              <Alert theme="dark" variant={v} breakpoint="auto" {...SAMPLE[v]} onDismiss={() => {}}
+                footer={<><strong>Updated:</strong><span>Monday, October 28th, 2024 at 3:32</span><span className="ax-alert__footer-sep" aria-hidden="true" /><span>Reference AX-10234</span></>} />
+            </div>
+          ))}
+          <div className="tag">Secondary · Footer</div>
+          <Alert theme="dark" hierarchy="secondary" variant="info" breakpoint="auto" {...SAMPLE.info} onDismiss={() => {}}
+            footer={<><strong>Updated:</strong><span>Monday, October 28th, 2024 at 3:32</span></>} />
+        </div>
 
         <div className="sec light">
           <h3>Icon and text alignment</h3>

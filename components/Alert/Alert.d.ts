@@ -62,6 +62,8 @@ export interface AlertProps {
   banner?: boolean;
   /** With `banner`: keeps the content in line with the page column, e.g. 1200. */
   bannerMaxWidth?: number | string;
+  /** Lighter strip along the bottom for supporting details (dates, deadlines, references). */
+  footer?: React.ReactNode;
   className?: string;
   style?: React.CSSProperties;
 }
