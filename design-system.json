@@ -776,8 +776,8 @@
   "title": "ApostilleXpress Design System",
   "lastChange": {
     "by": "Elena",
-    "at": "2026-12-22T18:50:00Z",
+    "at": "2026-12-22T19:00:00Z",
     "via": "Claude (chat)",
-    "note": "Button: danger and destructive buttons hover to #B42318 (red), instead of #B02A37 or the teal/grey hovers."
+    "note": "Blazor guide: added a flexible Alert example (Alert.razor, CSS, examples, developer checklist and prompt)."
   }
 }
