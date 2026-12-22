@@ -776,8 +776,8 @@
   "title": "ApostilleXpress Design System",
   "lastChange": {
     "by": "Elena",
-    "at": "2026-12-22T17:58:00Z",
+    "at": "2026-12-22T18:10:00Z",
     "via": "Claude (chat)",
-    "note": "Alert: with two buttons, the main action is a secondary button and the other a tertiary button; a single button keeps primary/secondary."
+    "note": "Alert: added Neutral and Brand colors and flexible layouts (inline buttons, compact, full-width banner, any content), with usage notes."
   }
 }

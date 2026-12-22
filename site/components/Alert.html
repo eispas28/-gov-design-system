@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<title>Alert preview</title><link rel="stylesheet" href="../../tokens.css?v=1797962146">
-<link rel="stylesheet" href="../../components/bundle.css?v=1797962146">
-<script src="../../components/lib/react.production.min.js?v=1797962146"></script>
-<script src="../../components/lib/react-dom.production.min.js?v=1797962146"></script>
-<script src="../../components/bundle.js?v=1797962146"></script>
+<title>Alert preview</title><link rel="stylesheet" href="../../tokens.css?v=1797962718">
+<link rel="stylesheet" href="../../components/bundle.css?v=1797962718">
+<script src="../../components/lib/react.production.min.js?v=1797962718"></script>
+<script src="../../components/lib/react-dom.production.min.js?v=1797962718"></script>
+<script src="../../components/bundle.js?v=1797962718"></script>
 <meta charset="utf-8" />
 <style>
   body { margin: 0; padding: 24px; background: var(--ax-surface-card); color: var(--ax-text-primary); font-family: var(--ax-font-base); font-size: 14px; }
@@ -31,8 +31,40 @@
     warning: { title: "Session expiring soon", description: "Save your work before your session ends, or stay signed in to keep working.", actionLabel: "Stay signed in" },
     error:   { title: "Changes couldn't be saved", description: "Your changes haven't been saved. Try again.", actionLabel: "Try again" },
     success: { title: "Changes saved", description: "Your changes are saved and ready to review.", actionLabel: "Review changes" },
+    neutral: { title: "Office hours updated", description: "Our office is closed on public holidays. Online requests are still processed.", actionLabel: "See hours" },
+    brand:   { title: "New: track your apostille", description: "Follow each step of your request from submission to delivery.", actionLabel: "Learn more" },
   };
-  const VARIANTS = ["info", "warning", "error", "success"];
+  const VARIANTS = ["info", "warning", "error", "success", "neutral", "brand"];
+  const NAME = (v) => v[0].toUpperCase() + v.slice(1);
+  const { Input, FormField } = window.ApostilleXpressDesignSystem_141fbe;
+  function FlexSet({ theme }) {
+    const dark = theme === "dark";
+    return (
+      <div className={"sec " + theme}>
+        <h3>Flexible layouts in every color · {dark ? "Dark" : "Light"}</h3>
+        {VARIANTS.map((v) => (
+          <div className="grid" key={"fx-" + v}>
+            <div className="tag">{NAME(v)} · Any content (list, links{dark ? "" : ", form field"})</div>
+            <Alert theme={theme} variant={v} breakpoint="desktop" title={SAMPLE[v].title} onDismiss={() => {}}
+              description={<><p>{SAMPLE[v].description} <a href="#">Read the details</a>.</p><ul><li>Requests submitted today</li><li>Documents waiting for review</li></ul></>}
+              secondaryAction={{ label: "Cancel" }} primaryAction={{ label: "Save" }}>
+              {dark ? null : <div style={{ maxWidth: 320 }}><FormField label="Reference number"><Input placeholder="e.g. AX-10234" /></FormField></div>}
+            </Alert>
+            <div className="tag">{NAME(v)} · Buttons beside the text (layout="inline")</div>
+            <Alert theme={theme} variant={v} breakpoint="auto" layout="inline" {...SAMPLE[v]} showAction={false} onDismiss={() => {}}
+              secondaryAction={{ label: "Dismiss" }} primaryAction={{ label: SAMPLE[v].actionLabel }} />
+            <div className="tag">{NAME(v)} · Full-width page banner (banner)</div>
+            <div style={{ margin: "0 -20px" }}>
+              <Alert theme={theme} variant={v} banner layout="inline" breakpoint="auto" title={SAMPLE[v].title} description={SAMPLE[v].description}
+                showAction={false} primaryAction={{ label: SAMPLE[v].actionLabel }} onDismiss={() => {}} />
+            </div>
+            <div className="tag">{NAME(v)} · Compact one line (compact)</div>
+            <Alert theme={theme} variant={v} compact {...SAMPLE[v]} onDismiss={() => {}} />
+          </div>
+        ))}
+      </div>
+    );
+  }
   function AlertSet({ theme, hierarchy }) {
     return (
       <div className={"sec " + theme}>
@@ -55,6 +87,8 @@
         <AlertSet theme="light" hierarchy="secondary" />
         <AlertSet theme="dark" hierarchy="primary" />
         <AlertSet theme="dark" hierarchy="secondary" />
+        <FlexSet theme="light" />
+        <FlexSet theme="dark" />
 
         <div className="sec light">
           <h3>Icon and text alignment</h3>

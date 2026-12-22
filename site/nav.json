@@ -12,7 +12,7 @@
   {
    "name": "Alert",
    "group": "Feedback",
-   "subtitle": "Light/Dark \u00b7 Primary/Secondary \u00b7 Info/Warning/Error/Success \u00b7 Desktop/Mobile",
+   "subtitle": "6 colors \u00b7 Light/Dark \u00b7 Primary/Secondary \u00b7 Stacked/Inline/Compact/Banner \u00b7 Desktop/Mobile",
    "height": 8300,
    "page": "site/components/Alert.html",
    "readme": "components/Alert/README.md"

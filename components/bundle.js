@@ -2664,45 +2664,57 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
 // Toggles: Show heading, Show Info Icon, Description, Action, Show Close Button, Show additional content.
 // Primary tints are Figma's overlays: 100-shade at 48% on white (light) and 800-shade at 32% on gray-900 (dark).
 
+// Neutral and brand follow the same pattern with the gray and teal scales.
 const FG_LIGHT = {
   info: "var(--ax-blue-700)",
   warning: "var(--ax-yellow-800)",
   error: "var(--ax-red-800)",
-  success: "var(--ax-green-800)"
+  success: "var(--ax-green-800)",
+  neutral: "var(--ax-gray-800)",
+  brand: "var(--ax-teal-700)"
 };
 const FG_DARK = {
   info: "var(--ax-blue-300)",
   warning: "var(--ax-yellow-300)",
   error: "var(--ax-red-300)",
-  success: "var(--ax-green-300)"
+  success: "var(--ax-green-300)",
+  neutral: "var(--ax-gray-300)",
+  brand: "var(--ax-teal-300)"
 };
 const TINT_LIGHT = {
   info: "--ax-blue-100",
   warning: "--ax-yellow-100",
   error: "--ax-red-100",
-  success: "--ax-green-100"
+  success: "--ax-green-100",
+  neutral: "--ax-gray-200",
+  brand: "--ax-teal-100"
 };
 const BD_LIGHT = {
   info: "var(--ax-blue-200)",
   warning: "var(--ax-yellow-200)",
   error: "var(--ax-red-200)",
-  success: "var(--ax-green-200)"
+  success: "var(--ax-green-200)",
+  neutral: "var(--ax-gray-300)",
+  brand: "var(--ax-teal-200)"
 };
 const BASE_DARK = {
   info: "--ax-blue-800",
   warning: "--ax-yellow-800",
   error: "--ax-red-800",
-  success: "--ax-green-800"
+  success: "--ax-green-800",
+  neutral: "--ax-gray-700",
+  brand: "--ax-teal-700"
 };
 
-// Legacy `kind` values map onto the Figma variants (danger → Error; brand has no Figma variant → Info).
+// Legacy `kind` values map onto the variants (danger → Error).
 const KIND_TO_VARIANT = {
   info: "info",
   success: "success",
   warning: "warning",
   danger: "error",
   error: "error",
-  brand: "info"
+  brand: "brand",
+  neutral: "neutral"
 };
 function look(theme, hierarchy, v) {
   if (theme === "dark") {
@@ -2742,6 +2754,27 @@ const CSS = `
 .ax-alert__extra a{color:inherit;text-decoration:underline}
 .ax-alert__extra p{margin:0}
 .ax-alert__extra ul,.ax-alert__extra ol{margin:0;padding-left:1.25rem}
+.ax-alert__desc p{margin:0}
+.ax-alert__desc ul,.ax-alert__desc ol{margin:0;padding-left:1.25rem}
+.ax-alert__body{flex:1 0 0;min-width:1px;display:flex;flex-direction:column;gap:var(--ax-space-4);align-items:flex-start}
+.ax-alert__text{display:flex;flex-direction:column;gap:var(--ax-space-2);width:100%}
+.ax-alert__buttons{display:flex;flex-wrap:wrap;gap:var(--ax-space-3)}
+/* layout="inline": buttons sit beside the text on desktop, under it on mobile */
+.ax-alert--inline[data-breakpoint=desktop] .ax-alert__body{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:var(--ax-space-6)}
+.ax-alert--inline[data-breakpoint=desktop] .ax-alert__text{flex:1 1 280px;width:auto}
+.ax-alert--inline[data-breakpoint=desktop] .ax-alert__extra{order:10;flex-basis:100%}
+@media (min-width:576px){
+.ax-alert--inline[data-breakpoint=auto] .ax-alert__body{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:var(--ax-space-6)}
+.ax-alert--inline[data-breakpoint=auto] .ax-alert__text{flex:1 1 280px;width:auto}
+.ax-alert--inline[data-breakpoint=auto] .ax-alert__extra{order:10;flex-basis:100%}}
+/* compact: one row, title and description run together */
+.ax-alert--compact,.ax-alert--compact[data-breakpoint]{--axa-pad:var(--ax-space-3) var(--ax-space-4);--axa-gap:var(--ax-space-3);--axa-h:var(--ax-text-md);--axa-hlh:24px;--axa-close:16px;--axa-cr:-8px;--axa-ct:-4px;--axa-dcr:-8px;--axa-dct:-4px}
+.ax-alert--compact .ax-alert__body{flex-direction:row;flex-wrap:wrap;align-items:center;gap:var(--ax-space-2) var(--ax-space-4)}
+.ax-alert--compact .ax-alert__text{flex-direction:row;flex-wrap:wrap;align-items:baseline;column-gap:var(--ax-space-2);row-gap:0;width:auto;flex:1 1 240px}
+.ax-alert--compact .ax-alert__body>.ax-btn,.ax-alert--compact .ax-alert__buttons{flex:none;align-self:center}
+.ax-alert--compact .ax-alert__extra{flex-basis:100%}
+/* banner: full-width page banner, square corners, bottom border only */
+.ax-alert--banner{border-radius:0 !important;border-width:0 0 1px !important;box-shadow:none !important}
 `;
 // Icon/text alignment: the icon slot takes the height of the first text line (heading line
 // height when a heading shows, else the body line height) and centers the 24px icon in it.
@@ -2826,6 +2859,9 @@ function dsPart(name) {
  * Buttons: primaryAction and/or secondaryAction ({ label, onClick, icon?, disabled? }) — both, one or none.
  * With both, the main action is a secondary button and the other a tertiary button (lighter in an alert);
  * with one, primaryAction is a primary button and secondaryAction a secondary button.
+ * Colors (variant): info, warning, error, success, neutral, brand.
+ * Layouts: layout="stacked" (default) or "inline" (buttons beside the text on desktop);
+ * compact (one row); banner (full-width page banner). description and children take any content.
  */
 function Alert({
   theme = "light",
@@ -2850,6 +2886,10 @@ function Alert({
   showAction,
   showCloseButton,
   showAdditionalContent,
+  layout = "stacked",
+  compact = false,
+  banner = false,
+  bannerMaxWidth,
   className = "",
   style = {},
   ...props
@@ -2905,7 +2945,7 @@ function Alert({
     "data-theme": dark ? "dark" : "light",
     "data-hierarchy": hierarchy === "secondary" ? "secondary" : "primary",
     "data-variant": v,
-    className: `ax-alert ax-alert--${v} ${className}`
+    className: `ax-alert ax-alert--${v}${layout === "inline" ? " ax-alert--inline" : ""}${compact ? " ax-alert--compact" : ""}${banner ? " ax-alert--banner" : ""} ${className}`
   }, props, {
     style: {
       display: "flex",
@@ -2920,6 +2960,15 @@ function Alert({
       borderRadius: "var(--ax-radius-xl)",
       boxShadow: "var(--ax-shadow-xs)",
       fontFamily: "var(--ax-font-base)",
+      // bannerMaxWidth keeps the banner content in line with the page column (e.g. 1200).
+      ...(banner && bannerMaxWidth ? (() => {
+        const w = typeof bannerMaxWidth === "number" ? bannerMaxWidth + "px" : bannerMaxWidth;
+        const side = `max(var(--ax-space-4), calc((100% - ${w}) / 2))`;
+        return {
+          paddingLeft: side,
+          paddingRight: side
+        };
+      })() : null),
       ...style
     }
   }), showInfoIcon ? /*#__PURE__*/React.createElement("span", {
@@ -2934,20 +2983,10 @@ function Alert({
       color: L.icon
     }
   }, icon || /*#__PURE__*/React.createElement(AlertCircle, null)) : null, /*#__PURE__*/React.createElement("div", {
-    style: {
-      flex: "1 0 0",
-      minWidth: 1,
-      display: "flex",
-      flexDirection: "column",
-      gap: "var(--ax-space-4)",
-      alignItems: "flex-start"
-    }
+    className: "ax-alert__body"
   }, hasHeading || hasDesc ? /*#__PURE__*/React.createElement("div", {
+    className: "ax-alert__text",
     style: {
-      display: "flex",
-      flexDirection: "column",
-      gap: "var(--ax-space-2)",
-      width: "100%",
       color: L.text,
       wordBreak: "break-word",
       overflowWrap: "anywhere"
@@ -2960,7 +2999,7 @@ function Alert({
       fontSize: "var(--axa-h)",
       lineHeight: "var(--axa-hlh)"
     }
-  }, title) : null, hasDesc ? /*#__PURE__*/React.createElement("p", {
+  }, title) : null, hasDesc ? /*#__PURE__*/React.createElement("div", {
     className: "ax-alert__desc",
     style: {
       margin: 0,
@@ -2979,12 +3018,7 @@ function Alert({
       overflowWrap: "anywhere"
     }
   }, extraNode) : null, hasButtons ? /*#__PURE__*/React.createElement("div", {
-    className: "ax-alert__buttons",
-    style: {
-      display: "flex",
-      flexWrap: "wrap",
-      gap: "var(--ax-space-3)"
-    }
+    className: "ax-alert__buttons"
   }, secondaryAction ? Button ? /*#__PURE__*/React.createElement(Button, {
     variant: primaryAction ? "tertiary" : "secondary",
     size: "sm",

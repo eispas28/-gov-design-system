@@ -402,9 +402,9 @@ export interface AlertProps {
   /** Primary = tinted background; Secondary = neutral background with a colored icon. @default "primary" */
   hierarchy?: "primary" | "secondary";
   /** @default "info" */
-  variant?: "info" | "warning" | "error" | "success";
-  /** Legacy alias for `variant`. danger → error; brand → info. */
-  kind?: "info" | "success" | "warning" | "danger" | "brand";
+  variant?: "info" | "warning" | "error" | "success" | "neutral" | "brand";
+  /** Legacy alias for `variant`. danger → error. */
+  kind?: "info" | "success" | "warning" | "danger" | "neutral" | "brand";
   /** "auto" uses Mobile metrics below 576px. @default "auto" */
   breakpoint?: "desktop" | "mobile" | "auto";
   /** Heading text. */
@@ -439,6 +439,14 @@ export interface AlertProps {
   showCloseButton?: boolean;
   /** @default true when the slot has content */
   showAdditionalContent?: boolean;
+  /** "stacked" (default): buttons under the text. "inline": buttons beside the text on desktop, under it on mobile. */
+  layout?: "stacked" | "inline";
+  /** One row: title, description and link run together, with smaller padding. */
+  compact?: boolean;
+  /** Full-width page banner: square corners, bottom border only, no shadow. */
+  banner?: boolean;
+  /** With `banner`: keeps the content in line with the page column, e.g. 1200. */
+  bannerMaxWidth?: number | string;
   className?: string;
   style?: React.CSSProperties;
 }
